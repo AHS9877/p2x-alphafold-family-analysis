@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Human P2X Receptor Family AlphaFold Analysis"
+type: software
+authors:
+  - family-names: "Soltani"
+    given-names: "Amirhossein"
+license: MIT
+abstract: >-
+  Reproducible comparative analysis of canonical human P2RX1-P2RX7
+  AlphaFold models, integrating UniProt sequence and transmembrane
+  annotations with per-residue pLDDT confidence, pairwise sequence identity
+  and confidence-filtered C-alpha structural similarity.
+keywords:
+  - P2X receptors
+  - AlphaFold
+  - structural bioinformatics
+  - pLDDT
+  - UniProt
+  - ion channels
