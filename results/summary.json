@@ -1,0 +1,210 @@
+{
+  "analysis_date": "2026-12-25",
+  "scope": "Canonical reviewed human P2RX1-P2RX7 AlphaFold monomer models",
+  "proteins": [
+    {
+      "gene": "P2RX1",
+      "uniprot_accession": "P51575",
+      "uniprot_entry": "P2RX1_HUMAN",
+      "length": 399,
+      "tm1_start": 29,
+      "tm1_end": 50,
+      "tm2_start": 339,
+      "tm2_end": 358,
+      "alphafold_entry": "AF-P51575-F1",
+      "alphafold_version": 6,
+      "model_created_date": "2025-08-01T00:00:00Z",
+      "alphafold_global_plddt": 87.81,
+      "mean_plddt_from_pdb": 87.81601503759397,
+      "median_plddt": 92.31,
+      "fraction_plddt_ge_90": 0.6215538847117794,
+      "fraction_plddt_ge_70": 0.9147869674185464,
+      "fraction_plddt_lt_50": 0.002506265664160401,
+      "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P51575-F1-model_v6.pdb"
+    },
+    {
+      "gene": "P2RX2",
+      "uniprot_accession": "Q9UBL9",
+      "uniprot_entry": "P2RX2_HUMAN",
+      "length": 471,
+      "tm1_start": 43,
+      "tm1_end": 63,
+      "tm2_start": 338,
+      "tm2_end": 358,
+      "alphafold_entry": "AF-Q9UBL9-F1",
+      "alphafold_version": 6,
+      "model_created_date": "2025-08-01T00:00:00Z",
+      "alphafold_global_plddt": 79.88,
+      "mean_plddt_from_pdb": 79.90084925690022,
+      "median_plddt": 91.44,
+      "fraction_plddt_ge_90": 0.5414012738853503,
+      "fraction_plddt_ge_70": 0.7622080679405521,
+      "fraction_plddt_lt_50": 0.16985138004246284,
+      "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9UBL9-F1-model_v6.pdb"
+    },
+    {
+      "gene": "P2RX3",
+      "uniprot_accession": "P56373",
+      "uniprot_entry": "P2RX3_HUMAN",
+      "length": 397,
+      "tm1_start": 21,
+      "tm1_end": 43,
+      "tm2_start": 323,
+      "tm2_end": 341,
+      "alphafold_entry": "AF-P56373-F1",
+      "alphafold_version": 6,
+      "model_created_date": "2025-08-01T00:00:00Z",
+      "alphafold_global_plddt": 88.44,
+      "mean_plddt_from_pdb": 88.43939546599496,
+      "median_plddt": 94.44,
+      "fraction_plddt_ge_90": 0.7027707808564232,
+      "fraction_plddt_ge_70": 0.9042821158690176,
+      "fraction_plddt_lt_50": 0.06297229219143577,
+      "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P56373-F1-model_v6.pdb"
+    },
+    {
+      "gene": "P2RX4",
+      "uniprot_accession": "Q99571",
+      "uniprot_entry": "P2RX4_HUMAN",
+      "length": 388,
+      "tm1_start": 34,
+      "tm1_end": 54,
+      "tm2_start": 339,
+      "tm2_end": 359,
+      "alphafold_entry": "AF-Q99571-F1",
+      "alphafold_version": 6,
+      "model_created_date": "2025-08-01T00:00:00Z",
+      "alphafold_global_plddt": 89.25,
+      "mean_plddt_from_pdb": 89.26747422680413,
+      "median_plddt": 92.91,
+      "fraction_plddt_ge_90": 0.6572164948453608,
+      "fraction_plddt_ge_70": 0.9381443298969072,
+      "fraction_plddt_lt_50": 0.005154639175257732,
+      "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q99571-F1-model_v6.pdb"
+    },
+    {
+      "gene": "P2RX5",
+      "uniprot_accession": "Q93086",
+      "uniprot_entry": "P2RX5_HUMAN",
+      "length": 444,
+      "tm1_start": 31,
+      "tm1_end": 51,
+      "tm2_start": 320,
+      "tm2_end": 362,
+      "alphafold_entry": "AF-Q93086-F1",
+      "alphafold_version": 6,
+      "model_created_date": "2025-08-01T00:00:00Z",
+      "alphafold_global_plddt": 81.56,
+      "mean_plddt_from_pdb": 81.5502027027027,
+      "median_plddt": 91.0,
+      "fraction_plddt_ge_90": 0.5382882882882883,
+      "fraction_plddt_ge_70": 0.7927927927927928,
+      "fraction_plddt_lt_50": 0.11711711711711711,
+      "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q93086-F1-model_v6.pdb"
+    },
+    {
+      "gene": "P2RX6",
+      "uniprot_accession": "O15547",
+      "uniprot_entry": "P2RX6_HUMAN",
+      "length": 441,
+      "tm1_start": 40,
+      "tm1_end": 60,
+      "tm2_start": 334,
+      "tm2_end": 354,
+      "alphafold_entry": "AF-O15547-F1",
+      "alphafold_version": 6,
+      "model_created_date": "2025-08-01T00:00:00Z",
+      "alphafold_global_plddt": 82.88,
+      "mean_plddt_from_pdb": 82.87580498866213,
+      "median_plddt": 91.94,
+      "fraction_plddt_ge_90": 0.5668934240362812,
+      "fraction_plddt_ge_70": 0.8231292517006803,
+      "fraction_plddt_lt_50": 0.12018140589569161,
+      "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-O15547-F1-model_v6.pdb"
+    },
+    {
+      "gene": "P2RX7",
+      "uniprot_accession": "Q99572",
+      "uniprot_entry": "P2RX7_HUMAN",
+      "length": 595,
+      "tm1_start": 23,
+      "tm1_end": 46,
+      "tm2_start": 329,
+      "tm2_end": 353,
+      "alphafold_entry": "AF-Q99572-F1",
+      "alphafold_version": 6,
+      "model_created_date": "2025-08-01T00:00:00Z",
+      "alphafold_global_plddt": 88.0,
+      "mean_plddt_from_pdb": 87.98563025210085,
+      "median_plddt": 92.12,
+      "fraction_plddt_ge_90": 0.6420168067226891,
+      "fraction_plddt_ge_70": 0.9042016806722689,
+      "fraction_plddt_lt_50": 0.03697478991596639,
+      "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q99572-F1-model_v6.pdb"
+    }
+  ],
+  "key_findings": {
+    "highest_mean_plddt": {
+      "gene": "P2RX4",
+      "uniprot_accession": "Q99571",
+      "mean_plddt_from_pdb": 89.26747422680413
+    },
+    "lowest_mean_plddt": {
+      "gene": "P2RX2",
+      "uniprot_accession": "Q9UBL9",
+      "mean_plddt_from_pdb": 79.90084925690022
+    },
+    "closest_sequence_pair": {
+      "protein_a": "P2RX4",
+      "protein_b": "P2RX5",
+      "sequence_identity_fraction": 0.5826771653543307,
+      "aligned_residue_pairs": 381
+    },
+    "most_divergent_sequence_pair": {
+      "protein_a": "P2RX1",
+      "protein_b": "P2RX2",
+      "sequence_identity_fraction": 0.42346938775510207,
+      "aligned_residue_pairs": 392
+    },
+    "closest_high_confidence_core_pair": {
+      "protein_a": "P2RX1",
+      "protein_b": "P2RX4",
+      "channel_core_ca_rmsd_plddt_ge_70_angstrom": 1.2729384189798978,
+      "channel_core_pairs_plddt_ge_70": 312,
+      "channel_core_coverage_of_shorter_span": 0.9570552147239264
+    },
+    "mean_plddt_by_region_across_family": {
+      "N-terminal": 76.50505994005994,
+      "TM1": 93.85003915597859,
+      "Extracellular domain": 91.77766108683285,
+      "TM2": 91.64479792421253,
+      "C-terminal": 62.09225566177334
+    },
+    "pairwise_identity_range_fraction": [
+      0.42346938775510207,
+      0.5826771653543307
+    ],
+    "pairwise_channel_core_rmsd_range_angstrom": [
+      1.2729384189798978,
+      4.262499029812642
+    ],
+    "pairwise_full_aligned_core_rmsd_range_angstrom": [
+      1.2449391194414263,
+      10.034346417421508
+    ]
+  },
+  "methods": {
+    "uniprot": "Reviewed human exact-gene entries from UniProt REST API",
+    "alphafold": "Canonical accession model selected from AlphaFold DB API; pLDDT read from PDB B-factor column",
+    "alignment": "Needleman-Wunsch global alignment, match +2, mismatch -1, linear gap -2",
+    "identity": "Identical residues divided by aligned non-gap residue pairs",
+    "structural_rmsd": "Kabsch C-alpha RMSD on aligned pairs; primary channel core spans TM1 start to TM2 end in both proteins and requires pLDDT >= 70 in both models; whole-chain pLDDT >= 70 and >= 50 analyses are sensitivity checks"
+  },
+  "limitations": [
+    "AlphaFold monomer predictions are not experimental structures.",
+    "Models lack the physiological trimer, membrane, ligands, ions and post-translational context.",
+    "pLDDT estimates local prediction confidence; it is not a direct measure of accuracy or biological importance.",
+    "Pairwise RMSD depends on the sequence alignment and confidence threshold and should be read with core coverage.",
+    "UniProt transmembrane annotations define regions; they are annotations, not independently determined membrane boundaries in these models."
+  ]
+}

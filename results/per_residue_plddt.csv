@@ -1,0 +1,3136 @@
+gene,uniprot_accession,residue,residue_name,amino_acid,region,plddt,confidence_band
+P2RX1,P51575,1,MET,M,N-terminal,60.75,low_50_70
+P2RX1,P51575,2,ALA,A,N-terminal,69.94,low_50_70
+P2RX1,P51575,3,ARG,R,N-terminal,73.12,confident_70_90
+P2RX1,P51575,4,ARG,R,N-terminal,76.69,confident_70_90
+P2RX1,P51575,5,PHE,F,N-terminal,75.75,confident_70_90
+P2RX1,P51575,6,GLN,Q,N-terminal,75.56,confident_70_90
+P2RX1,P51575,7,GLU,E,N-terminal,81.31,confident_70_90
+P2RX1,P51575,8,GLU,E,N-terminal,82.44,confident_70_90
+P2RX1,P51575,9,LEU,L,N-terminal,77.75,confident_70_90
+P2RX1,P51575,10,ALA,A,N-terminal,81.06,confident_70_90
+P2RX1,P51575,11,ALA,A,N-terminal,82.31,confident_70_90
+P2RX1,P51575,12,PHE,F,N-terminal,81.75,confident_70_90
+P2RX1,P51575,13,LEU,L,N-terminal,84.69,confident_70_90
+P2RX1,P51575,14,PHE,F,N-terminal,87.62,confident_70_90
+P2RX1,P51575,15,GLU,E,N-terminal,86.69,confident_70_90
+P2RX1,P51575,16,TYR,Y,N-terminal,83.81,confident_70_90
+P2RX1,P51575,17,ASP,D,N-terminal,85.06,confident_70_90
+P2RX1,P51575,18,THR,T,N-terminal,87.12,confident_70_90
+P2RX1,P51575,19,PRO,P,N-terminal,86.88,confident_70_90
+P2RX1,P51575,20,ARG,R,N-terminal,85.19,confident_70_90
+P2RX1,P51575,21,MET,M,N-terminal,84.75,confident_70_90
+P2RX1,P51575,22,VAL,V,N-terminal,84.88,confident_70_90
+P2RX1,P51575,23,LEU,L,N-terminal,84.69,confident_70_90
+P2RX1,P51575,24,VAL,V,N-terminal,83.75,confident_70_90
+P2RX1,P51575,25,ARG,R,N-terminal,82.5,confident_70_90
+P2RX1,P51575,26,ASN,N,N-terminal,84.75,confident_70_90
+P2RX1,P51575,27,LYS,K,N-terminal,87.44,confident_70_90
+P2RX1,P51575,28,LYS,K,N-terminal,85.19,confident_70_90
+P2RX1,P51575,29,VAL,V,TM1,83.5,confident_70_90
+P2RX1,P51575,30,GLY,G,TM1,87.19,confident_70_90
+P2RX1,P51575,31,VAL,V,TM1,90.06,very_high_>=90
+P2RX1,P51575,32,ILE,I,TM1,86.81,confident_70_90
+P2RX1,P51575,33,PHE,F,TM1,86.44,confident_70_90
+P2RX1,P51575,34,ARG,R,TM1,90.19,very_high_>=90
+P2RX1,P51575,35,LEU,L,TM1,91.88,very_high_>=90
+P2RX1,P51575,36,ILE,I,TM1,89.81,confident_70_90
+P2RX1,P51575,37,GLN,Q,TM1,89.75,confident_70_90
+P2RX1,P51575,38,LEU,L,TM1,92.75,very_high_>=90
+P2RX1,P51575,39,VAL,V,TM1,92.81,very_high_>=90
+P2RX1,P51575,40,VAL,V,TM1,91.88,very_high_>=90
+P2RX1,P51575,41,LEU,L,TM1,92.38,very_high_>=90
+P2RX1,P51575,42,VAL,V,TM1,94.69,very_high_>=90
+P2RX1,P51575,43,TYR,Y,TM1,93.25,very_high_>=90
+P2RX1,P51575,44,VAL,V,TM1,92.75,very_high_>=90
+P2RX1,P51575,45,ILE,I,TM1,93.44,very_high_>=90
+P2RX1,P51575,46,GLY,G,TM1,93.94,very_high_>=90
+P2RX1,P51575,47,TRP,W,TM1,94.19,very_high_>=90
+P2RX1,P51575,48,VAL,V,TM1,93.12,very_high_>=90
+P2RX1,P51575,49,PHE,F,TM1,91.62,very_high_>=90
+P2RX1,P51575,50,LEU,L,TM1,92.0,very_high_>=90
+P2RX1,P51575,51,TYR,Y,Extracellular domain,92.56,very_high_>=90
+P2RX1,P51575,52,GLU,E,Extracellular domain,92.38,very_high_>=90
+P2RX1,P51575,53,LYS,K,Extracellular domain,92.88,very_high_>=90
+P2RX1,P51575,54,GLY,G,Extracellular domain,91.56,very_high_>=90
+P2RX1,P51575,55,TYR,Y,Extracellular domain,93.94,very_high_>=90
+P2RX1,P51575,56,GLN,Q,Extracellular domain,94.62,very_high_>=90
+P2RX1,P51575,57,THR,T,Extracellular domain,93.94,very_high_>=90
+P2RX1,P51575,58,SER,S,Extracellular domain,92.75,very_high_>=90
+P2RX1,P51575,59,SER,S,Extracellular domain,93.38,very_high_>=90
+P2RX1,P51575,60,GLY,G,Extracellular domain,93.81,very_high_>=90
+P2RX1,P51575,61,LEU,L,Extracellular domain,94.56,very_high_>=90
+P2RX1,P51575,62,ILE,I,Extracellular domain,95.44,very_high_>=90
+P2RX1,P51575,63,SER,S,Extracellular domain,95.38,very_high_>=90
+P2RX1,P51575,64,SER,S,Extracellular domain,94.88,very_high_>=90
+P2RX1,P51575,65,VAL,V,Extracellular domain,96.0,very_high_>=90
+P2RX1,P51575,66,SER,S,Extracellular domain,94.19,very_high_>=90
+P2RX1,P51575,67,VAL,V,Extracellular domain,95.69,very_high_>=90
+P2RX1,P51575,68,LYS,K,Extracellular domain,94.38,very_high_>=90
+P2RX1,P51575,69,LEU,L,Extracellular domain,94.5,very_high_>=90
+P2RX1,P51575,70,LYS,K,Extracellular domain,94.31,very_high_>=90
+P2RX1,P51575,71,GLY,G,Extracellular domain,94.31,very_high_>=90
+P2RX1,P51575,72,LEU,L,Extracellular domain,95.38,very_high_>=90
+P2RX1,P51575,73,ALA,A,Extracellular domain,94.5,very_high_>=90
+P2RX1,P51575,74,VAL,V,Extracellular domain,93.19,very_high_>=90
+P2RX1,P51575,75,THR,T,Extracellular domain,91.56,very_high_>=90
+P2RX1,P51575,76,GLN,Q,Extracellular domain,88.0,confident_70_90
+P2RX1,P51575,77,LEU,L,Extracellular domain,83.75,confident_70_90
+P2RX1,P51575,78,PRO,P,Extracellular domain,77.5,confident_70_90
+P2RX1,P51575,79,GLY,G,Extracellular domain,74.06,confident_70_90
+P2RX1,P51575,80,LEU,L,Extracellular domain,77.25,confident_70_90
+P2RX1,P51575,81,GLY,G,Extracellular domain,83.06,confident_70_90
+P2RX1,P51575,82,PRO,P,Extracellular domain,88.88,confident_70_90
+P2RX1,P51575,83,GLN,Q,Extracellular domain,91.19,very_high_>=90
+P2RX1,P51575,84,VAL,V,Extracellular domain,94.19,very_high_>=90
+P2RX1,P51575,85,TRP,W,Extracellular domain,94.56,very_high_>=90
+P2RX1,P51575,86,ASP,D,Extracellular domain,95.06,very_high_>=90
+P2RX1,P51575,87,VAL,V,Extracellular domain,94.06,very_high_>=90
+P2RX1,P51575,88,ALA,A,Extracellular domain,93.56,very_high_>=90
+P2RX1,P51575,89,ASP,D,Extracellular domain,94.06,very_high_>=90
+P2RX1,P51575,90,TYR,Y,Extracellular domain,94.0,very_high_>=90
+P2RX1,P51575,91,VAL,V,Extracellular domain,94.88,very_high_>=90
+P2RX1,P51575,92,PHE,F,Extracellular domain,93.62,very_high_>=90
+P2RX1,P51575,93,PRO,P,Extracellular domain,93.69,very_high_>=90
+P2RX1,P51575,94,ALA,A,Extracellular domain,88.81,confident_70_90
+P2RX1,P51575,95,GLN,Q,Extracellular domain,86.75,confident_70_90
+P2RX1,P51575,96,GLY,G,Extracellular domain,78.44,confident_70_90
+P2RX1,P51575,97,ASP,D,Extracellular domain,88.5,confident_70_90
+P2RX1,P51575,98,ASN,N,Extracellular domain,92.5,very_high_>=90
+P2RX1,P51575,99,SER,S,Extracellular domain,94.31,very_high_>=90
+P2RX1,P51575,100,PHE,F,Extracellular domain,95.12,very_high_>=90
+P2RX1,P51575,101,VAL,V,Extracellular domain,95.56,very_high_>=90
+P2RX1,P51575,102,VAL,V,Extracellular domain,95.88,very_high_>=90
+P2RX1,P51575,103,MET,M,Extracellular domain,95.62,very_high_>=90
+P2RX1,P51575,104,THR,T,Extracellular domain,95.62,very_high_>=90
+P2RX1,P51575,105,ASN,N,Extracellular domain,95.12,very_high_>=90
+P2RX1,P51575,106,PHE,F,Extracellular domain,94.19,very_high_>=90
+P2RX1,P51575,107,ILE,I,Extracellular domain,93.56,very_high_>=90
+P2RX1,P51575,108,VAL,V,Extracellular domain,92.31,very_high_>=90
+P2RX1,P51575,109,THR,T,Extracellular domain,93.62,very_high_>=90
+P2RX1,P51575,110,PRO,P,Extracellular domain,92.06,very_high_>=90
+P2RX1,P51575,111,LYS,K,Extracellular domain,92.56,very_high_>=90
+P2RX1,P51575,112,GLN,Q,Extracellular domain,95.56,very_high_>=90
+P2RX1,P51575,113,THR,T,Extracellular domain,96.06,very_high_>=90
+P2RX1,P51575,114,GLN,Q,Extracellular domain,94.5,very_high_>=90
+P2RX1,P51575,115,GLY,G,Extracellular domain,94.94,very_high_>=90
+P2RX1,P51575,116,TYR,Y,Extracellular domain,94.81,very_high_>=90
+P2RX1,P51575,117,CYS,C,Extracellular domain,94.56,very_high_>=90
+P2RX1,P51575,118,ALA,A,Extracellular domain,93.5,very_high_>=90
+P2RX1,P51575,119,GLU,E,Extracellular domain,91.06,very_high_>=90
+P2RX1,P51575,120,HIS,H,Extracellular domain,91.25,very_high_>=90
+P2RX1,P51575,121,PRO,P,Extracellular domain,88.69,confident_70_90
+P2RX1,P51575,122,GLU,E,Extracellular domain,84.69,confident_70_90
+P2RX1,P51575,123,GLY,G,Extracellular domain,80.44,confident_70_90
+P2RX1,P51575,124,GLY,G,Extracellular domain,85.44,confident_70_90
+P2RX1,P51575,125,ILE,I,Extracellular domain,90.38,very_high_>=90
+P2RX1,P51575,126,CYS,C,Extracellular domain,90.69,very_high_>=90
+P2RX1,P51575,127,LYS,K,Extracellular domain,91.56,very_high_>=90
+P2RX1,P51575,128,GLU,E,Extracellular domain,91.69,very_high_>=90
+P2RX1,P51575,129,ASP,D,Extracellular domain,91.88,very_high_>=90
+P2RX1,P51575,130,SER,S,Extracellular domain,88.0,confident_70_90
+P2RX1,P51575,131,GLY,G,Extracellular domain,86.69,confident_70_90
+P2RX1,P51575,132,CYS,C,Extracellular domain,88.38,confident_70_90
+P2RX1,P51575,133,THR,T,Extracellular domain,88.56,confident_70_90
+P2RX1,P51575,134,PRO,P,Extracellular domain,89.38,confident_70_90
+P2RX1,P51575,135,GLY,G,Extracellular domain,85.19,confident_70_90
+P2RX1,P51575,136,LYS,K,Extracellular domain,77.75,confident_70_90
+P2RX1,P51575,137,ALA,A,Extracellular domain,78.75,confident_70_90
+P2RX1,P51575,138,LYS,K,Extracellular domain,76.81,confident_70_90
+P2RX1,P51575,139,ARG,R,Extracellular domain,75.5,confident_70_90
+P2RX1,P51575,140,LYS,K,Extracellular domain,78.06,confident_70_90
+P2RX1,P51575,141,ALA,A,Extracellular domain,79.88,confident_70_90
+P2RX1,P51575,142,GLN,Q,Extracellular domain,87.38,confident_70_90
+P2RX1,P51575,143,GLY,G,Extracellular domain,91.31,very_high_>=90
+P2RX1,P51575,144,ILE,I,Extracellular domain,92.31,very_high_>=90
+P2RX1,P51575,145,ARG,R,Extracellular domain,91.62,very_high_>=90
+P2RX1,P51575,146,THR,T,Extracellular domain,92.56,very_high_>=90
+P2RX1,P51575,147,GLY,G,Extracellular domain,91.75,very_high_>=90
+P2RX1,P51575,148,LYS,K,Extracellular domain,94.0,very_high_>=90
+P2RX1,P51575,149,CYS,C,Extracellular domain,93.88,very_high_>=90
+P2RX1,P51575,150,VAL,V,Extracellular domain,94.75,very_high_>=90
+P2RX1,P51575,151,ALA,A,Extracellular domain,93.88,very_high_>=90
+P2RX1,P51575,152,PHE,F,Extracellular domain,91.69,very_high_>=90
+P2RX1,P51575,153,ASN,N,Extracellular domain,89.94,confident_70_90
+P2RX1,P51575,154,ASP,D,Extracellular domain,89.5,confident_70_90
+P2RX1,P51575,155,THR,T,Extracellular domain,90.94,very_high_>=90
+P2RX1,P51575,156,VAL,V,Extracellular domain,92.25,very_high_>=90
+P2RX1,P51575,157,LYS,K,Extracellular domain,94.06,very_high_>=90
+P2RX1,P51575,158,THR,T,Extracellular domain,93.19,very_high_>=90
+P2RX1,P51575,159,CYS,C,Extracellular domain,92.62,very_high_>=90
+P2RX1,P51575,160,GLU,E,Extracellular domain,94.38,very_high_>=90
+P2RX1,P51575,161,ILE,I,Extracellular domain,94.38,very_high_>=90
+P2RX1,P51575,162,PHE,F,Extracellular domain,94.44,very_high_>=90
+P2RX1,P51575,163,GLY,G,Extracellular domain,94.0,very_high_>=90
+P2RX1,P51575,164,TRP,W,Extracellular domain,95.19,very_high_>=90
+P2RX1,P51575,165,CYS,C,Extracellular domain,94.81,very_high_>=90
+P2RX1,P51575,166,PRO,P,Extracellular domain,94.06,very_high_>=90
+P2RX1,P51575,167,VAL,V,Extracellular domain,93.25,very_high_>=90
+P2RX1,P51575,168,GLU,E,Extracellular domain,92.81,very_high_>=90
+P2RX1,P51575,169,VAL,V,Extracellular domain,90.38,very_high_>=90
+P2RX1,P51575,170,ASP,D,Extracellular domain,85.12,confident_70_90
+P2RX1,P51575,171,ASP,D,Extracellular domain,82.88,confident_70_90
+P2RX1,P51575,172,ASP,D,Extracellular domain,85.12,confident_70_90
+P2RX1,P51575,173,ILE,I,Extracellular domain,87.5,confident_70_90
+P2RX1,P51575,174,PRO,P,Extracellular domain,89.62,confident_70_90
+P2RX1,P51575,175,ARG,R,Extracellular domain,88.88,confident_70_90
+P2RX1,P51575,176,PRO,P,Extracellular domain,90.31,very_high_>=90
+P2RX1,P51575,177,ALA,A,Extracellular domain,92.31,very_high_>=90
+P2RX1,P51575,178,LEU,L,Extracellular domain,92.75,very_high_>=90
+P2RX1,P51575,179,LEU,L,Extracellular domain,93.25,very_high_>=90
+P2RX1,P51575,180,ARG,R,Extracellular domain,91.25,very_high_>=90
+P2RX1,P51575,181,GLU,E,Extracellular domain,93.12,very_high_>=90
+P2RX1,P51575,182,ALA,A,Extracellular domain,94.56,very_high_>=90
+P2RX1,P51575,183,GLU,E,Extracellular domain,95.31,very_high_>=90
+P2RX1,P51575,184,ASN,N,Extracellular domain,95.75,very_high_>=90
+P2RX1,P51575,185,PHE,F,Extracellular domain,96.56,very_high_>=90
+P2RX1,P51575,186,THR,T,Extracellular domain,96.12,very_high_>=90
+P2RX1,P51575,187,LEU,L,Extracellular domain,95.62,very_high_>=90
+P2RX1,P51575,188,PHE,F,Extracellular domain,94.94,very_high_>=90
+P2RX1,P51575,189,ILE,I,Extracellular domain,95.94,very_high_>=90
+P2RX1,P51575,190,LYS,K,Extracellular domain,94.69,very_high_>=90
+P2RX1,P51575,191,ASN,N,Extracellular domain,96.31,very_high_>=90
+P2RX1,P51575,192,SER,S,Extracellular domain,95.25,very_high_>=90
+P2RX1,P51575,193,ILE,I,Extracellular domain,95.94,very_high_>=90
+P2RX1,P51575,194,SER,S,Extracellular domain,95.69,very_high_>=90
+P2RX1,P51575,195,PHE,F,Extracellular domain,95.38,very_high_>=90
+P2RX1,P51575,196,PRO,P,Extracellular domain,94.19,very_high_>=90
+P2RX1,P51575,197,ARG,R,Extracellular domain,93.31,very_high_>=90
+P2RX1,P51575,198,PHE,F,Extracellular domain,93.25,very_high_>=90
+P2RX1,P51575,199,LYS,K,Extracellular domain,93.25,very_high_>=90
+P2RX1,P51575,200,VAL,V,Extracellular domain,93.44,very_high_>=90
+P2RX1,P51575,201,ASN,N,Extracellular domain,93.75,very_high_>=90
+P2RX1,P51575,202,ARG,R,Extracellular domain,94.06,very_high_>=90
+P2RX1,P51575,203,ARG,R,Extracellular domain,93.5,very_high_>=90
+P2RX1,P51575,204,ASN,N,Extracellular domain,93.25,very_high_>=90
+P2RX1,P51575,205,LEU,L,Extracellular domain,90.88,very_high_>=90
+P2RX1,P51575,206,VAL,V,Extracellular domain,86.31,confident_70_90
+P2RX1,P51575,207,GLU,E,Extracellular domain,83.12,confident_70_90
+P2RX1,P51575,208,GLU,E,Extracellular domain,82.06,confident_70_90
+P2RX1,P51575,209,VAL,V,Extracellular domain,85.5,confident_70_90
+P2RX1,P51575,210,ASN,N,Extracellular domain,88.06,confident_70_90
+P2RX1,P51575,211,ALA,A,Extracellular domain,88.38,confident_70_90
+P2RX1,P51575,212,ALA,A,Extracellular domain,89.12,confident_70_90
+P2RX1,P51575,213,HIS,H,Extracellular domain,87.56,confident_70_90
+P2RX1,P51575,214,MET,M,Extracellular domain,88.31,confident_70_90
+P2RX1,P51575,215,LYS,K,Extracellular domain,88.12,confident_70_90
+P2RX1,P51575,216,THR,T,Extracellular domain,90.56,very_high_>=90
+P2RX1,P51575,217,CYS,C,Extracellular domain,93.44,very_high_>=90
+P2RX1,P51575,218,LEU,L,Extracellular domain,94.19,very_high_>=90
+P2RX1,P51575,219,PHE,F,Extracellular domain,95.75,very_high_>=90
+P2RX1,P51575,220,HIS,H,Extracellular domain,94.19,very_high_>=90
+P2RX1,P51575,221,LYS,K,Extracellular domain,91.25,very_high_>=90
+P2RX1,P51575,222,THR,T,Extracellular domain,91.5,very_high_>=90
+P2RX1,P51575,223,LEU,L,Extracellular domain,91.25,very_high_>=90
+P2RX1,P51575,224,HIS,H,Extracellular domain,92.06,very_high_>=90
+P2RX1,P51575,225,PRO,P,Extracellular domain,93.31,very_high_>=90
+P2RX1,P51575,226,LEU,L,Extracellular domain,92.75,very_high_>=90
+P2RX1,P51575,227,CYS,C,Extracellular domain,94.94,very_high_>=90
+P2RX1,P51575,228,PRO,P,Extracellular domain,94.62,very_high_>=90
+P2RX1,P51575,229,VAL,V,Extracellular domain,95.69,very_high_>=90
+P2RX1,P51575,230,PHE,F,Extracellular domain,96.88,very_high_>=90
+P2RX1,P51575,231,GLN,Q,Extracellular domain,96.5,very_high_>=90
+P2RX1,P51575,232,LEU,L,Extracellular domain,96.06,very_high_>=90
+P2RX1,P51575,233,GLY,G,Extracellular domain,95.31,very_high_>=90
+P2RX1,P51575,234,TYR,Y,Extracellular domain,95.75,very_high_>=90
+P2RX1,P51575,235,VAL,V,Extracellular domain,95.81,very_high_>=90
+P2RX1,P51575,236,VAL,V,Extracellular domain,95.06,very_high_>=90
+P2RX1,P51575,237,GLN,Q,Extracellular domain,94.69,very_high_>=90
+P2RX1,P51575,238,GLU,E,Extracellular domain,94.44,very_high_>=90
+P2RX1,P51575,239,SER,S,Extracellular domain,93.06,very_high_>=90
+P2RX1,P51575,240,GLY,G,Extracellular domain,92.12,very_high_>=90
+P2RX1,P51575,241,GLN,Q,Extracellular domain,90.44,very_high_>=90
+P2RX1,P51575,242,ASN,N,Extracellular domain,92.31,very_high_>=90
+P2RX1,P51575,243,PHE,F,Extracellular domain,93.12,very_high_>=90
+P2RX1,P51575,244,SER,S,Extracellular domain,92.38,very_high_>=90
+P2RX1,P51575,245,THR,T,Extracellular domain,89.81,confident_70_90
+P2RX1,P51575,246,LEU,L,Extracellular domain,91.38,very_high_>=90
+P2RX1,P51575,247,ALA,A,Extracellular domain,93.38,very_high_>=90
+P2RX1,P51575,248,GLU,E,Extracellular domain,92.31,very_high_>=90
+P2RX1,P51575,249,LYS,K,Extracellular domain,89.5,confident_70_90
+P2RX1,P51575,250,GLY,G,Extracellular domain,92.06,very_high_>=90
+P2RX1,P51575,251,GLY,G,Extracellular domain,91.75,very_high_>=90
+P2RX1,P51575,252,VAL,V,Extracellular domain,93.12,very_high_>=90
+P2RX1,P51575,253,VAL,V,Extracellular domain,94.75,very_high_>=90
+P2RX1,P51575,254,GLY,G,Extracellular domain,95.06,very_high_>=90
+P2RX1,P51575,255,ILE,I,Extracellular domain,96.62,very_high_>=90
+P2RX1,P51575,256,THR,T,Extracellular domain,96.0,very_high_>=90
+P2RX1,P51575,257,ILE,I,Extracellular domain,96.88,very_high_>=90
+P2RX1,P51575,258,ASP,D,Extracellular domain,96.0,very_high_>=90
+P2RX1,P51575,259,TRP,W,Extracellular domain,95.56,very_high_>=90
+P2RX1,P51575,260,HIS,H,Extracellular domain,93.88,very_high_>=90
+P2RX1,P51575,261,CYS,C,Extracellular domain,95.0,very_high_>=90
+P2RX1,P51575,262,ASP,D,Extracellular domain,94.94,very_high_>=90
+P2RX1,P51575,263,LEU,L,Extracellular domain,94.5,very_high_>=90
+P2RX1,P51575,264,ASP,D,Extracellular domain,93.19,very_high_>=90
+P2RX1,P51575,265,TRP,W,Extracellular domain,92.75,very_high_>=90
+P2RX1,P51575,266,HIS,H,Extracellular domain,92.44,very_high_>=90
+P2RX1,P51575,267,VAL,V,Extracellular domain,91.19,very_high_>=90
+P2RX1,P51575,268,ARG,R,Extracellular domain,91.69,very_high_>=90
+P2RX1,P51575,269,HIS,H,Extracellular domain,92.31,very_high_>=90
+P2RX1,P51575,270,CYS,C,Extracellular domain,93.88,very_high_>=90
+P2RX1,P51575,271,ARG,R,Extracellular domain,93.75,very_high_>=90
+P2RX1,P51575,272,PRO,P,Extracellular domain,95.25,very_high_>=90
+P2RX1,P51575,273,ILE,I,Extracellular domain,95.19,very_high_>=90
+P2RX1,P51575,274,TYR,Y,Extracellular domain,96.25,very_high_>=90
+P2RX1,P51575,275,GLU,E,Extracellular domain,95.25,very_high_>=90
+P2RX1,P51575,276,PHE,F,Extracellular domain,95.56,very_high_>=90
+P2RX1,P51575,277,HIS,H,Extracellular domain,92.81,very_high_>=90
+P2RX1,P51575,278,GLY,G,Extracellular domain,88.94,confident_70_90
+P2RX1,P51575,279,LEU,L,Extracellular domain,80.69,confident_70_90
+P2RX1,P51575,280,TYR,Y,Extracellular domain,71.0,confident_70_90
+P2RX1,P51575,281,GLU,E,Extracellular domain,65.69,low_50_70
+P2RX1,P51575,282,GLU,E,Extracellular domain,60.06,low_50_70
+P2RX1,P51575,283,LYS,K,Extracellular domain,61.69,low_50_70
+P2RX1,P51575,284,ASN,N,Extracellular domain,61.38,low_50_70
+P2RX1,P51575,285,LEU,L,Extracellular domain,62.69,low_50_70
+P2RX1,P51575,286,SER,S,Extracellular domain,68.31,low_50_70
+P2RX1,P51575,287,PRO,P,Extracellular domain,76.62,confident_70_90
+P2RX1,P51575,288,GLY,G,Extracellular domain,84.5,confident_70_90
+P2RX1,P51575,289,PHE,F,Extracellular domain,90.38,very_high_>=90
+P2RX1,P51575,290,ASN,N,Extracellular domain,93.06,very_high_>=90
+P2RX1,P51575,291,PHE,F,Extracellular domain,94.5,very_high_>=90
+P2RX1,P51575,292,ARG,R,Extracellular domain,94.94,very_high_>=90
+P2RX1,P51575,293,PHE,F,Extracellular domain,95.62,very_high_>=90
+P2RX1,P51575,294,ALA,A,Extracellular domain,95.69,very_high_>=90
+P2RX1,P51575,295,ARG,R,Extracellular domain,94.69,very_high_>=90
+P2RX1,P51575,296,HIS,H,Extracellular domain,96.0,very_high_>=90
+P2RX1,P51575,297,PHE,F,Extracellular domain,95.88,very_high_>=90
+P2RX1,P51575,298,VAL,V,Extracellular domain,95.69,very_high_>=90
+P2RX1,P51575,299,GLU,E,Extracellular domain,93.69,very_high_>=90
+P2RX1,P51575,300,ASN,N,Extracellular domain,93.5,very_high_>=90
+P2RX1,P51575,301,GLY,G,Extracellular domain,92.31,very_high_>=90
+P2RX1,P51575,302,THR,T,Extracellular domain,93.69,very_high_>=90
+P2RX1,P51575,303,ASN,N,Extracellular domain,95.31,very_high_>=90
+P2RX1,P51575,304,TYR,Y,Extracellular domain,96.5,very_high_>=90
+P2RX1,P51575,305,ARG,R,Extracellular domain,96.25,very_high_>=90
+P2RX1,P51575,306,HIS,H,Extracellular domain,94.0,very_high_>=90
+P2RX1,P51575,307,LEU,L,Extracellular domain,95.75,very_high_>=90
+P2RX1,P51575,308,PHE,F,Extracellular domain,94.44,very_high_>=90
+P2RX1,P51575,309,LYS,K,Extracellular domain,95.19,very_high_>=90
+P2RX1,P51575,310,VAL,V,Extracellular domain,95.19,very_high_>=90
+P2RX1,P51575,311,PHE,F,Extracellular domain,95.0,very_high_>=90
+P2RX1,P51575,312,GLY,G,Extracellular domain,94.12,very_high_>=90
+P2RX1,P51575,313,ILE,I,Extracellular domain,94.81,very_high_>=90
+P2RX1,P51575,314,ARG,R,Extracellular domain,94.81,very_high_>=90
+P2RX1,P51575,315,PHE,F,Extracellular domain,95.31,very_high_>=90
+P2RX1,P51575,316,ASP,D,Extracellular domain,95.12,very_high_>=90
+P2RX1,P51575,317,ILE,I,Extracellular domain,96.06,very_high_>=90
+P2RX1,P51575,318,LEU,L,Extracellular domain,95.38,very_high_>=90
+P2RX1,P51575,319,VAL,V,Extracellular domain,96.31,very_high_>=90
+P2RX1,P51575,320,ASP,D,Extracellular domain,94.88,very_high_>=90
+P2RX1,P51575,321,GLY,G,Extracellular domain,93.25,very_high_>=90
+P2RX1,P51575,322,LYS,K,Extracellular domain,94.5,very_high_>=90
+P2RX1,P51575,323,ALA,A,Extracellular domain,95.31,very_high_>=90
+P2RX1,P51575,324,GLY,G,Extracellular domain,95.25,very_high_>=90
+P2RX1,P51575,325,LYS,K,Extracellular domain,95.31,very_high_>=90
+P2RX1,P51575,326,PHE,F,Extracellular domain,95.5,very_high_>=90
+P2RX1,P51575,327,ASP,D,Extracellular domain,95.12,very_high_>=90
+P2RX1,P51575,328,ILE,I,Extracellular domain,94.19,very_high_>=90
+P2RX1,P51575,329,ILE,I,Extracellular domain,93.38,very_high_>=90
+P2RX1,P51575,330,PRO,P,Extracellular domain,93.75,very_high_>=90
+P2RX1,P51575,331,THR,T,Extracellular domain,94.19,very_high_>=90
+P2RX1,P51575,332,MET,M,Extracellular domain,94.81,very_high_>=90
+P2RX1,P51575,333,THR,T,Extracellular domain,93.56,very_high_>=90
+P2RX1,P51575,334,THR,T,Extracellular domain,92.06,very_high_>=90
+P2RX1,P51575,335,ILE,I,Extracellular domain,92.38,very_high_>=90
+P2RX1,P51575,336,GLY,G,Extracellular domain,93.12,very_high_>=90
+P2RX1,P51575,337,SER,S,Extracellular domain,92.0,very_high_>=90
+P2RX1,P51575,338,GLY,G,Extracellular domain,90.19,very_high_>=90
+P2RX1,P51575,339,ILE,I,TM2,90.5,very_high_>=90
+P2RX1,P51575,340,GLY,G,TM2,91.62,very_high_>=90
+P2RX1,P51575,341,ILE,I,TM2,90.19,very_high_>=90
+P2RX1,P51575,342,PHE,F,TM2,89.06,confident_70_90
+P2RX1,P51575,343,GLY,G,TM2,87.56,confident_70_90
+P2RX1,P51575,344,VAL,V,TM2,87.56,confident_70_90
+P2RX1,P51575,345,ALA,A,TM2,84.38,confident_70_90
+P2RX1,P51575,346,THR,T,TM2,85.5,confident_70_90
+P2RX1,P51575,347,VAL,V,TM2,87.88,confident_70_90
+P2RX1,P51575,348,LEU,L,TM2,86.38,confident_70_90
+P2RX1,P51575,349,CYS,C,TM2,83.44,confident_70_90
+P2RX1,P51575,350,ASP,D,TM2,86.25,confident_70_90
+P2RX1,P51575,351,LEU,L,TM2,87.06,confident_70_90
+P2RX1,P51575,352,LEU,L,TM2,85.5,confident_70_90
+P2RX1,P51575,353,LEU,L,TM2,84.94,confident_70_90
+P2RX1,P51575,354,LEU,L,TM2,84.88,confident_70_90
+P2RX1,P51575,355,HIS,H,TM2,86.06,confident_70_90
+P2RX1,P51575,356,ILE,I,TM2,83.19,confident_70_90
+P2RX1,P51575,357,LEU,L,TM2,81.62,confident_70_90
+P2RX1,P51575,358,PRO,P,TM2,77.62,confident_70_90
+P2RX1,P51575,359,LYS,K,C-terminal,80.69,confident_70_90
+P2RX1,P51575,360,ARG,R,C-terminal,82.44,confident_70_90
+P2RX1,P51575,361,HIS,H,C-terminal,82.69,confident_70_90
+P2RX1,P51575,362,TYR,Y,C-terminal,84.88,confident_70_90
+P2RX1,P51575,363,TYR,Y,C-terminal,83.62,confident_70_90
+P2RX1,P51575,364,LYS,K,C-terminal,85.25,confident_70_90
+P2RX1,P51575,365,GLN,Q,C-terminal,85.31,confident_70_90
+P2RX1,P51575,366,LYS,K,C-terminal,85.25,confident_70_90
+P2RX1,P51575,367,LYS,K,C-terminal,84.81,confident_70_90
+P2RX1,P51575,368,PHE,F,C-terminal,87.25,confident_70_90
+P2RX1,P51575,369,LYS,K,C-terminal,83.12,confident_70_90
+P2RX1,P51575,370,TYR,Y,C-terminal,78.88,confident_70_90
+P2RX1,P51575,371,ALA,A,C-terminal,79.25,confident_70_90
+P2RX1,P51575,372,GLU,E,C-terminal,78.75,confident_70_90
+P2RX1,P51575,373,ASP,D,C-terminal,76.5,confident_70_90
+P2RX1,P51575,374,MET,M,C-terminal,60.5,low_50_70
+P2RX1,P51575,375,GLY,G,C-terminal,61.28,low_50_70
+P2RX1,P51575,376,PRO,P,C-terminal,58.78,low_50_70
+P2RX1,P51575,377,GLY,G,C-terminal,57.69,low_50_70
+P2RX1,P51575,378,ALA,A,C-terminal,54.53,low_50_70
+P2RX1,P51575,379,ALA,A,C-terminal,53.16,low_50_70
+P2RX1,P51575,380,GLU,E,C-terminal,52.91,low_50_70
+P2RX1,P51575,381,ARG,R,C-terminal,54.97,low_50_70
+P2RX1,P51575,382,ASP,D,C-terminal,55.38,low_50_70
+P2RX1,P51575,383,LEU,L,C-terminal,53.22,low_50_70
+P2RX1,P51575,384,ALA,A,C-terminal,52.66,low_50_70
+P2RX1,P51575,385,ALA,A,C-terminal,55.09,low_50_70
+P2RX1,P51575,386,THR,T,C-terminal,53.66,low_50_70
+P2RX1,P51575,387,SER,S,C-terminal,50.38,low_50_70
+P2RX1,P51575,388,SER,S,C-terminal,54.16,low_50_70
+P2RX1,P51575,389,THR,T,C-terminal,53.31,low_50_70
+P2RX1,P51575,390,LEU,L,C-terminal,51.69,low_50_70
+P2RX1,P51575,391,GLY,G,C-terminal,52.53,low_50_70
+P2RX1,P51575,392,LEU,L,C-terminal,52.16,low_50_70
+P2RX1,P51575,393,GLN,Q,C-terminal,52.78,low_50_70
+P2RX1,P51575,394,GLU,E,C-terminal,55.53,low_50_70
+P2RX1,P51575,395,ASN,N,C-terminal,54.59,low_50_70
+P2RX1,P51575,396,MET,M,C-terminal,54.97,low_50_70
+P2RX1,P51575,397,ARG,R,C-terminal,61.38,low_50_70
+P2RX1,P51575,398,THR,T,C-terminal,56.53,low_50_70
+P2RX1,P51575,399,SER,S,C-terminal,44.47,very_low_<50
+P2RX2,Q9UBL9,1,MET,M,N-terminal,39.12,very_low_<50
+P2RX2,Q9UBL9,2,ALA,A,N-terminal,38.25,very_low_<50
+P2RX2,Q9UBL9,3,ALA,A,N-terminal,41.53,very_low_<50
+P2RX2,Q9UBL9,4,ALA,A,N-terminal,42.5,very_low_<50
+P2RX2,Q9UBL9,5,GLN,Q,N-terminal,49.38,very_low_<50
+P2RX2,Q9UBL9,6,PRO,P,N-terminal,51.22,low_50_70
+P2RX2,Q9UBL9,7,LYS,K,N-terminal,44.03,very_low_<50
+P2RX2,Q9UBL9,8,TYR,Y,N-terminal,49.94,very_low_<50
+P2RX2,Q9UBL9,9,PRO,P,N-terminal,50.62,low_50_70
+P2RX2,Q9UBL9,10,ALA,A,N-terminal,53.41,low_50_70
+P2RX2,Q9UBL9,11,GLY,G,N-terminal,52.38,low_50_70
+P2RX2,Q9UBL9,12,ALA,A,N-terminal,55.16,low_50_70
+P2RX2,Q9UBL9,13,THR,T,N-terminal,58.44,low_50_70
+P2RX2,Q9UBL9,14,ALA,A,N-terminal,58.34,low_50_70
+P2RX2,Q9UBL9,15,ARG,R,N-terminal,58.44,low_50_70
+P2RX2,Q9UBL9,16,ARG,R,N-terminal,65.69,low_50_70
+P2RX2,Q9UBL9,17,LEU,L,N-terminal,67.12,low_50_70
+P2RX2,Q9UBL9,18,ALA,A,N-terminal,68.25,low_50_70
+P2RX2,Q9UBL9,19,ARG,R,N-terminal,71.38,confident_70_90
+P2RX2,Q9UBL9,20,GLY,G,N-terminal,75.81,confident_70_90
+P2RX2,Q9UBL9,21,CYS,C,N-terminal,74.25,confident_70_90
+P2RX2,Q9UBL9,22,TRP,W,N-terminal,72.62,confident_70_90
+P2RX2,Q9UBL9,23,SER,S,N-terminal,79.44,confident_70_90
+P2RX2,Q9UBL9,24,ALA,A,N-terminal,81.69,confident_70_90
+P2RX2,Q9UBL9,25,LEU,L,N-terminal,82.56,confident_70_90
+P2RX2,Q9UBL9,26,TRP,W,N-terminal,87.12,confident_70_90
+P2RX2,Q9UBL9,27,ASP,D,N-terminal,88.94,confident_70_90
+P2RX2,Q9UBL9,28,TYR,Y,N-terminal,88.56,confident_70_90
+P2RX2,Q9UBL9,29,GLU,E,N-terminal,89.69,confident_70_90
+P2RX2,Q9UBL9,30,THR,T,N-terminal,90.25,very_high_>=90
+P2RX2,Q9UBL9,31,PRO,P,N-terminal,89.88,confident_70_90
+P2RX2,Q9UBL9,32,LYS,K,N-terminal,89.31,confident_70_90
+P2RX2,Q9UBL9,33,VAL,V,N-terminal,88.75,confident_70_90
+P2RX2,Q9UBL9,34,ILE,I,N-terminal,86.81,confident_70_90
+P2RX2,Q9UBL9,35,VAL,V,N-terminal,87.44,confident_70_90
+P2RX2,Q9UBL9,36,VAL,V,N-terminal,85.56,confident_70_90
+P2RX2,Q9UBL9,37,ARG,R,N-terminal,84.69,confident_70_90
+P2RX2,Q9UBL9,38,ASN,N,N-terminal,85.5,confident_70_90
+P2RX2,Q9UBL9,39,ARG,R,N-terminal,89.19,confident_70_90
+P2RX2,Q9UBL9,40,ARG,R,N-terminal,87.0,confident_70_90
+P2RX2,Q9UBL9,41,LEU,L,N-terminal,86.44,confident_70_90
+P2RX2,Q9UBL9,42,GLY,G,N-terminal,90.06,very_high_>=90
+P2RX2,Q9UBL9,43,VAL,V,TM1,92.19,very_high_>=90
+P2RX2,Q9UBL9,44,LEU,L,TM1,90.31,very_high_>=90
+P2RX2,Q9UBL9,45,TYR,Y,TM1,91.12,very_high_>=90
+P2RX2,Q9UBL9,46,ARG,R,TM1,93.69,very_high_>=90
+P2RX2,Q9UBL9,47,ALA,A,TM1,93.06,very_high_>=90
+P2RX2,Q9UBL9,48,VAL,V,TM1,92.56,very_high_>=90
+P2RX2,Q9UBL9,49,GLN,Q,TM1,93.25,very_high_>=90
+P2RX2,Q9UBL9,50,LEU,L,TM1,94.0,very_high_>=90
+P2RX2,Q9UBL9,51,LEU,L,TM1,94.69,very_high_>=90
+P2RX2,Q9UBL9,52,ILE,I,TM1,94.38,very_high_>=90
+P2RX2,Q9UBL9,53,LEU,L,TM1,93.25,very_high_>=90
+P2RX2,Q9UBL9,54,LEU,L,TM1,95.69,very_high_>=90
+P2RX2,Q9UBL9,55,TYR,Y,TM1,95.62,very_high_>=90
+P2RX2,Q9UBL9,56,PHE,F,TM1,96.19,very_high_>=90
+P2RX2,Q9UBL9,57,VAL,V,TM1,94.94,very_high_>=90
+P2RX2,Q9UBL9,58,TRP,W,TM1,95.56,very_high_>=90
+P2RX2,Q9UBL9,59,TYR,Y,TM1,96.19,very_high_>=90
+P2RX2,Q9UBL9,60,VAL,V,TM1,95.88,very_high_>=90
+P2RX2,Q9UBL9,61,PHE,F,TM1,94.69,very_high_>=90
+P2RX2,Q9UBL9,62,ILE,I,TM1,93.81,very_high_>=90
+P2RX2,Q9UBL9,63,VAL,V,TM1,94.0,very_high_>=90
+P2RX2,Q9UBL9,64,GLN,Q,Extracellular domain,93.94,very_high_>=90
+P2RX2,Q9UBL9,65,LYS,K,Extracellular domain,94.94,very_high_>=90
+P2RX2,Q9UBL9,66,SER,S,Extracellular domain,94.0,very_high_>=90
+P2RX2,Q9UBL9,67,TYR,Y,Extracellular domain,95.38,very_high_>=90
+P2RX2,Q9UBL9,68,GLN,Q,Extracellular domain,96.06,very_high_>=90
+P2RX2,Q9UBL9,69,GLU,E,Extracellular domain,95.69,very_high_>=90
+P2RX2,Q9UBL9,70,SER,S,Extracellular domain,94.19,very_high_>=90
+P2RX2,Q9UBL9,71,GLU,E,Extracellular domain,95.31,very_high_>=90
+P2RX2,Q9UBL9,72,THR,T,Extracellular domain,94.44,very_high_>=90
+P2RX2,Q9UBL9,73,GLY,G,Extracellular domain,90.06,very_high_>=90
+P2RX2,Q9UBL9,74,PRO,P,Extracellular domain,93.88,very_high_>=90
+P2RX2,Q9UBL9,75,GLU,E,Extracellular domain,96.12,very_high_>=90
+P2RX2,Q9UBL9,76,SER,S,Extracellular domain,95.38,very_high_>=90
+P2RX2,Q9UBL9,77,SER,S,Extracellular domain,95.56,very_high_>=90
+P2RX2,Q9UBL9,78,ILE,I,Extracellular domain,96.75,very_high_>=90
+P2RX2,Q9UBL9,79,ILE,I,Extracellular domain,96.25,very_high_>=90
+P2RX2,Q9UBL9,80,THR,T,Extracellular domain,97.0,very_high_>=90
+P2RX2,Q9UBL9,81,LYS,K,Extracellular domain,95.88,very_high_>=90
+P2RX2,Q9UBL9,82,VAL,V,Extracellular domain,95.81,very_high_>=90
+P2RX2,Q9UBL9,83,LYS,K,Extracellular domain,94.69,very_high_>=90
+P2RX2,Q9UBL9,84,GLY,G,Extracellular domain,93.0,very_high_>=90
+P2RX2,Q9UBL9,85,ILE,I,Extracellular domain,93.25,very_high_>=90
+P2RX2,Q9UBL9,86,THR,T,Extracellular domain,91.31,very_high_>=90
+P2RX2,Q9UBL9,87,THR,T,Extracellular domain,88.38,confident_70_90
+P2RX2,Q9UBL9,88,SER,S,Extracellular domain,84.31,confident_70_90
+P2RX2,Q9UBL9,89,GLU,E,Extracellular domain,79.81,confident_70_90
+P2RX2,Q9UBL9,90,HIS,H,Extracellular domain,80.75,confident_70_90
+P2RX2,Q9UBL9,91,LYS,K,Extracellular domain,87.75,confident_70_90
+P2RX2,Q9UBL9,92,VAL,V,Extracellular domain,91.69,very_high_>=90
+P2RX2,Q9UBL9,93,TRP,W,Extracellular domain,92.44,very_high_>=90
+P2RX2,Q9UBL9,94,ASP,D,Extracellular domain,93.44,very_high_>=90
+P2RX2,Q9UBL9,95,VAL,V,Extracellular domain,93.75,very_high_>=90
+P2RX2,Q9UBL9,96,GLU,E,Extracellular domain,91.81,very_high_>=90
+P2RX2,Q9UBL9,97,GLU,E,Extracellular domain,92.25,very_high_>=90
+P2RX2,Q9UBL9,98,TYR,Y,Extracellular domain,93.44,very_high_>=90
+P2RX2,Q9UBL9,99,VAL,V,Extracellular domain,95.62,very_high_>=90
+P2RX2,Q9UBL9,100,LYS,K,Extracellular domain,94.88,very_high_>=90
+P2RX2,Q9UBL9,101,PRO,P,Extracellular domain,95.5,very_high_>=90
+P2RX2,Q9UBL9,102,PRO,P,Extracellular domain,92.25,very_high_>=90
+P2RX2,Q9UBL9,103,GLU,E,Extracellular domain,90.75,very_high_>=90
+P2RX2,Q9UBL9,104,GLY,G,Extracellular domain,81.62,confident_70_90
+P2RX2,Q9UBL9,105,GLY,G,Extracellular domain,93.5,very_high_>=90
+P2RX2,Q9UBL9,106,SER,S,Extracellular domain,95.0,very_high_>=90
+P2RX2,Q9UBL9,107,VAL,V,Extracellular domain,96.75,very_high_>=90
+P2RX2,Q9UBL9,108,PHE,F,Extracellular domain,96.38,very_high_>=90
+P2RX2,Q9UBL9,109,SER,S,Extracellular domain,95.88,very_high_>=90
+P2RX2,Q9UBL9,110,ILE,I,Extracellular domain,95.81,very_high_>=90
+P2RX2,Q9UBL9,111,ILE,I,Extracellular domain,95.19,very_high_>=90
+P2RX2,Q9UBL9,112,THR,T,Extracellular domain,94.38,very_high_>=90
+P2RX2,Q9UBL9,113,ARG,R,Extracellular domain,92.75,very_high_>=90
+P2RX2,Q9UBL9,114,VAL,V,Extracellular domain,92.62,very_high_>=90
+P2RX2,Q9UBL9,115,GLU,E,Extracellular domain,92.31,very_high_>=90
+P2RX2,Q9UBL9,116,ALA,A,Extracellular domain,92.81,very_high_>=90
+P2RX2,Q9UBL9,117,THR,T,Extracellular domain,93.88,very_high_>=90
+P2RX2,Q9UBL9,118,HIS,H,Extracellular domain,92.38,very_high_>=90
+P2RX2,Q9UBL9,119,SER,S,Extracellular domain,91.94,very_high_>=90
+P2RX2,Q9UBL9,120,GLN,Q,Extracellular domain,94.19,very_high_>=90
+P2RX2,Q9UBL9,121,THR,T,Extracellular domain,94.56,very_high_>=90
+P2RX2,Q9UBL9,122,GLN,Q,Extracellular domain,93.88,very_high_>=90
+P2RX2,Q9UBL9,123,GLY,G,Extracellular domain,94.0,very_high_>=90
+P2RX2,Q9UBL9,124,THR,T,Extracellular domain,94.62,very_high_>=90
+P2RX2,Q9UBL9,125,CYS,C,Extracellular domain,93.94,very_high_>=90
+P2RX2,Q9UBL9,126,PRO,P,Extracellular domain,94.12,very_high_>=90
+P2RX2,Q9UBL9,127,GLU,E,Extracellular domain,93.25,very_high_>=90
+P2RX2,Q9UBL9,128,SER,S,Extracellular domain,91.44,very_high_>=90
+P2RX2,Q9UBL9,129,ILE,I,Extracellular domain,89.31,confident_70_90
+P2RX2,Q9UBL9,130,ARG,R,Extracellular domain,87.12,confident_70_90
+P2RX2,Q9UBL9,131,VAL,V,Extracellular domain,88.75,confident_70_90
+P2RX2,Q9UBL9,132,HIS,H,Extracellular domain,86.75,confident_70_90
+P2RX2,Q9UBL9,133,ASN,N,Extracellular domain,86.38,confident_70_90
+P2RX2,Q9UBL9,134,ALA,A,Extracellular domain,89.69,confident_70_90
+P2RX2,Q9UBL9,135,THR,T,Extracellular domain,92.94,very_high_>=90
+P2RX2,Q9UBL9,136,CYS,C,Extracellular domain,93.44,very_high_>=90
+P2RX2,Q9UBL9,137,LEU,L,Extracellular domain,93.56,very_high_>=90
+P2RX2,Q9UBL9,138,SER,S,Extracellular domain,94.12,very_high_>=90
+P2RX2,Q9UBL9,139,ASP,D,Extracellular domain,94.19,very_high_>=90
+P2RX2,Q9UBL9,140,ALA,A,Extracellular domain,92.44,very_high_>=90
+P2RX2,Q9UBL9,141,ASP,D,Extracellular domain,92.75,very_high_>=90
+P2RX2,Q9UBL9,142,CYS,C,Extracellular domain,93.19,very_high_>=90
+P2RX2,Q9UBL9,143,VAL,V,Extracellular domain,92.94,very_high_>=90
+P2RX2,Q9UBL9,144,ALA,A,Extracellular domain,93.69,very_high_>=90
+P2RX2,Q9UBL9,145,GLY,G,Extracellular domain,90.69,very_high_>=90
+P2RX2,Q9UBL9,146,GLU,E,Extracellular domain,90.38,very_high_>=90
+P2RX2,Q9UBL9,147,LEU,L,Extracellular domain,88.19,confident_70_90
+P2RX2,Q9UBL9,148,ASP,D,Extracellular domain,85.75,confident_70_90
+P2RX2,Q9UBL9,149,MET,M,Extracellular domain,87.0,confident_70_90
+P2RX2,Q9UBL9,150,LEU,L,Extracellular domain,86.5,confident_70_90
+P2RX2,Q9UBL9,151,GLY,G,Extracellular domain,89.38,confident_70_90
+P2RX2,Q9UBL9,152,ASN,N,Extracellular domain,91.81,very_high_>=90
+P2RX2,Q9UBL9,153,GLY,G,Extracellular domain,92.25,very_high_>=90
+P2RX2,Q9UBL9,154,LEU,L,Extracellular domain,94.0,very_high_>=90
+P2RX2,Q9UBL9,155,ARG,R,Extracellular domain,94.56,very_high_>=90
+P2RX2,Q9UBL9,156,THR,T,Extracellular domain,95.25,very_high_>=90
+P2RX2,Q9UBL9,157,GLY,G,Extracellular domain,94.62,very_high_>=90
+P2RX2,Q9UBL9,158,ARG,R,Extracellular domain,96.12,very_high_>=90
+P2RX2,Q9UBL9,159,CYS,C,Extracellular domain,95.75,very_high_>=90
+P2RX2,Q9UBL9,160,VAL,V,Extracellular domain,94.94,very_high_>=90
+P2RX2,Q9UBL9,161,PRO,P,Extracellular domain,93.12,very_high_>=90
+P2RX2,Q9UBL9,162,TYR,Y,Extracellular domain,89.62,confident_70_90
+P2RX2,Q9UBL9,163,TYR,Y,Extracellular domain,84.88,confident_70_90
+P2RX2,Q9UBL9,164,GLN,Q,Extracellular domain,81.94,confident_70_90
+P2RX2,Q9UBL9,165,GLY,G,Extracellular domain,82.88,confident_70_90
+P2RX2,Q9UBL9,166,PRO,P,Extracellular domain,87.25,confident_70_90
+P2RX2,Q9UBL9,167,SER,S,Extracellular domain,90.5,very_high_>=90
+P2RX2,Q9UBL9,168,LYS,K,Extracellular domain,93.62,very_high_>=90
+P2RX2,Q9UBL9,169,THR,T,Extracellular domain,94.19,very_high_>=90
+P2RX2,Q9UBL9,170,CYS,C,Extracellular domain,94.38,very_high_>=90
+P2RX2,Q9UBL9,171,GLU,E,Extracellular domain,95.0,very_high_>=90
+P2RX2,Q9UBL9,172,VAL,V,Extracellular domain,94.88,very_high_>=90
+P2RX2,Q9UBL9,173,PHE,F,Extracellular domain,95.19,very_high_>=90
+P2RX2,Q9UBL9,174,GLY,G,Extracellular domain,94.19,very_high_>=90
+P2RX2,Q9UBL9,175,TRP,W,Extracellular domain,94.19,very_high_>=90
+P2RX2,Q9UBL9,176,CYS,C,Extracellular domain,93.12,very_high_>=90
+P2RX2,Q9UBL9,177,PRO,P,Extracellular domain,92.94,very_high_>=90
+P2RX2,Q9UBL9,178,VAL,V,Extracellular domain,91.31,very_high_>=90
+P2RX2,Q9UBL9,179,GLU,E,Extracellular domain,85.62,confident_70_90
+P2RX2,Q9UBL9,180,ASP,D,Extracellular domain,75.5,confident_70_90
+P2RX2,Q9UBL9,181,GLY,G,Extracellular domain,65.12,low_50_70
+P2RX2,Q9UBL9,182,ALA,A,Extracellular domain,71.19,confident_70_90
+P2RX2,Q9UBL9,183,SER,S,Extracellular domain,80.56,confident_70_90
+P2RX2,Q9UBL9,184,VAL,V,Extracellular domain,85.38,confident_70_90
+P2RX2,Q9UBL9,185,SER,S,Extracellular domain,87.69,confident_70_90
+P2RX2,Q9UBL9,186,GLN,Q,Extracellular domain,87.94,confident_70_90
+P2RX2,Q9UBL9,187,PHE,F,Extracellular domain,88.5,confident_70_90
+P2RX2,Q9UBL9,188,LEU,L,Extracellular domain,84.12,confident_70_90
+P2RX2,Q9UBL9,189,GLY,G,Extracellular domain,75.62,confident_70_90
+P2RX2,Q9UBL9,190,THR,T,Extracellular domain,81.94,confident_70_90
+P2RX2,Q9UBL9,191,MET,M,Extracellular domain,85.0,confident_70_90
+P2RX2,Q9UBL9,192,ALA,A,Extracellular domain,88.38,confident_70_90
+P2RX2,Q9UBL9,193,PRO,P,Extracellular domain,92.44,very_high_>=90
+P2RX2,Q9UBL9,194,ASN,N,Extracellular domain,93.75,very_high_>=90
+P2RX2,Q9UBL9,195,PHE,F,Extracellular domain,95.38,very_high_>=90
+P2RX2,Q9UBL9,196,THR,T,Extracellular domain,95.62,very_high_>=90
+P2RX2,Q9UBL9,197,ILE,I,Extracellular domain,96.62,very_high_>=90
+P2RX2,Q9UBL9,198,LEU,L,Extracellular domain,95.88,very_high_>=90
+P2RX2,Q9UBL9,199,ILE,I,Extracellular domain,97.0,very_high_>=90
+P2RX2,Q9UBL9,200,LYS,K,Extracellular domain,96.19,very_high_>=90
+P2RX2,Q9UBL9,201,ASN,N,Extracellular domain,97.12,very_high_>=90
+P2RX2,Q9UBL9,202,SER,S,Extracellular domain,95.88,very_high_>=90
+P2RX2,Q9UBL9,203,ILE,I,Extracellular domain,96.38,very_high_>=90
+P2RX2,Q9UBL9,204,HIS,H,Extracellular domain,96.5,very_high_>=90
+P2RX2,Q9UBL9,205,TYR,Y,Extracellular domain,96.31,very_high_>=90
+P2RX2,Q9UBL9,206,PRO,P,Extracellular domain,95.81,very_high_>=90
+P2RX2,Q9UBL9,207,LYS,K,Extracellular domain,94.25,very_high_>=90
+P2RX2,Q9UBL9,208,PHE,F,Extracellular domain,94.44,very_high_>=90
+P2RX2,Q9UBL9,209,HIS,H,Extracellular domain,94.88,very_high_>=90
+P2RX2,Q9UBL9,210,PHE,F,Extracellular domain,95.25,very_high_>=90
+P2RX2,Q9UBL9,211,SER,S,Extracellular domain,94.81,very_high_>=90
+P2RX2,Q9UBL9,212,LYS,K,Extracellular domain,94.75,very_high_>=90
+P2RX2,Q9UBL9,213,GLY,G,Extracellular domain,94.69,very_high_>=90
+P2RX2,Q9UBL9,214,ASN,N,Extracellular domain,95.19,very_high_>=90
+P2RX2,Q9UBL9,215,ILE,I,Extracellular domain,93.25,very_high_>=90
+P2RX2,Q9UBL9,216,ALA,A,Extracellular domain,87.19,confident_70_90
+P2RX2,Q9UBL9,217,ASP,D,Extracellular domain,84.81,confident_70_90
+P2RX2,Q9UBL9,218,ARG,R,Extracellular domain,83.25,confident_70_90
+P2RX2,Q9UBL9,219,THR,T,Extracellular domain,80.19,confident_70_90
+P2RX2,Q9UBL9,220,ASP,D,Extracellular domain,82.12,confident_70_90
+P2RX2,Q9UBL9,221,GLY,G,Extracellular domain,85.5,confident_70_90
+P2RX2,Q9UBL9,222,TYR,Y,Extracellular domain,89.44,confident_70_90
+P2RX2,Q9UBL9,223,LEU,L,Extracellular domain,89.06,confident_70_90
+P2RX2,Q9UBL9,224,LYS,K,Extracellular domain,87.75,confident_70_90
+P2RX2,Q9UBL9,225,ARG,R,Extracellular domain,88.88,confident_70_90
+P2RX2,Q9UBL9,226,CYS,C,Extracellular domain,93.5,very_high_>=90
+P2RX2,Q9UBL9,227,THR,T,Extracellular domain,93.56,very_high_>=90
+P2RX2,Q9UBL9,228,PHE,F,Extracellular domain,95.19,very_high_>=90
+P2RX2,Q9UBL9,229,HIS,H,Extracellular domain,93.25,very_high_>=90
+P2RX2,Q9UBL9,230,GLU,E,Extracellular domain,89.56,confident_70_90
+P2RX2,Q9UBL9,231,ALA,A,Extracellular domain,90.12,very_high_>=90
+P2RX2,Q9UBL9,232,SER,S,Extracellular domain,90.81,very_high_>=90
+P2RX2,Q9UBL9,233,ASP,D,Extracellular domain,90.62,very_high_>=90
+P2RX2,Q9UBL9,234,LEU,L,Extracellular domain,92.69,very_high_>=90
+P2RX2,Q9UBL9,235,TYR,Y,Extracellular domain,92.88,very_high_>=90
+P2RX2,Q9UBL9,236,CYS,C,Extracellular domain,95.19,very_high_>=90
+P2RX2,Q9UBL9,237,PRO,P,Extracellular domain,95.38,very_high_>=90
+P2RX2,Q9UBL9,238,ILE,I,Extracellular domain,96.44,very_high_>=90
+P2RX2,Q9UBL9,239,PHE,F,Extracellular domain,96.88,very_high_>=90
+P2RX2,Q9UBL9,240,LYS,K,Extracellular domain,95.81,very_high_>=90
+P2RX2,Q9UBL9,241,LEU,L,Extracellular domain,95.81,very_high_>=90
+P2RX2,Q9UBL9,242,GLY,G,Extracellular domain,94.88,very_high_>=90
+P2RX2,Q9UBL9,243,PHE,F,Extracellular domain,95.25,very_high_>=90
+P2RX2,Q9UBL9,244,ILE,I,Extracellular domain,96.44,very_high_>=90
+P2RX2,Q9UBL9,245,VAL,V,Extracellular domain,95.69,very_high_>=90
+P2RX2,Q9UBL9,246,GLU,E,Extracellular domain,95.56,very_high_>=90
+P2RX2,Q9UBL9,247,LYS,K,Extracellular domain,95.44,very_high_>=90
+P2RX2,Q9UBL9,248,ALA,A,Extracellular domain,95.0,very_high_>=90
+P2RX2,Q9UBL9,249,GLY,G,Extracellular domain,94.0,very_high_>=90
+P2RX2,Q9UBL9,250,GLU,E,Extracellular domain,92.44,very_high_>=90
+P2RX2,Q9UBL9,251,SER,S,Extracellular domain,92.62,very_high_>=90
+P2RX2,Q9UBL9,252,PHE,F,Extracellular domain,92.31,very_high_>=90
+P2RX2,Q9UBL9,253,THR,T,Extracellular domain,91.38,very_high_>=90
+P2RX2,Q9UBL9,254,GLU,E,Extracellular domain,89.44,confident_70_90
+P2RX2,Q9UBL9,255,LEU,L,Extracellular domain,91.88,very_high_>=90
+P2RX2,Q9UBL9,256,ALA,A,Extracellular domain,92.5,very_high_>=90
+P2RX2,Q9UBL9,257,HIS,H,Extracellular domain,90.12,very_high_>=90
+P2RX2,Q9UBL9,258,LYS,K,Extracellular domain,89.25,confident_70_90
+P2RX2,Q9UBL9,259,GLY,G,Extracellular domain,93.0,very_high_>=90
+P2RX2,Q9UBL9,260,GLY,G,Extracellular domain,93.81,very_high_>=90
+P2RX2,Q9UBL9,261,VAL,V,Extracellular domain,95.62,very_high_>=90
+P2RX2,Q9UBL9,262,ILE,I,Extracellular domain,96.62,very_high_>=90
+P2RX2,Q9UBL9,263,GLY,G,Extracellular domain,97.06,very_high_>=90
+P2RX2,Q9UBL9,264,VAL,V,Extracellular domain,97.62,very_high_>=90
+P2RX2,Q9UBL9,265,ILE,I,Extracellular domain,97.0,very_high_>=90
+P2RX2,Q9UBL9,266,ILE,I,Extracellular domain,97.06,very_high_>=90
+P2RX2,Q9UBL9,267,ASN,N,Extracellular domain,96.69,very_high_>=90
+P2RX2,Q9UBL9,268,TRP,W,Extracellular domain,96.31,very_high_>=90
+P2RX2,Q9UBL9,269,ASP,D,Extracellular domain,94.75,very_high_>=90
+P2RX2,Q9UBL9,270,CYS,C,Extracellular domain,95.88,very_high_>=90
+P2RX2,Q9UBL9,271,ASP,D,Extracellular domain,95.81,very_high_>=90
+P2RX2,Q9UBL9,272,LEU,L,Extracellular domain,95.81,very_high_>=90
+P2RX2,Q9UBL9,273,ASP,D,Extracellular domain,94.81,very_high_>=90
+P2RX2,Q9UBL9,274,LEU,L,Extracellular domain,94.75,very_high_>=90
+P2RX2,Q9UBL9,275,PRO,P,Extracellular domain,94.12,very_high_>=90
+P2RX2,Q9UBL9,276,ALA,A,Extracellular domain,91.5,very_high_>=90
+P2RX2,Q9UBL9,277,SER,S,Extracellular domain,91.5,very_high_>=90
+P2RX2,Q9UBL9,278,GLU,E,Extracellular domain,93.56,very_high_>=90
+P2RX2,Q9UBL9,279,CYS,C,Extracellular domain,94.88,very_high_>=90
+P2RX2,Q9UBL9,280,ASN,N,Extracellular domain,95.0,very_high_>=90
+P2RX2,Q9UBL9,281,PRO,P,Extracellular domain,95.62,very_high_>=90
+P2RX2,Q9UBL9,282,LYS,K,Extracellular domain,95.69,very_high_>=90
+P2RX2,Q9UBL9,283,TYR,Y,Extracellular domain,96.69,very_high_>=90
+P2RX2,Q9UBL9,284,SER,S,Extracellular domain,96.25,very_high_>=90
+P2RX2,Q9UBL9,285,PHE,F,Extracellular domain,96.94,very_high_>=90
+P2RX2,Q9UBL9,286,ARG,R,Extracellular domain,95.5,very_high_>=90
+P2RX2,Q9UBL9,287,ARG,R,Extracellular domain,94.62,very_high_>=90
+P2RX2,Q9UBL9,288,LEU,L,Extracellular domain,93.38,very_high_>=90
+P2RX2,Q9UBL9,289,ASP,D,Extracellular domain,90.81,very_high_>=90
+P2RX2,Q9UBL9,290,PRO,P,Extracellular domain,84.75,confident_70_90
+P2RX2,Q9UBL9,291,LYS,K,Extracellular domain,77.62,confident_70_90
+P2RX2,Q9UBL9,292,HIS,H,Extracellular domain,74.56,confident_70_90
+P2RX2,Q9UBL9,293,VAL,V,Extracellular domain,77.19,confident_70_90
+P2RX2,Q9UBL9,294,PRO,P,Extracellular domain,69.19,low_50_70
+P2RX2,Q9UBL9,295,ALA,A,Extracellular domain,66.88,low_50_70
+P2RX2,Q9UBL9,296,SER,S,Extracellular domain,67.69,low_50_70
+P2RX2,Q9UBL9,297,SER,S,Extracellular domain,76.0,confident_70_90
+P2RX2,Q9UBL9,298,GLY,G,Extracellular domain,87.94,confident_70_90
+P2RX2,Q9UBL9,299,TYR,Y,Extracellular domain,92.88,very_high_>=90
+P2RX2,Q9UBL9,300,ASN,N,Extracellular domain,93.25,very_high_>=90
+P2RX2,Q9UBL9,301,PHE,F,Extracellular domain,94.44,very_high_>=90
+P2RX2,Q9UBL9,302,ARG,R,Extracellular domain,94.19,very_high_>=90
+P2RX2,Q9UBL9,303,PHE,F,Extracellular domain,95.69,very_high_>=90
+P2RX2,Q9UBL9,304,ALA,A,Extracellular domain,95.19,very_high_>=90
+P2RX2,Q9UBL9,305,LYS,K,Extracellular domain,95.0,very_high_>=90
+P2RX2,Q9UBL9,306,TYR,Y,Extracellular domain,96.0,very_high_>=90
+P2RX2,Q9UBL9,307,TYR,Y,Extracellular domain,96.06,very_high_>=90
+P2RX2,Q9UBL9,308,LYS,K,Extracellular domain,94.81,very_high_>=90
+P2RX2,Q9UBL9,309,ILE,I,Extracellular domain,93.12,very_high_>=90
+P2RX2,Q9UBL9,310,ASN,N,Extracellular domain,92.81,very_high_>=90
+P2RX2,Q9UBL9,311,GLY,G,Extracellular domain,90.25,very_high_>=90
+P2RX2,Q9UBL9,312,THR,T,Extracellular domain,92.56,very_high_>=90
+P2RX2,Q9UBL9,313,THR,T,Extracellular domain,94.81,very_high_>=90
+P2RX2,Q9UBL9,314,THR,T,Extracellular domain,96.0,very_high_>=90
+P2RX2,Q9UBL9,315,ARG,R,Extracellular domain,95.81,very_high_>=90
+P2RX2,Q9UBL9,316,THR,T,Extracellular domain,94.62,very_high_>=90
+P2RX2,Q9UBL9,317,LEU,L,Extracellular domain,95.5,very_high_>=90
+P2RX2,Q9UBL9,318,ILE,I,Extracellular domain,94.06,very_high_>=90
+P2RX2,Q9UBL9,319,LYS,K,Extracellular domain,94.5,very_high_>=90
+P2RX2,Q9UBL9,320,ALA,A,Extracellular domain,94.44,very_high_>=90
+P2RX2,Q9UBL9,321,TYR,Y,Extracellular domain,94.19,very_high_>=90
+P2RX2,Q9UBL9,322,GLY,G,Extracellular domain,93.81,very_high_>=90
+P2RX2,Q9UBL9,323,ILE,I,Extracellular domain,95.62,very_high_>=90
+P2RX2,Q9UBL9,324,ARG,R,Extracellular domain,96.19,very_high_>=90
+P2RX2,Q9UBL9,325,ILE,I,Extracellular domain,97.0,very_high_>=90
+P2RX2,Q9UBL9,326,ASP,D,Extracellular domain,97.38,very_high_>=90
+P2RX2,Q9UBL9,327,VAL,V,Extracellular domain,97.5,very_high_>=90
+P2RX2,Q9UBL9,328,ILE,I,Extracellular domain,96.88,very_high_>=90
+P2RX2,Q9UBL9,329,VAL,V,Extracellular domain,96.81,very_high_>=90
+P2RX2,Q9UBL9,330,HIS,H,Extracellular domain,94.88,very_high_>=90
+P2RX2,Q9UBL9,331,GLY,G,Extracellular domain,94.81,very_high_>=90
+P2RX2,Q9UBL9,332,GLN,Q,Extracellular domain,95.31,very_high_>=90
+P2RX2,Q9UBL9,333,ALA,A,Extracellular domain,96.31,very_high_>=90
+P2RX2,Q9UBL9,334,GLY,G,Extracellular domain,96.19,very_high_>=90
+P2RX2,Q9UBL9,335,LYS,K,Extracellular domain,96.38,very_high_>=90
+P2RX2,Q9UBL9,336,PHE,F,Extracellular domain,96.5,very_high_>=90
+P2RX2,Q9UBL9,337,SER,S,Extracellular domain,96.5,very_high_>=90
+P2RX2,Q9UBL9,338,LEU,L,TM2,95.06,very_high_>=90
+P2RX2,Q9UBL9,339,ILE,I,TM2,95.06,very_high_>=90
+P2RX2,Q9UBL9,340,PRO,P,TM2,95.69,very_high_>=90
+P2RX2,Q9UBL9,341,THR,T,TM2,95.5,very_high_>=90
+P2RX2,Q9UBL9,342,ILE,I,TM2,96.62,very_high_>=90
+P2RX2,Q9UBL9,343,ILE,I,TM2,95.81,very_high_>=90
+P2RX2,Q9UBL9,344,ASN,N,TM2,94.75,very_high_>=90
+P2RX2,Q9UBL9,345,LEU,L,TM2,94.69,very_high_>=90
+P2RX2,Q9UBL9,346,ALA,A,TM2,95.69,very_high_>=90
+P2RX2,Q9UBL9,347,THR,T,TM2,95.0,very_high_>=90
+P2RX2,Q9UBL9,348,ALA,A,TM2,93.75,very_high_>=90
+P2RX2,Q9UBL9,349,LEU,L,TM2,93.44,very_high_>=90
+P2RX2,Q9UBL9,350,THR,T,TM2,93.75,very_high_>=90
+P2RX2,Q9UBL9,351,SER,S,TM2,93.56,very_high_>=90
+P2RX2,Q9UBL9,352,VAL,V,TM2,92.06,very_high_>=90
+P2RX2,Q9UBL9,353,GLY,G,TM2,89.69,confident_70_90
+P2RX2,Q9UBL9,354,VAL,V,TM2,90.19,very_high_>=90
+P2RX2,Q9UBL9,355,GLY,G,TM2,88.5,confident_70_90
+P2RX2,Q9UBL9,356,SER,S,TM2,88.44,confident_70_90
+P2RX2,Q9UBL9,357,PHE,F,TM2,89.12,confident_70_90
+P2RX2,Q9UBL9,358,LEU,L,TM2,88.25,confident_70_90
+P2RX2,Q9UBL9,359,CYS,C,C-terminal,87.12,confident_70_90
+P2RX2,Q9UBL9,360,ASP,D,C-terminal,87.88,confident_70_90
+P2RX2,Q9UBL9,361,TRP,W,C-terminal,87.56,confident_70_90
+P2RX2,Q9UBL9,362,ILE,I,C-terminal,86.5,confident_70_90
+P2RX2,Q9UBL9,363,LEU,L,C-terminal,85.25,confident_70_90
+P2RX2,Q9UBL9,364,LEU,L,C-terminal,84.81,confident_70_90
+P2RX2,Q9UBL9,365,THR,T,C-terminal,84.38,confident_70_90
+P2RX2,Q9UBL9,366,PHE,F,C-terminal,82.5,confident_70_90
+P2RX2,Q9UBL9,367,MET,M,C-terminal,75.38,confident_70_90
+P2RX2,Q9UBL9,368,ASN,N,C-terminal,74.19,confident_70_90
+P2RX2,Q9UBL9,369,LYS,K,C-terminal,66.38,low_50_70
+P2RX2,Q9UBL9,370,ASN,N,C-terminal,63.25,low_50_70
+P2RX2,Q9UBL9,371,LYS,K,C-terminal,72.88,confident_70_90
+P2RX2,Q9UBL9,372,VAL,V,C-terminal,77.12,confident_70_90
+P2RX2,Q9UBL9,373,TYR,Y,C-terminal,77.81,confident_70_90
+P2RX2,Q9UBL9,374,SER,S,C-terminal,78.75,confident_70_90
+P2RX2,Q9UBL9,375,HIS,H,C-terminal,81.94,confident_70_90
+P2RX2,Q9UBL9,376,LYS,K,C-terminal,83.5,confident_70_90
+P2RX2,Q9UBL9,377,LYS,K,C-terminal,85.06,confident_70_90
+P2RX2,Q9UBL9,378,PHE,F,C-terminal,87.69,confident_70_90
+P2RX2,Q9UBL9,379,ASP,D,C-terminal,85.25,confident_70_90
+P2RX2,Q9UBL9,380,LYS,K,C-terminal,82.06,confident_70_90
+P2RX2,Q9UBL9,381,VAL,V,C-terminal,84.44,confident_70_90
+P2RX2,Q9UBL9,382,CYS,C,C-terminal,78.25,confident_70_90
+P2RX2,Q9UBL9,383,THR,T,C-terminal,74.56,confident_70_90
+P2RX2,Q9UBL9,384,PRO,P,C-terminal,69.88,low_50_70
+P2RX2,Q9UBL9,385,SER,S,C-terminal,60.06,low_50_70
+P2RX2,Q9UBL9,386,HIS,H,C-terminal,55.34,low_50_70
+P2RX2,Q9UBL9,387,PRO,P,C-terminal,54.66,low_50_70
+P2RX2,Q9UBL9,388,SER,S,C-terminal,47.94,very_low_<50
+P2RX2,Q9UBL9,389,GLY,G,C-terminal,49.16,very_low_<50
+P2RX2,Q9UBL9,390,SER,S,C-terminal,44.44,very_low_<50
+P2RX2,Q9UBL9,391,TRP,W,C-terminal,42.38,very_low_<50
+P2RX2,Q9UBL9,392,PRO,P,C-terminal,51.97,low_50_70
+P2RX2,Q9UBL9,393,VAL,V,C-terminal,54.09,low_50_70
+P2RX2,Q9UBL9,394,THR,T,C-terminal,55.66,low_50_70
+P2RX2,Q9UBL9,395,LEU,L,C-terminal,52.66,low_50_70
+P2RX2,Q9UBL9,396,ALA,A,C-terminal,52.38,low_50_70
+P2RX2,Q9UBL9,397,ARG,R,C-terminal,53.38,low_50_70
+P2RX2,Q9UBL9,398,VAL,V,C-terminal,58.97,low_50_70
+P2RX2,Q9UBL9,399,LEU,L,C-terminal,62.75,low_50_70
+P2RX2,Q9UBL9,400,GLY,G,C-terminal,43.16,very_low_<50
+P2RX2,Q9UBL9,401,GLN,Q,C-terminal,56.59,low_50_70
+P2RX2,Q9UBL9,402,ALA,A,C-terminal,50.84,low_50_70
+P2RX2,Q9UBL9,403,PRO,P,C-terminal,52.31,low_50_70
+P2RX2,Q9UBL9,404,PRO,P,C-terminal,45.47,very_low_<50
+P2RX2,Q9UBL9,405,GLU,E,C-terminal,46.25,very_low_<50
+P2RX2,Q9UBL9,406,PRO,P,C-terminal,47.38,very_low_<50
+P2RX2,Q9UBL9,407,GLY,G,C-terminal,43.41,very_low_<50
+P2RX2,Q9UBL9,408,HIS,H,C-terminal,37.0,very_low_<50
+P2RX2,Q9UBL9,409,ARG,R,C-terminal,34.5,very_low_<50
+P2RX2,Q9UBL9,410,SER,S,C-terminal,36.88,very_low_<50
+P2RX2,Q9UBL9,411,GLU,E,C-terminal,38.31,very_low_<50
+P2RX2,Q9UBL9,412,ASP,D,C-terminal,38.59,very_low_<50
+P2RX2,Q9UBL9,413,GLN,Q,C-terminal,39.75,very_low_<50
+P2RX2,Q9UBL9,414,HIS,H,C-terminal,44.44,very_low_<50
+P2RX2,Q9UBL9,415,PRO,P,C-terminal,48.53,very_low_<50
+P2RX2,Q9UBL9,416,SER,S,C-terminal,42.62,very_low_<50
+P2RX2,Q9UBL9,417,PRO,P,C-terminal,48.0,very_low_<50
+P2RX2,Q9UBL9,418,PRO,P,C-terminal,44.78,very_low_<50
+P2RX2,Q9UBL9,419,SER,S,C-terminal,36.53,very_low_<50
+P2RX2,Q9UBL9,420,GLY,G,C-terminal,34.34,very_low_<50
+P2RX2,Q9UBL9,421,GLN,Q,C-terminal,37.16,very_low_<50
+P2RX2,Q9UBL9,422,GLU,E,C-terminal,34.19,very_low_<50
+P2RX2,Q9UBL9,423,GLY,G,C-terminal,31.17,very_low_<50
+P2RX2,Q9UBL9,424,GLN,Q,C-terminal,32.06,very_low_<50
+P2RX2,Q9UBL9,425,GLN,Q,C-terminal,29.2,very_low_<50
+P2RX2,Q9UBL9,426,GLY,G,C-terminal,30.95,very_low_<50
+P2RX2,Q9UBL9,427,ALA,A,C-terminal,33.5,very_low_<50
+P2RX2,Q9UBL9,428,GLU,E,C-terminal,29.56,very_low_<50
+P2RX2,Q9UBL9,429,CYS,C,C-terminal,34.94,very_low_<50
+P2RX2,Q9UBL9,430,GLY,G,C-terminal,35.5,very_low_<50
+P2RX2,Q9UBL9,431,PRO,P,C-terminal,37.56,very_low_<50
+P2RX2,Q9UBL9,432,ALA,A,C-terminal,33.09,very_low_<50
+P2RX2,Q9UBL9,433,PHE,F,C-terminal,33.56,very_low_<50
+P2RX2,Q9UBL9,434,PRO,P,C-terminal,38.19,very_low_<50
+P2RX2,Q9UBL9,435,PRO,P,C-terminal,35.47,very_low_<50
+P2RX2,Q9UBL9,436,LEU,L,C-terminal,31.67,very_low_<50
+P2RX2,Q9UBL9,437,ARG,R,C-terminal,29.91,very_low_<50
+P2RX2,Q9UBL9,438,PRO,P,C-terminal,34.78,very_low_<50
+P2RX2,Q9UBL9,439,CYS,C,C-terminal,29.48,very_low_<50
+P2RX2,Q9UBL9,440,PRO,P,C-terminal,32.06,very_low_<50
+P2RX2,Q9UBL9,441,ILE,I,C-terminal,32.78,very_low_<50
+P2RX2,Q9UBL9,442,SER,S,C-terminal,31.95,very_low_<50
+P2RX2,Q9UBL9,443,ALA,A,C-terminal,30.5,very_low_<50
+P2RX2,Q9UBL9,444,PRO,P,C-terminal,33.78,very_low_<50
+P2RX2,Q9UBL9,445,SER,S,C-terminal,29.52,very_low_<50
+P2RX2,Q9UBL9,446,GLU,E,C-terminal,33.41,very_low_<50
+P2RX2,Q9UBL9,447,GLN,Q,C-terminal,30.42,very_low_<50
+P2RX2,Q9UBL9,448,MET,M,C-terminal,29.59,very_low_<50
+P2RX2,Q9UBL9,449,VAL,V,C-terminal,32.09,very_low_<50
+P2RX2,Q9UBL9,450,ASP,D,C-terminal,31.34,very_low_<50
+P2RX2,Q9UBL9,451,THR,T,C-terminal,30.22,very_low_<50
+P2RX2,Q9UBL9,452,PRO,P,C-terminal,33.25,very_low_<50
+P2RX2,Q9UBL9,453,ALA,A,C-terminal,33.16,very_low_<50
+P2RX2,Q9UBL9,454,SER,S,C-terminal,33.72,very_low_<50
+P2RX2,Q9UBL9,455,GLU,E,C-terminal,34.59,very_low_<50
+P2RX2,Q9UBL9,456,PRO,P,C-terminal,35.84,very_low_<50
+P2RX2,Q9UBL9,457,ALA,A,C-terminal,30.94,very_low_<50
+P2RX2,Q9UBL9,458,GLN,Q,C-terminal,35.41,very_low_<50
+P2RX2,Q9UBL9,459,ALA,A,C-terminal,34.06,very_low_<50
+P2RX2,Q9UBL9,460,SER,S,C-terminal,31.52,very_low_<50
+P2RX2,Q9UBL9,461,THR,T,C-terminal,35.56,very_low_<50
+P2RX2,Q9UBL9,462,PRO,P,C-terminal,34.28,very_low_<50
+P2RX2,Q9UBL9,463,THR,T,C-terminal,38.03,very_low_<50
+P2RX2,Q9UBL9,464,ASP,D,C-terminal,34.06,very_low_<50
+P2RX2,Q9UBL9,465,PRO,P,C-terminal,33.28,very_low_<50
+P2RX2,Q9UBL9,466,LYS,K,C-terminal,38.69,very_low_<50
+P2RX2,Q9UBL9,467,GLY,G,C-terminal,33.44,very_low_<50
+P2RX2,Q9UBL9,468,LEU,L,C-terminal,36.22,very_low_<50
+P2RX2,Q9UBL9,469,ALA,A,C-terminal,32.56,very_low_<50
+P2RX2,Q9UBL9,470,GLN,Q,C-terminal,34.53,very_low_<50
+P2RX2,Q9UBL9,471,LEU,L,C-terminal,33.88,very_low_<50
+P2RX3,P56373,1,MET,M,N-terminal,57.28,low_50_70
+P2RX3,P56373,2,ASN,N,N-terminal,66.0,low_50_70
+P2RX3,P56373,3,CYS,C,N-terminal,68.0,low_50_70
+P2RX3,P56373,4,ILE,I,N-terminal,69.44,low_50_70
+P2RX3,P56373,5,SER,S,N-terminal,72.69,confident_70_90
+P2RX3,P56373,6,ASP,D,N-terminal,72.94,confident_70_90
+P2RX3,P56373,7,PHE,F,N-terminal,76.75,confident_70_90
+P2RX3,P56373,8,PHE,F,N-terminal,80.62,confident_70_90
+P2RX3,P56373,9,THR,T,N-terminal,86.25,confident_70_90
+P2RX3,P56373,10,TYR,Y,N-terminal,85.06,confident_70_90
+P2RX3,P56373,11,GLU,E,N-terminal,88.44,confident_70_90
+P2RX3,P56373,12,THR,T,N-terminal,87.56,confident_70_90
+P2RX3,P56373,13,THR,T,N-terminal,86.69,confident_70_90
+P2RX3,P56373,14,LYS,K,N-terminal,87.94,confident_70_90
+P2RX3,P56373,15,SER,S,N-terminal,85.44,confident_70_90
+P2RX3,P56373,16,VAL,V,N-terminal,86.31,confident_70_90
+P2RX3,P56373,17,VAL,V,N-terminal,88.62,confident_70_90
+P2RX3,P56373,18,VAL,V,N-terminal,86.25,confident_70_90
+P2RX3,P56373,19,LYS,K,N-terminal,87.0,confident_70_90
+P2RX3,P56373,20,SER,S,N-terminal,86.94,confident_70_90
+P2RX3,P56373,21,TRP,W,TM1,89.94,confident_70_90
+P2RX3,P56373,22,THR,T,TM1,87.75,confident_70_90
+P2RX3,P56373,23,ILE,I,TM1,86.81,confident_70_90
+P2RX3,P56373,24,GLY,G,TM1,89.88,confident_70_90
+P2RX3,P56373,25,ILE,I,TM1,92.44,very_high_>=90
+P2RX3,P56373,26,ILE,I,TM1,90.38,very_high_>=90
+P2RX3,P56373,27,ASN,N,TM1,90.69,very_high_>=90
+P2RX3,P56373,28,ARG,R,TM1,93.25,very_high_>=90
+P2RX3,P56373,29,VAL,V,TM1,94.12,very_high_>=90
+P2RX3,P56373,30,VAL,V,TM1,92.75,very_high_>=90
+P2RX3,P56373,31,GLN,Q,TM1,93.06,very_high_>=90
+P2RX3,P56373,32,LEU,L,TM1,94.44,very_high_>=90
+P2RX3,P56373,33,LEU,L,TM1,95.0,very_high_>=90
+P2RX3,P56373,34,ILE,I,TM1,94.12,very_high_>=90
+P2RX3,P56373,35,ILE,I,TM1,94.12,very_high_>=90
+P2RX3,P56373,36,SER,S,TM1,96.06,very_high_>=90
+P2RX3,P56373,37,TYR,Y,TM1,96.62,very_high_>=90
+P2RX3,P56373,38,PHE,F,TM1,96.62,very_high_>=90
+P2RX3,P56373,39,VAL,V,TM1,96.44,very_high_>=90
+P2RX3,P56373,40,GLY,G,TM1,96.69,very_high_>=90
+P2RX3,P56373,41,TRP,W,TM1,97.44,very_high_>=90
+P2RX3,P56373,42,VAL,V,TM1,96.75,very_high_>=90
+P2RX3,P56373,43,PHE,F,TM1,95.81,very_high_>=90
+P2RX3,P56373,44,LEU,L,Extracellular domain,95.44,very_high_>=90
+P2RX3,P56373,45,HIS,H,Extracellular domain,95.69,very_high_>=90
+P2RX3,P56373,46,GLU,E,Extracellular domain,95.5,very_high_>=90
+P2RX3,P56373,47,LYS,K,Extracellular domain,95.75,very_high_>=90
+P2RX3,P56373,48,ALA,A,Extracellular domain,95.88,very_high_>=90
+P2RX3,P56373,49,TYR,Y,Extracellular domain,96.25,very_high_>=90
+P2RX3,P56373,50,GLN,Q,Extracellular domain,96.56,very_high_>=90
+P2RX3,P56373,51,VAL,V,Extracellular domain,97.06,very_high_>=90
+P2RX3,P56373,52,ARG,R,Extracellular domain,96.25,very_high_>=90
+P2RX3,P56373,53,ASP,D,Extracellular domain,95.94,very_high_>=90
+P2RX3,P56373,54,THR,T,Extracellular domain,95.06,very_high_>=90
+P2RX3,P56373,55,ALA,A,Extracellular domain,92.81,very_high_>=90
+P2RX3,P56373,56,ILE,I,Extracellular domain,94.12,very_high_>=90
+P2RX3,P56373,57,GLU,E,Extracellular domain,96.06,very_high_>=90
+P2RX3,P56373,58,SER,S,Extracellular domain,96.0,very_high_>=90
+P2RX3,P56373,59,SER,S,Extracellular domain,96.5,very_high_>=90
+P2RX3,P56373,60,VAL,V,Extracellular domain,97.56,very_high_>=90
+P2RX3,P56373,61,VAL,V,Extracellular domain,97.44,very_high_>=90
+P2RX3,P56373,62,THR,T,Extracellular domain,97.75,very_high_>=90
+P2RX3,P56373,63,LYS,K,Extracellular domain,97.38,very_high_>=90
+P2RX3,P56373,64,VAL,V,Extracellular domain,97.56,very_high_>=90
+P2RX3,P56373,65,LYS,K,Extracellular domain,96.75,very_high_>=90
+P2RX3,P56373,66,GLY,G,Extracellular domain,96.12,very_high_>=90
+P2RX3,P56373,67,SER,S,Extracellular domain,97.12,very_high_>=90
+P2RX3,P56373,68,GLY,G,Extracellular domain,96.06,very_high_>=90
+P2RX3,P56373,69,LEU,L,Extracellular domain,95.56,very_high_>=90
+P2RX3,P56373,70,TYR,Y,Extracellular domain,94.25,very_high_>=90
+P2RX3,P56373,71,ALA,A,Extracellular domain,91.0,very_high_>=90
+P2RX3,P56373,72,ASN,N,Extracellular domain,92.38,very_high_>=90
+P2RX3,P56373,73,ARG,R,Extracellular domain,94.69,very_high_>=90
+P2RX3,P56373,74,VAL,V,Extracellular domain,97.19,very_high_>=90
+P2RX3,P56373,75,MET,M,Extracellular domain,96.88,very_high_>=90
+P2RX3,P56373,76,ASP,D,Extracellular domain,97.25,very_high_>=90
+P2RX3,P56373,77,VAL,V,Extracellular domain,97.06,very_high_>=90
+P2RX3,P56373,78,SER,S,Extracellular domain,96.5,very_high_>=90
+P2RX3,P56373,79,ASP,D,Extracellular domain,96.81,very_high_>=90
+P2RX3,P56373,80,TYR,Y,Extracellular domain,96.69,very_high_>=90
+P2RX3,P56373,81,VAL,V,Extracellular domain,97.5,very_high_>=90
+P2RX3,P56373,82,THR,T,Extracellular domain,96.94,very_high_>=90
+P2RX3,P56373,83,PRO,P,Extracellular domain,96.56,very_high_>=90
+P2RX3,P56373,84,PRO,P,Extracellular domain,95.31,very_high_>=90
+P2RX3,P56373,85,GLN,Q,Extracellular domain,93.94,very_high_>=90
+P2RX3,P56373,86,GLY,G,Extracellular domain,90.75,very_high_>=90
+P2RX3,P56373,87,THR,T,Extracellular domain,96.19,very_high_>=90
+P2RX3,P56373,88,SER,S,Extracellular domain,96.56,very_high_>=90
+P2RX3,P56373,89,VAL,V,Extracellular domain,98.0,very_high_>=90
+P2RX3,P56373,90,PHE,F,Extracellular domain,97.81,very_high_>=90
+P2RX3,P56373,91,VAL,V,Extracellular domain,98.12,very_high_>=90
+P2RX3,P56373,92,ILE,I,Extracellular domain,98.12,very_high_>=90
+P2RX3,P56373,93,ILE,I,Extracellular domain,97.81,very_high_>=90
+P2RX3,P56373,94,THR,T,Extracellular domain,97.25,very_high_>=90
+P2RX3,P56373,95,LYS,K,Extracellular domain,96.5,very_high_>=90
+P2RX3,P56373,96,MET,M,Extracellular domain,95.56,very_high_>=90
+P2RX3,P56373,97,ILE,I,Extracellular domain,95.62,very_high_>=90
+P2RX3,P56373,98,VAL,V,Extracellular domain,95.25,very_high_>=90
+P2RX3,P56373,99,THR,T,Extracellular domain,95.81,very_high_>=90
+P2RX3,P56373,100,GLU,E,Extracellular domain,95.56,very_high_>=90
+P2RX3,P56373,101,ASN,N,Extracellular domain,95.19,very_high_>=90
+P2RX3,P56373,102,GLN,Q,Extracellular domain,96.44,very_high_>=90
+P2RX3,P56373,103,MET,M,Extracellular domain,95.75,very_high_>=90
+P2RX3,P56373,104,GLN,Q,Extracellular domain,95.06,very_high_>=90
+P2RX3,P56373,105,GLY,G,Extracellular domain,95.12,very_high_>=90
+P2RX3,P56373,106,PHE,F,Extracellular domain,96.5,very_high_>=90
+P2RX3,P56373,107,CYS,C,Extracellular domain,95.94,very_high_>=90
+P2RX3,P56373,108,PRO,P,Extracellular domain,95.12,very_high_>=90
+P2RX3,P56373,109,GLU,E,Extracellular domain,93.81,very_high_>=90
+P2RX3,P56373,110,SER,S,Extracellular domain,92.19,very_high_>=90
+P2RX3,P56373,111,GLU,E,Extracellular domain,89.69,confident_70_90
+P2RX3,P56373,112,GLU,E,Extracellular domain,88.25,confident_70_90
+P2RX3,P56373,113,LYS,K,Extracellular domain,88.62,confident_70_90
+P2RX3,P56373,114,TYR,Y,Extracellular domain,91.69,very_high_>=90
+P2RX3,P56373,115,ARG,R,Extracellular domain,93.75,very_high_>=90
+P2RX3,P56373,116,CYS,C,Extracellular domain,93.38,very_high_>=90
+P2RX3,P56373,117,VAL,V,Extracellular domain,95.06,very_high_>=90
+P2RX3,P56373,118,SER,S,Extracellular domain,94.44,very_high_>=90
+P2RX3,P56373,119,ASP,D,Extracellular domain,94.69,very_high_>=90
+P2RX3,P56373,120,SER,S,Extracellular domain,92.0,very_high_>=90
+P2RX3,P56373,121,GLN,Q,Extracellular domain,91.75,very_high_>=90
+P2RX3,P56373,122,CYS,C,Extracellular domain,90.75,very_high_>=90
+P2RX3,P56373,123,GLY,G,Extracellular domain,85.75,confident_70_90
+P2RX3,P56373,124,PRO,P,Extracellular domain,82.06,confident_70_90
+P2RX3,P56373,125,GLU,E,Extracellular domain,77.69,confident_70_90
+P2RX3,P56373,126,ARG,R,Extracellular domain,75.69,confident_70_90
+P2RX3,P56373,127,LEU,L,Extracellular domain,71.5,confident_70_90
+P2RX3,P56373,128,PRO,P,Extracellular domain,66.44,low_50_70
+P2RX3,P56373,129,GLY,G,Extracellular domain,72.75,confident_70_90
+P2RX3,P56373,130,GLY,G,Extracellular domain,82.38,confident_70_90
+P2RX3,P56373,131,GLY,G,Extracellular domain,91.12,very_high_>=90
+P2RX3,P56373,132,ILE,I,Extracellular domain,92.62,very_high_>=90
+P2RX3,P56373,133,LEU,L,Extracellular domain,93.25,very_high_>=90
+P2RX3,P56373,134,THR,T,Extracellular domain,93.19,very_high_>=90
+P2RX3,P56373,135,GLY,G,Extracellular domain,92.5,very_high_>=90
+P2RX3,P56373,136,ARG,R,Extracellular domain,95.06,very_high_>=90
+P2RX3,P56373,137,CYS,C,Extracellular domain,95.38,very_high_>=90
+P2RX3,P56373,138,VAL,V,Extracellular domain,96.25,very_high_>=90
+P2RX3,P56373,139,ASN,N,Extracellular domain,96.12,very_high_>=90
+P2RX3,P56373,140,TYR,Y,Extracellular domain,94.0,very_high_>=90
+P2RX3,P56373,141,SER,S,Extracellular domain,93.31,very_high_>=90
+P2RX3,P56373,142,SER,S,Extracellular domain,93.12,very_high_>=90
+P2RX3,P56373,143,VAL,V,Extracellular domain,93.12,very_high_>=90
+P2RX3,P56373,144,LEU,L,Extracellular domain,93.69,very_high_>=90
+P2RX3,P56373,145,ARG,R,Extracellular domain,95.88,very_high_>=90
+P2RX3,P56373,146,THR,T,Extracellular domain,94.81,very_high_>=90
+P2RX3,P56373,147,CYS,C,Extracellular domain,94.44,very_high_>=90
+P2RX3,P56373,148,GLU,E,Extracellular domain,95.25,very_high_>=90
+P2RX3,P56373,149,ILE,I,Extracellular domain,95.19,very_high_>=90
+P2RX3,P56373,150,GLN,Q,Extracellular domain,95.5,very_high_>=90
+P2RX3,P56373,151,GLY,G,Extracellular domain,95.31,very_high_>=90
+P2RX3,P56373,152,TRP,W,Extracellular domain,96.31,very_high_>=90
+P2RX3,P56373,153,CYS,C,Extracellular domain,95.88,very_high_>=90
+P2RX3,P56373,154,PRO,P,Extracellular domain,95.62,very_high_>=90
+P2RX3,P56373,155,THR,T,Extracellular domain,94.25,very_high_>=90
+P2RX3,P56373,156,GLU,E,Extracellular domain,93.25,very_high_>=90
+P2RX3,P56373,157,VAL,V,Extracellular domain,91.44,very_high_>=90
+P2RX3,P56373,158,ASP,D,Extracellular domain,85.81,confident_70_90
+P2RX3,P56373,159,THR,T,Extracellular domain,80.81,confident_70_90
+P2RX3,P56373,160,VAL,V,Extracellular domain,83.19,confident_70_90
+P2RX3,P56373,161,GLU,E,Extracellular domain,86.69,confident_70_90
+P2RX3,P56373,162,THR,T,Extracellular domain,90.62,very_high_>=90
+P2RX3,P56373,163,PRO,P,Extracellular domain,94.75,very_high_>=90
+P2RX3,P56373,164,ILE,I,Extracellular domain,95.38,very_high_>=90
+P2RX3,P56373,165,MET,M,Extracellular domain,95.81,very_high_>=90
+P2RX3,P56373,166,MET,M,Extracellular domain,95.0,very_high_>=90
+P2RX3,P56373,167,GLU,E,Extracellular domain,96.69,very_high_>=90
+P2RX3,P56373,168,ALA,A,Extracellular domain,97.0,very_high_>=90
+P2RX3,P56373,169,GLU,E,Extracellular domain,97.31,very_high_>=90
+P2RX3,P56373,170,ASN,N,Extracellular domain,97.06,very_high_>=90
+P2RX3,P56373,171,PHE,F,Extracellular domain,97.69,very_high_>=90
+P2RX3,P56373,172,THR,T,Extracellular domain,97.0,very_high_>=90
+P2RX3,P56373,173,ILE,I,Extracellular domain,97.38,very_high_>=90
+P2RX3,P56373,174,PHE,F,Extracellular domain,97.0,very_high_>=90
+P2RX3,P56373,175,ILE,I,Extracellular domain,96.94,very_high_>=90
+P2RX3,P56373,176,LYS,K,Extracellular domain,96.5,very_high_>=90
+P2RX3,P56373,177,ASN,N,Extracellular domain,96.44,very_high_>=90
+P2RX3,P56373,178,SER,S,Extracellular domain,95.94,very_high_>=90
+P2RX3,P56373,179,ILE,I,Extracellular domain,96.44,very_high_>=90
+P2RX3,P56373,180,ARG,R,Extracellular domain,97.25,very_high_>=90
+P2RX3,P56373,181,PHE,F,Extracellular domain,97.0,very_high_>=90
+P2RX3,P56373,182,PRO,P,Extracellular domain,96.5,very_high_>=90
+P2RX3,P56373,183,LEU,L,Extracellular domain,96.06,very_high_>=90
+P2RX3,P56373,184,PHE,F,Extracellular domain,95.25,very_high_>=90
+P2RX3,P56373,185,ASN,N,Extracellular domain,95.19,very_high_>=90
+P2RX3,P56373,186,PHE,F,Extracellular domain,95.44,very_high_>=90
+P2RX3,P56373,187,GLU,E,Extracellular domain,95.19,very_high_>=90
+P2RX3,P56373,188,LYS,K,Extracellular domain,94.25,very_high_>=90
+P2RX3,P56373,189,GLY,G,Extracellular domain,93.25,very_high_>=90
+P2RX3,P56373,190,ASN,N,Extracellular domain,92.88,very_high_>=90
+P2RX3,P56373,191,LEU,L,Extracellular domain,93.31,very_high_>=90
+P2RX3,P56373,192,LEU,L,Extracellular domain,91.31,very_high_>=90
+P2RX3,P56373,193,PRO,P,Extracellular domain,90.25,very_high_>=90
+P2RX3,P56373,194,ASN,N,Extracellular domain,90.75,very_high_>=90
+P2RX3,P56373,195,LEU,L,Extracellular domain,90.88,very_high_>=90
+P2RX3,P56373,196,THR,T,Extracellular domain,93.5,very_high_>=90
+P2RX3,P56373,197,ALA,A,Extracellular domain,92.12,very_high_>=90
+P2RX3,P56373,198,ARG,R,Extracellular domain,91.94,very_high_>=90
+P2RX3,P56373,199,ASP,D,Extracellular domain,90.81,very_high_>=90
+P2RX3,P56373,200,MET,M,Extracellular domain,90.69,very_high_>=90
+P2RX3,P56373,201,LYS,K,Extracellular domain,88.81,confident_70_90
+P2RX3,P56373,202,THR,T,Extracellular domain,91.75,very_high_>=90
+P2RX3,P56373,203,CYS,C,Extracellular domain,93.75,very_high_>=90
+P2RX3,P56373,204,ARG,R,Extracellular domain,90.88,very_high_>=90
+P2RX3,P56373,205,PHE,F,Extracellular domain,94.44,very_high_>=90
+P2RX3,P56373,206,HIS,H,Extracellular domain,91.44,very_high_>=90
+P2RX3,P56373,207,PRO,P,Extracellular domain,87.5,confident_70_90
+P2RX3,P56373,208,ASP,D,Extracellular domain,86.88,confident_70_90
+P2RX3,P56373,209,LYS,K,Extracellular domain,90.25,very_high_>=90
+P2RX3,P56373,210,ASP,D,Extracellular domain,89.06,confident_70_90
+P2RX3,P56373,211,PRO,P,Extracellular domain,86.12,confident_70_90
+P2RX3,P56373,212,PHE,F,Extracellular domain,89.12,confident_70_90
+P2RX3,P56373,213,CYS,C,Extracellular domain,94.75,very_high_>=90
+P2RX3,P56373,214,PRO,P,Extracellular domain,94.88,very_high_>=90
+P2RX3,P56373,215,ILE,I,Extracellular domain,95.94,very_high_>=90
+P2RX3,P56373,216,LEU,L,Extracellular domain,97.12,very_high_>=90
+P2RX3,P56373,217,ARG,R,Extracellular domain,97.25,very_high_>=90
+P2RX3,P56373,218,VAL,V,Extracellular domain,97.69,very_high_>=90
+P2RX3,P56373,219,GLY,G,Extracellular domain,97.25,very_high_>=90
+P2RX3,P56373,220,ASP,D,Extracellular domain,96.94,very_high_>=90
+P2RX3,P56373,221,VAL,V,Extracellular domain,97.31,very_high_>=90
+P2RX3,P56373,222,VAL,V,Extracellular domain,97.5,very_high_>=90
+P2RX3,P56373,223,LYS,K,Extracellular domain,97.19,very_high_>=90
+P2RX3,P56373,224,PHE,F,Extracellular domain,96.62,very_high_>=90
+P2RX3,P56373,225,ALA,A,Extracellular domain,96.25,very_high_>=90
+P2RX3,P56373,226,GLY,G,Extracellular domain,95.94,very_high_>=90
+P2RX3,P56373,227,GLN,Q,Extracellular domain,95.5,very_high_>=90
+P2RX3,P56373,228,ASP,D,Extracellular domain,96.06,very_high_>=90
+P2RX3,P56373,229,PHE,F,Extracellular domain,96.88,very_high_>=90
+P2RX3,P56373,230,ALA,A,Extracellular domain,95.5,very_high_>=90
+P2RX3,P56373,231,LYS,K,Extracellular domain,94.44,very_high_>=90
+P2RX3,P56373,232,LEU,L,Extracellular domain,95.81,very_high_>=90
+P2RX3,P56373,233,ALA,A,Extracellular domain,96.31,very_high_>=90
+P2RX3,P56373,234,ARG,R,Extracellular domain,95.0,very_high_>=90
+P2RX3,P56373,235,THR,T,Extracellular domain,93.81,very_high_>=90
+P2RX3,P56373,236,GLY,G,Extracellular domain,95.75,very_high_>=90
+P2RX3,P56373,237,GLY,G,Extracellular domain,96.38,very_high_>=90
+P2RX3,P56373,238,VAL,V,Extracellular domain,97.94,very_high_>=90
+P2RX3,P56373,239,LEU,L,Extracellular domain,98.12,very_high_>=90
+P2RX3,P56373,240,GLY,G,Extracellular domain,97.62,very_high_>=90
+P2RX3,P56373,241,ILE,I,Extracellular domain,97.75,very_high_>=90
+P2RX3,P56373,242,LYS,K,Extracellular domain,97.19,very_high_>=90
+P2RX3,P56373,243,ILE,I,Extracellular domain,96.38,very_high_>=90
+P2RX3,P56373,244,GLY,G,Extracellular domain,96.19,very_high_>=90
+P2RX3,P56373,245,TRP,W,Extracellular domain,96.0,very_high_>=90
+P2RX3,P56373,246,VAL,V,Extracellular domain,96.0,very_high_>=90
+P2RX3,P56373,247,CYS,C,Extracellular domain,96.0,very_high_>=90
+P2RX3,P56373,248,ASP,D,Extracellular domain,96.44,very_high_>=90
+P2RX3,P56373,249,LEU,L,Extracellular domain,95.88,very_high_>=90
+P2RX3,P56373,250,ASP,D,Extracellular domain,94.81,very_high_>=90
+P2RX3,P56373,251,LYS,K,Extracellular domain,95.06,very_high_>=90
+P2RX3,P56373,252,ALA,A,Extracellular domain,94.75,very_high_>=90
+P2RX3,P56373,253,TRP,W,Extracellular domain,91.88,very_high_>=90
+P2RX3,P56373,254,ASP,D,Extracellular domain,91.69,very_high_>=90
+P2RX3,P56373,255,GLN,Q,Extracellular domain,93.56,very_high_>=90
+P2RX3,P56373,256,CYS,C,Extracellular domain,94.25,very_high_>=90
+P2RX3,P56373,257,ILE,I,Extracellular domain,93.0,very_high_>=90
+P2RX3,P56373,258,PRO,P,Extracellular domain,94.19,very_high_>=90
+P2RX3,P56373,259,LYS,K,Extracellular domain,95.38,very_high_>=90
+P2RX3,P56373,260,TYR,Y,Extracellular domain,96.06,very_high_>=90
+P2RX3,P56373,261,SER,S,Extracellular domain,96.19,very_high_>=90
+P2RX3,P56373,262,PHE,F,Extracellular domain,97.38,very_high_>=90
+P2RX3,P56373,263,THR,T,Extracellular domain,97.06,very_high_>=90
+P2RX3,P56373,264,ARG,R,Extracellular domain,96.75,very_high_>=90
+P2RX3,P56373,265,LEU,L,Extracellular domain,95.62,very_high_>=90
+P2RX3,P56373,266,ASP,D,Extracellular domain,92.5,very_high_>=90
+P2RX3,P56373,267,SER,S,Extracellular domain,88.31,confident_70_90
+P2RX3,P56373,268,VAL,V,Extracellular domain,90.94,very_high_>=90
+P2RX3,P56373,269,SER,S,Extracellular domain,86.19,confident_70_90
+P2RX3,P56373,270,GLU,E,Extracellular domain,86.19,confident_70_90
+P2RX3,P56373,271,LYS,K,Extracellular domain,87.38,confident_70_90
+P2RX3,P56373,272,SER,S,Extracellular domain,87.56,confident_70_90
+P2RX3,P56373,273,SER,S,Extracellular domain,85.0,confident_70_90
+P2RX3,P56373,274,VAL,V,Extracellular domain,86.06,confident_70_90
+P2RX3,P56373,275,SER,S,Extracellular domain,87.88,confident_70_90
+P2RX3,P56373,276,PRO,P,Extracellular domain,90.75,very_high_>=90
+P2RX3,P56373,277,GLY,G,Extracellular domain,92.75,very_high_>=90
+P2RX3,P56373,278,TYR,Y,Extracellular domain,95.44,very_high_>=90
+P2RX3,P56373,279,ASN,N,Extracellular domain,95.56,very_high_>=90
+P2RX3,P56373,280,PHE,F,Extracellular domain,96.69,very_high_>=90
+P2RX3,P56373,281,ARG,R,Extracellular domain,96.19,very_high_>=90
+P2RX3,P56373,282,PHE,F,Extracellular domain,97.38,very_high_>=90
+P2RX3,P56373,283,ALA,A,Extracellular domain,97.19,very_high_>=90
+P2RX3,P56373,284,LYS,K,Extracellular domain,96.75,very_high_>=90
+P2RX3,P56373,285,TYR,Y,Extracellular domain,96.56,very_high_>=90
+P2RX3,P56373,286,TYR,Y,Extracellular domain,96.56,very_high_>=90
+P2RX3,P56373,287,LYS,K,Extracellular domain,94.62,very_high_>=90
+P2RX3,P56373,288,MET,M,Extracellular domain,92.75,very_high_>=90
+P2RX3,P56373,289,GLU,E,Extracellular domain,93.62,very_high_>=90
+P2RX3,P56373,290,ASN,N,Extracellular domain,92.25,very_high_>=90
+P2RX3,P56373,291,GLY,G,Extracellular domain,91.88,very_high_>=90
+P2RX3,P56373,292,SER,S,Extracellular domain,92.94,very_high_>=90
+P2RX3,P56373,293,GLU,E,Extracellular domain,95.38,very_high_>=90
+P2RX3,P56373,294,TYR,Y,Extracellular domain,96.81,very_high_>=90
+P2RX3,P56373,295,ARG,R,Extracellular domain,97.19,very_high_>=90
+P2RX3,P56373,296,THR,T,Extracellular domain,97.12,very_high_>=90
+P2RX3,P56373,297,LEU,L,Extracellular domain,97.19,very_high_>=90
+P2RX3,P56373,298,LEU,L,Extracellular domain,96.31,very_high_>=90
+P2RX3,P56373,299,LYS,K,Extracellular domain,96.31,very_high_>=90
+P2RX3,P56373,300,ALA,A,Extracellular domain,96.69,very_high_>=90
+P2RX3,P56373,301,PHE,F,Extracellular domain,97.19,very_high_>=90
+P2RX3,P56373,302,GLY,G,Extracellular domain,96.56,very_high_>=90
+P2RX3,P56373,303,ILE,I,Extracellular domain,98.06,very_high_>=90
+P2RX3,P56373,304,ARG,R,Extracellular domain,98.19,very_high_>=90
+P2RX3,P56373,305,PHE,F,Extracellular domain,98.38,very_high_>=90
+P2RX3,P56373,306,ASP,D,Extracellular domain,97.88,very_high_>=90
+P2RX3,P56373,307,VAL,V,Extracellular domain,97.69,very_high_>=90
+P2RX3,P56373,308,LEU,L,Extracellular domain,97.31,very_high_>=90
+P2RX3,P56373,309,VAL,V,Extracellular domain,96.88,very_high_>=90
+P2RX3,P56373,310,TYR,Y,Extracellular domain,96.75,very_high_>=90
+P2RX3,P56373,311,GLY,G,Extracellular domain,95.25,very_high_>=90
+P2RX3,P56373,312,ASN,N,Extracellular domain,95.88,very_high_>=90
+P2RX3,P56373,313,ALA,A,Extracellular domain,96.69,very_high_>=90
+P2RX3,P56373,314,GLY,G,Extracellular domain,96.69,very_high_>=90
+P2RX3,P56373,315,LYS,K,Extracellular domain,97.0,very_high_>=90
+P2RX3,P56373,316,PHE,F,Extracellular domain,97.38,very_high_>=90
+P2RX3,P56373,317,ASN,N,Extracellular domain,97.25,very_high_>=90
+P2RX3,P56373,318,ILE,I,Extracellular domain,96.44,very_high_>=90
+P2RX3,P56373,319,ILE,I,Extracellular domain,96.62,very_high_>=90
+P2RX3,P56373,320,PRO,P,Extracellular domain,96.75,very_high_>=90
+P2RX3,P56373,321,THR,T,Extracellular domain,96.56,very_high_>=90
+P2RX3,P56373,322,ILE,I,Extracellular domain,97.25,very_high_>=90
+P2RX3,P56373,323,ILE,I,TM2,96.88,very_high_>=90
+P2RX3,P56373,324,SER,S,TM2,95.69,very_high_>=90
+P2RX3,P56373,325,SER,S,TM2,95.19,very_high_>=90
+P2RX3,P56373,326,VAL,V,TM2,96.12,very_high_>=90
+P2RX3,P56373,327,ALA,A,TM2,95.12,very_high_>=90
+P2RX3,P56373,328,ALA,A,TM2,94.12,very_high_>=90
+P2RX3,P56373,329,PHE,F,TM2,94.0,very_high_>=90
+P2RX3,P56373,330,THR,T,TM2,93.31,very_high_>=90
+P2RX3,P56373,331,SER,S,TM2,92.88,very_high_>=90
+P2RX3,P56373,332,VAL,V,TM2,91.81,very_high_>=90
+P2RX3,P56373,333,GLY,G,TM2,88.88,confident_70_90
+P2RX3,P56373,334,VAL,V,TM2,89.94,confident_70_90
+P2RX3,P56373,335,GLY,G,TM2,88.25,confident_70_90
+P2RX3,P56373,336,THR,T,TM2,87.75,confident_70_90
+P2RX3,P56373,337,VAL,V,TM2,89.69,confident_70_90
+P2RX3,P56373,338,LEU,L,TM2,88.12,confident_70_90
+P2RX3,P56373,339,CYS,C,TM2,87.44,confident_70_90
+P2RX3,P56373,340,ASP,D,TM2,89.19,confident_70_90
+P2RX3,P56373,341,ILE,I,TM2,89.69,confident_70_90
+P2RX3,P56373,342,ILE,I,C-terminal,88.38,confident_70_90
+P2RX3,P56373,343,LEU,L,C-terminal,88.19,confident_70_90
+P2RX3,P56373,344,LEU,L,C-terminal,87.19,confident_70_90
+P2RX3,P56373,345,ASN,N,C-terminal,88.75,confident_70_90
+P2RX3,P56373,346,PHE,F,C-terminal,87.5,confident_70_90
+P2RX3,P56373,347,LEU,L,C-terminal,83.88,confident_70_90
+P2RX3,P56373,348,LYS,K,C-terminal,79.0,confident_70_90
+P2RX3,P56373,349,GLY,G,C-terminal,80.5,confident_70_90
+P2RX3,P56373,350,ALA,A,C-terminal,84.12,confident_70_90
+P2RX3,P56373,351,ASP,D,C-terminal,85.25,confident_70_90
+P2RX3,P56373,352,GLN,Q,C-terminal,87.44,confident_70_90
+P2RX3,P56373,353,TYR,Y,C-terminal,85.5,confident_70_90
+P2RX3,P56373,354,LYS,K,C-terminal,88.31,confident_70_90
+P2RX3,P56373,355,ALA,A,C-terminal,88.06,confident_70_90
+P2RX3,P56373,356,LYS,K,C-terminal,87.75,confident_70_90
+P2RX3,P56373,357,LYS,K,C-terminal,87.12,confident_70_90
+P2RX3,P56373,358,PHE,F,C-terminal,89.19,confident_70_90
+P2RX3,P56373,359,GLU,E,C-terminal,87.31,confident_70_90
+P2RX3,P56373,360,GLU,E,C-terminal,84.62,confident_70_90
+P2RX3,P56373,361,VAL,V,C-terminal,85.44,confident_70_90
+P2RX3,P56373,362,ASN,N,C-terminal,79.94,confident_70_90
+P2RX3,P56373,363,GLU,E,C-terminal,77.12,confident_70_90
+P2RX3,P56373,364,THR,T,C-terminal,74.44,confident_70_90
+P2RX3,P56373,365,THR,T,C-terminal,66.56,low_50_70
+P2RX3,P56373,366,LEU,L,C-terminal,62.19,low_50_70
+P2RX3,P56373,367,LYS,K,C-terminal,62.59,low_50_70
+P2RX3,P56373,368,ILE,I,C-terminal,65.06,low_50_70
+P2RX3,P56373,369,ALA,A,C-terminal,60.72,low_50_70
+P2RX3,P56373,370,ALA,A,C-terminal,59.34,low_50_70
+P2RX3,P56373,371,LEU,L,C-terminal,59.0,low_50_70
+P2RX3,P56373,372,THR,T,C-terminal,58.62,low_50_70
+P2RX3,P56373,373,ASN,N,C-terminal,44.91,very_low_<50
+P2RX3,P56373,374,PRO,P,C-terminal,44.94,very_low_<50
+P2RX3,P56373,375,VAL,V,C-terminal,43.38,very_low_<50
+P2RX3,P56373,376,TYR,Y,C-terminal,39.59,very_low_<50
+P2RX3,P56373,377,PRO,P,C-terminal,40.12,very_low_<50
+P2RX3,P56373,378,SER,S,C-terminal,32.97,very_low_<50
+P2RX3,P56373,379,ASP,D,C-terminal,34.03,very_low_<50
+P2RX3,P56373,380,GLN,Q,C-terminal,34.53,very_low_<50
+P2RX3,P56373,381,THR,T,C-terminal,30.23,very_low_<50
+P2RX3,P56373,382,THR,T,C-terminal,28.48,very_low_<50
+P2RX3,P56373,383,ALA,A,C-terminal,30.73,very_low_<50
+P2RX3,P56373,384,GLU,E,C-terminal,28.92,very_low_<50
+P2RX3,P56373,385,LYS,K,C-terminal,30.59,very_low_<50
+P2RX3,P56373,386,GLN,Q,C-terminal,27.73,very_low_<50
+P2RX3,P56373,387,SER,S,C-terminal,31.06,very_low_<50
+P2RX3,P56373,388,THR,T,C-terminal,29.67,very_low_<50
+P2RX3,P56373,389,ASP,D,C-terminal,32.69,very_low_<50
+P2RX3,P56373,390,SER,S,C-terminal,32.84,very_low_<50
+P2RX3,P56373,391,GLY,G,C-terminal,31.7,very_low_<50
+P2RX3,P56373,392,ALA,A,C-terminal,33.5,very_low_<50
+P2RX3,P56373,393,PHE,F,C-terminal,36.72,very_low_<50
+P2RX3,P56373,394,SER,S,C-terminal,36.41,very_low_<50
+P2RX3,P56373,395,ILE,I,C-terminal,37.88,very_low_<50
+P2RX3,P56373,396,GLY,G,C-terminal,43.75,very_low_<50
+P2RX3,P56373,397,HIS,H,C-terminal,41.16,very_low_<50
+P2RX4,Q99571,1,MET,M,N-terminal,49.22,very_low_<50
+P2RX4,Q99571,2,ALA,A,N-terminal,53.16,low_50_70
+P2RX4,Q99571,3,GLY,G,N-terminal,59.72,low_50_70
+P2RX4,Q99571,4,CYS,C,N-terminal,59.81,low_50_70
+P2RX4,Q99571,5,CYS,C,N-terminal,63.03,low_50_70
+P2RX4,Q99571,6,ALA,A,N-terminal,73.12,confident_70_90
+P2RX4,Q99571,7,ALA,A,N-terminal,74.06,confident_70_90
+P2RX4,Q99571,8,LEU,L,N-terminal,70.5,confident_70_90
+P2RX4,Q99571,9,ALA,A,N-terminal,74.0,confident_70_90
+P2RX4,Q99571,10,ALA,A,N-terminal,78.62,confident_70_90
+P2RX4,Q99571,11,PHE,F,N-terminal,79.62,confident_70_90
+P2RX4,Q99571,12,LEU,L,N-terminal,82.5,confident_70_90
+P2RX4,Q99571,13,PHE,F,N-terminal,85.0,confident_70_90
+P2RX4,Q99571,14,GLU,E,N-terminal,85.5,confident_70_90
+P2RX4,Q99571,15,TYR,Y,N-terminal,85.0,confident_70_90
+P2RX4,Q99571,16,ASP,D,N-terminal,84.94,confident_70_90
+P2RX4,Q99571,17,THR,T,N-terminal,87.62,confident_70_90
+P2RX4,Q99571,18,PRO,P,N-terminal,86.81,confident_70_90
+P2RX4,Q99571,19,ARG,R,N-terminal,85.44,confident_70_90
+P2RX4,Q99571,20,ILE,I,N-terminal,86.0,confident_70_90
+P2RX4,Q99571,21,VAL,V,N-terminal,84.19,confident_70_90
+P2RX4,Q99571,22,LEU,L,N-terminal,85.06,confident_70_90
+P2RX4,Q99571,23,ILE,I,N-terminal,84.88,confident_70_90
+P2RX4,Q99571,24,ARG,R,N-terminal,84.31,confident_70_90
+P2RX4,Q99571,25,SER,S,N-terminal,86.44,confident_70_90
+P2RX4,Q99571,26,ARG,R,N-terminal,88.62,confident_70_90
+P2RX4,Q99571,27,LYS,K,N-terminal,87.5,confident_70_90
+P2RX4,Q99571,28,VAL,V,N-terminal,85.44,confident_70_90
+P2RX4,Q99571,29,GLY,G,N-terminal,88.56,confident_70_90
+P2RX4,Q99571,30,LEU,L,N-terminal,90.81,very_high_>=90
+P2RX4,Q99571,31,MET,M,N-terminal,87.62,confident_70_90
+P2RX4,Q99571,32,ASN,N,N-terminal,89.31,confident_70_90
+P2RX4,Q99571,33,ARG,R,N-terminal,92.19,very_high_>=90
+P2RX4,Q99571,34,ALA,A,TM1,92.88,very_high_>=90
+P2RX4,Q99571,35,VAL,V,TM1,91.44,very_high_>=90
+P2RX4,Q99571,36,GLN,Q,TM1,92.5,very_high_>=90
+P2RX4,Q99571,37,LEU,L,TM1,94.12,very_high_>=90
+P2RX4,Q99571,38,LEU,L,TM1,94.31,very_high_>=90
+P2RX4,Q99571,39,ILE,I,TM1,93.56,very_high_>=90
+P2RX4,Q99571,40,LEU,L,TM1,93.75,very_high_>=90
+P2RX4,Q99571,41,ALA,A,TM1,95.62,very_high_>=90
+P2RX4,Q99571,42,TYR,Y,TM1,94.81,very_high_>=90
+P2RX4,Q99571,43,VAL,V,TM1,95.0,very_high_>=90
+P2RX4,Q99571,44,ILE,I,TM1,95.19,very_high_>=90
+P2RX4,Q99571,45,GLY,G,TM1,95.69,very_high_>=90
+P2RX4,Q99571,46,TRP,W,TM1,95.88,very_high_>=90
+P2RX4,Q99571,47,VAL,V,TM1,95.44,very_high_>=90
+P2RX4,Q99571,48,PHE,F,TM1,94.31,very_high_>=90
+P2RX4,Q99571,49,VAL,V,TM1,93.62,very_high_>=90
+P2RX4,Q99571,50,TRP,W,TM1,94.0,very_high_>=90
+P2RX4,Q99571,51,GLU,E,TM1,93.69,very_high_>=90
+P2RX4,Q99571,52,LYS,K,TM1,94.62,very_high_>=90
+P2RX4,Q99571,53,GLY,G,TM1,93.38,very_high_>=90
+P2RX4,Q99571,54,TYR,Y,TM1,95.25,very_high_>=90
+P2RX4,Q99571,55,GLN,Q,Extracellular domain,95.56,very_high_>=90
+P2RX4,Q99571,56,GLU,E,Extracellular domain,95.69,very_high_>=90
+P2RX4,Q99571,57,THR,T,Extracellular domain,95.56,very_high_>=90
+P2RX4,Q99571,58,ASP,D,Extracellular domain,96.06,very_high_>=90
+P2RX4,Q99571,59,SER,S,Extracellular domain,95.88,very_high_>=90
+P2RX4,Q99571,60,VAL,V,Extracellular domain,95.75,very_high_>=90
+P2RX4,Q99571,61,VAL,V,Extracellular domain,95.88,very_high_>=90
+P2RX4,Q99571,62,SER,S,Extracellular domain,95.06,very_high_>=90
+P2RX4,Q99571,63,SER,S,Extracellular domain,94.5,very_high_>=90
+P2RX4,Q99571,64,VAL,V,Extracellular domain,95.12,very_high_>=90
+P2RX4,Q99571,65,THR,T,Extracellular domain,93.56,very_high_>=90
+P2RX4,Q99571,66,THR,T,Extracellular domain,93.88,very_high_>=90
+P2RX4,Q99571,67,LYS,K,Extracellular domain,93.12,very_high_>=90
+P2RX4,Q99571,68,VAL,V,Extracellular domain,94.56,very_high_>=90
+P2RX4,Q99571,69,LYS,K,Extracellular domain,94.06,very_high_>=90
+P2RX4,Q99571,70,GLY,G,Extracellular domain,94.44,very_high_>=90
+P2RX4,Q99571,71,VAL,V,Extracellular domain,95.31,very_high_>=90
+P2RX4,Q99571,72,ALA,A,Extracellular domain,94.06,very_high_>=90
+P2RX4,Q99571,73,VAL,V,Extracellular domain,93.06,very_high_>=90
+P2RX4,Q99571,74,THR,T,Extracellular domain,89.56,confident_70_90
+P2RX4,Q99571,75,ASN,N,Extracellular domain,87.69,confident_70_90
+P2RX4,Q99571,76,THR,T,Extracellular domain,81.94,confident_70_90
+P2RX4,Q99571,77,SER,S,Extracellular domain,79.69,confident_70_90
+P2RX4,Q99571,78,LYS,K,Extracellular domain,75.12,confident_70_90
+P2RX4,Q99571,79,LEU,L,Extracellular domain,75.81,confident_70_90
+P2RX4,Q99571,80,GLY,G,Extracellular domain,83.88,confident_70_90
+P2RX4,Q99571,81,PHE,F,Extracellular domain,91.12,very_high_>=90
+P2RX4,Q99571,82,ARG,R,Extracellular domain,90.44,very_high_>=90
+P2RX4,Q99571,83,ILE,I,Extracellular domain,94.06,very_high_>=90
+P2RX4,Q99571,84,TRP,W,Extracellular domain,94.25,very_high_>=90
+P2RX4,Q99571,85,ASP,D,Extracellular domain,94.81,very_high_>=90
+P2RX4,Q99571,86,VAL,V,Extracellular domain,93.75,very_high_>=90
+P2RX4,Q99571,87,ALA,A,Extracellular domain,92.75,very_high_>=90
+P2RX4,Q99571,88,ASP,D,Extracellular domain,93.38,very_high_>=90
+P2RX4,Q99571,89,TYR,Y,Extracellular domain,93.75,very_high_>=90
+P2RX4,Q99571,90,VAL,V,Extracellular domain,93.81,very_high_>=90
+P2RX4,Q99571,91,ILE,I,Extracellular domain,90.88,very_high_>=90
+P2RX4,Q99571,92,PRO,P,Extracellular domain,91.0,very_high_>=90
+P2RX4,Q99571,93,ALA,A,Extracellular domain,80.81,confident_70_90
+P2RX4,Q99571,94,GLN,Q,Extracellular domain,76.81,confident_70_90
+P2RX4,Q99571,95,GLU,E,Extracellular domain,79.0,confident_70_90
+P2RX4,Q99571,96,GLU,E,Extracellular domain,82.69,confident_70_90
+P2RX4,Q99571,97,ASN,N,Extracellular domain,87.94,confident_70_90
+P2RX4,Q99571,98,SER,S,Extracellular domain,92.94,very_high_>=90
+P2RX4,Q99571,99,LEU,L,Extracellular domain,93.56,very_high_>=90
+P2RX4,Q99571,100,PHE,F,Extracellular domain,95.44,very_high_>=90
+P2RX4,Q99571,101,VAL,V,Extracellular domain,95.88,very_high_>=90
+P2RX4,Q99571,102,MET,M,Extracellular domain,95.56,very_high_>=90
+P2RX4,Q99571,103,THR,T,Extracellular domain,95.38,very_high_>=90
+P2RX4,Q99571,104,ASN,N,Extracellular domain,94.38,very_high_>=90
+P2RX4,Q99571,105,VAL,V,Extracellular domain,93.12,very_high_>=90
+P2RX4,Q99571,106,ILE,I,Extracellular domain,92.56,very_high_>=90
+P2RX4,Q99571,107,LEU,L,Extracellular domain,92.19,very_high_>=90
+P2RX4,Q99571,108,THR,T,Extracellular domain,93.81,very_high_>=90
+P2RX4,Q99571,109,MET,M,Extracellular domain,92.12,very_high_>=90
+P2RX4,Q99571,110,ASN,N,Extracellular domain,91.88,very_high_>=90
+P2RX4,Q99571,111,GLN,Q,Extracellular domain,94.94,very_high_>=90
+P2RX4,Q99571,112,THR,T,Extracellular domain,95.06,very_high_>=90
+P2RX4,Q99571,113,GLN,Q,Extracellular domain,93.69,very_high_>=90
+P2RX4,Q99571,114,GLY,G,Extracellular domain,94.19,very_high_>=90
+P2RX4,Q99571,115,LEU,L,Extracellular domain,95.56,very_high_>=90
+P2RX4,Q99571,116,CYS,C,Extracellular domain,95.06,very_high_>=90
+P2RX4,Q99571,117,PRO,P,Extracellular domain,94.25,very_high_>=90
+P2RX4,Q99571,118,GLU,E,Extracellular domain,92.06,very_high_>=90
+P2RX4,Q99571,119,ILE,I,Extracellular domain,91.75,very_high_>=90
+P2RX4,Q99571,120,PRO,P,Extracellular domain,90.56,very_high_>=90
+P2RX4,Q99571,121,ASP,D,Extracellular domain,86.5,confident_70_90
+P2RX4,Q99571,122,ALA,A,Extracellular domain,84.81,confident_70_90
+P2RX4,Q99571,123,THR,T,Extracellular domain,84.25,confident_70_90
+P2RX4,Q99571,124,THR,T,Extracellular domain,87.62,confident_70_90
+P2RX4,Q99571,125,VAL,V,Extracellular domain,92.31,very_high_>=90
+P2RX4,Q99571,126,CYS,C,Extracellular domain,91.88,very_high_>=90
+P2RX4,Q99571,127,LYS,K,Extracellular domain,91.5,very_high_>=90
+P2RX4,Q99571,128,SER,S,Extracellular domain,92.81,very_high_>=90
+P2RX4,Q99571,129,ASP,D,Extracellular domain,92.25,very_high_>=90
+P2RX4,Q99571,130,ALA,A,Extracellular domain,89.62,confident_70_90
+P2RX4,Q99571,131,SER,S,Extracellular domain,89.19,confident_70_90
+P2RX4,Q99571,132,CYS,C,Extracellular domain,90.0,very_high_>=90
+P2RX4,Q99571,133,THR,T,Extracellular domain,90.19,very_high_>=90
+P2RX4,Q99571,134,ALA,A,Extracellular domain,91.06,very_high_>=90
+P2RX4,Q99571,135,GLY,G,Extracellular domain,89.0,confident_70_90
+P2RX4,Q99571,136,SER,S,Extracellular domain,87.31,confident_70_90
+P2RX4,Q99571,137,ALA,A,Extracellular domain,83.75,confident_70_90
+P2RX4,Q99571,138,GLY,G,Extracellular domain,79.69,confident_70_90
+P2RX4,Q99571,139,THR,T,Extracellular domain,78.31,confident_70_90
+P2RX4,Q99571,140,HIS,H,Extracellular domain,78.0,confident_70_90
+P2RX4,Q99571,141,SER,S,Extracellular domain,85.31,confident_70_90
+P2RX4,Q99571,142,ASN,N,Extracellular domain,89.69,confident_70_90
+P2RX4,Q99571,143,GLY,G,Extracellular domain,92.06,very_high_>=90
+P2RX4,Q99571,144,VAL,V,Extracellular domain,93.81,very_high_>=90
+P2RX4,Q99571,145,SER,S,Extracellular domain,93.12,very_high_>=90
+P2RX4,Q99571,146,THR,T,Extracellular domain,93.94,very_high_>=90
+P2RX4,Q99571,147,GLY,G,Extracellular domain,92.38,very_high_>=90
+P2RX4,Q99571,148,ARG,R,Extracellular domain,94.56,very_high_>=90
+P2RX4,Q99571,149,CYS,C,Extracellular domain,94.31,very_high_>=90
+P2RX4,Q99571,150,VAL,V,Extracellular domain,95.44,very_high_>=90
+P2RX4,Q99571,151,ALA,A,Extracellular domain,94.25,very_high_>=90
+P2RX4,Q99571,152,PHE,F,Extracellular domain,91.31,very_high_>=90
+P2RX4,Q99571,153,ASN,N,Extracellular domain,89.56,confident_70_90
+P2RX4,Q99571,154,GLY,G,Extracellular domain,87.44,confident_70_90
+P2RX4,Q99571,155,SER,S,Extracellular domain,90.06,very_high_>=90
+P2RX4,Q99571,156,VAL,V,Extracellular domain,92.81,very_high_>=90
+P2RX4,Q99571,157,LYS,K,Extracellular domain,94.69,very_high_>=90
+P2RX4,Q99571,158,THR,T,Extracellular domain,94.38,very_high_>=90
+P2RX4,Q99571,159,CYS,C,Extracellular domain,93.25,very_high_>=90
+P2RX4,Q99571,160,GLU,E,Extracellular domain,95.12,very_high_>=90
+P2RX4,Q99571,161,VAL,V,Extracellular domain,94.88,very_high_>=90
+P2RX4,Q99571,162,ALA,A,Extracellular domain,95.81,very_high_>=90
+P2RX4,Q99571,163,ALA,A,Extracellular domain,94.94,very_high_>=90
+P2RX4,Q99571,164,TRP,W,Extracellular domain,95.31,very_high_>=90
+P2RX4,Q99571,165,CYS,C,Extracellular domain,94.94,very_high_>=90
+P2RX4,Q99571,166,PRO,P,Extracellular domain,94.56,very_high_>=90
+P2RX4,Q99571,167,VAL,V,Extracellular domain,93.5,very_high_>=90
+P2RX4,Q99571,168,GLU,E,Extracellular domain,92.88,very_high_>=90
+P2RX4,Q99571,169,ASP,D,Extracellular domain,89.12,confident_70_90
+P2RX4,Q99571,170,ASP,D,Extracellular domain,83.81,confident_70_90
+P2RX4,Q99571,171,THR,T,Extracellular domain,81.19,confident_70_90
+P2RX4,Q99571,172,HIS,H,Extracellular domain,83.5,confident_70_90
+P2RX4,Q99571,173,VAL,V,Extracellular domain,87.0,confident_70_90
+P2RX4,Q99571,174,PRO,P,Extracellular domain,87.56,confident_70_90
+P2RX4,Q99571,175,GLN,Q,Extracellular domain,87.31,confident_70_90
+P2RX4,Q99571,176,PRO,P,Extracellular domain,88.81,confident_70_90
+P2RX4,Q99571,177,ALA,A,Extracellular domain,90.38,very_high_>=90
+P2RX4,Q99571,178,PHE,F,Extracellular domain,90.12,very_high_>=90
+P2RX4,Q99571,179,LEU,L,Extracellular domain,91.44,very_high_>=90
+P2RX4,Q99571,180,LYS,K,Extracellular domain,90.0,very_high_>=90
+P2RX4,Q99571,181,ALA,A,Extracellular domain,92.69,very_high_>=90
+P2RX4,Q99571,182,ALA,A,Extracellular domain,94.56,very_high_>=90
+P2RX4,Q99571,183,GLU,E,Extracellular domain,95.44,very_high_>=90
+P2RX4,Q99571,184,ASN,N,Extracellular domain,96.12,very_high_>=90
+P2RX4,Q99571,185,PHE,F,Extracellular domain,96.69,very_high_>=90
+P2RX4,Q99571,186,THR,T,Extracellular domain,96.12,very_high_>=90
+P2RX4,Q99571,187,LEU,L,Extracellular domain,95.5,very_high_>=90
+P2RX4,Q99571,188,LEU,L,Extracellular domain,94.88,very_high_>=90
+P2RX4,Q99571,189,VAL,V,Extracellular domain,95.25,very_high_>=90
+P2RX4,Q99571,190,LYS,K,Extracellular domain,94.56,very_high_>=90
+P2RX4,Q99571,191,ASN,N,Extracellular domain,95.62,very_high_>=90
+P2RX4,Q99571,192,ASN,N,Extracellular domain,95.25,very_high_>=90
+P2RX4,Q99571,193,ILE,I,Extracellular domain,95.94,very_high_>=90
+P2RX4,Q99571,194,TRP,W,Extracellular domain,96.12,very_high_>=90
+P2RX4,Q99571,195,TYR,Y,Extracellular domain,96.19,very_high_>=90
+P2RX4,Q99571,196,PRO,P,Extracellular domain,95.5,very_high_>=90
+P2RX4,Q99571,197,LYS,K,Extracellular domain,94.62,very_high_>=90
+P2RX4,Q99571,198,PHE,F,Extracellular domain,94.06,very_high_>=90
+P2RX4,Q99571,199,ASN,N,Extracellular domain,94.62,very_high_>=90
+P2RX4,Q99571,200,PHE,F,Extracellular domain,95.06,very_high_>=90
+P2RX4,Q99571,201,SER,S,Extracellular domain,94.56,very_high_>=90
+P2RX4,Q99571,202,LYS,K,Extracellular domain,94.62,very_high_>=90
+P2RX4,Q99571,203,ARG,R,Extracellular domain,94.38,very_high_>=90
+P2RX4,Q99571,204,ASN,N,Extracellular domain,94.69,very_high_>=90
+P2RX4,Q99571,205,ILE,I,Extracellular domain,93.5,very_high_>=90
+P2RX4,Q99571,206,LEU,L,Extracellular domain,89.56,confident_70_90
+P2RX4,Q99571,207,PRO,P,Extracellular domain,85.75,confident_70_90
+P2RX4,Q99571,208,ASN,N,Extracellular domain,86.0,confident_70_90
+P2RX4,Q99571,209,ILE,I,Extracellular domain,87.19,confident_70_90
+P2RX4,Q99571,210,THR,T,Extracellular domain,91.12,very_high_>=90
+P2RX4,Q99571,211,THR,T,Extracellular domain,88.94,confident_70_90
+P2RX4,Q99571,212,THR,T,Extracellular domain,90.81,very_high_>=90
+P2RX4,Q99571,213,TYR,Y,Extracellular domain,91.25,very_high_>=90
+P2RX4,Q99571,214,LEU,L,Extracellular domain,90.19,very_high_>=90
+P2RX4,Q99571,215,LYS,K,Extracellular domain,89.38,confident_70_90
+P2RX4,Q99571,216,SER,S,Extracellular domain,91.81,very_high_>=90
+P2RX4,Q99571,217,CYS,C,Extracellular domain,94.94,very_high_>=90
+P2RX4,Q99571,218,ILE,I,Extracellular domain,95.19,very_high_>=90
+P2RX4,Q99571,219,TYR,Y,Extracellular domain,96.38,very_high_>=90
+P2RX4,Q99571,220,ASP,D,Extracellular domain,94.5,very_high_>=90
+P2RX4,Q99571,221,ALA,A,Extracellular domain,92.19,very_high_>=90
+P2RX4,Q99571,222,LYS,K,Extracellular domain,92.38,very_high_>=90
+P2RX4,Q99571,223,THR,T,Extracellular domain,93.75,very_high_>=90
+P2RX4,Q99571,224,ASP,D,Extracellular domain,93.38,very_high_>=90
+P2RX4,Q99571,225,PRO,P,Extracellular domain,93.44,very_high_>=90
+P2RX4,Q99571,226,PHE,F,Extracellular domain,92.06,very_high_>=90
+P2RX4,Q99571,227,CYS,C,Extracellular domain,95.5,very_high_>=90
+P2RX4,Q99571,228,PRO,P,Extracellular domain,95.31,very_high_>=90
+P2RX4,Q99571,229,ILE,I,Extracellular domain,96.44,very_high_>=90
+P2RX4,Q99571,230,PHE,F,Extracellular domain,96.94,very_high_>=90
+P2RX4,Q99571,231,ARG,R,Extracellular domain,96.94,very_high_>=90
+P2RX4,Q99571,232,LEU,L,Extracellular domain,96.75,very_high_>=90
+P2RX4,Q99571,233,GLY,G,Extracellular domain,95.75,very_high_>=90
+P2RX4,Q99571,234,LYS,K,Extracellular domain,95.75,very_high_>=90
+P2RX4,Q99571,235,ILE,I,Extracellular domain,96.31,very_high_>=90
+P2RX4,Q99571,236,VAL,V,Extracellular domain,95.5,very_high_>=90
+P2RX4,Q99571,237,GLU,E,Extracellular domain,95.5,very_high_>=90
+P2RX4,Q99571,238,ASN,N,Extracellular domain,94.5,very_high_>=90
+P2RX4,Q99571,239,ALA,A,Extracellular domain,93.81,very_high_>=90
+P2RX4,Q99571,240,GLY,G,Extracellular domain,93.0,very_high_>=90
+P2RX4,Q99571,241,HIS,H,Extracellular domain,92.69,very_high_>=90
+P2RX4,Q99571,242,SER,S,Extracellular domain,93.56,very_high_>=90
+P2RX4,Q99571,243,PHE,F,Extracellular domain,94.62,very_high_>=90
+P2RX4,Q99571,244,GLN,Q,Extracellular domain,92.94,very_high_>=90
+P2RX4,Q99571,245,ASP,D,Extracellular domain,90.81,very_high_>=90
+P2RX4,Q99571,246,MET,M,Extracellular domain,92.0,very_high_>=90
+P2RX4,Q99571,247,ALA,A,Extracellular domain,93.81,very_high_>=90
+P2RX4,Q99571,248,VAL,V,Extracellular domain,93.12,very_high_>=90
+P2RX4,Q99571,249,GLU,E,Extracellular domain,90.25,very_high_>=90
+P2RX4,Q99571,250,GLY,G,Extracellular domain,92.62,very_high_>=90
+P2RX4,Q99571,251,GLY,G,Extracellular domain,93.0,very_high_>=90
+P2RX4,Q99571,252,ILE,I,Extracellular domain,94.75,very_high_>=90
+P2RX4,Q99571,253,MET,M,Extracellular domain,95.69,very_high_>=90
+P2RX4,Q99571,254,GLY,G,Extracellular domain,96.06,very_high_>=90
+P2RX4,Q99571,255,ILE,I,Extracellular domain,97.19,very_high_>=90
+P2RX4,Q99571,256,GLN,Q,Extracellular domain,96.69,very_high_>=90
+P2RX4,Q99571,257,VAL,V,Extracellular domain,96.88,very_high_>=90
+P2RX4,Q99571,258,ASN,N,Extracellular domain,96.81,very_high_>=90
+P2RX4,Q99571,259,TRP,W,Extracellular domain,96.12,very_high_>=90
+P2RX4,Q99571,260,ASP,D,Extracellular domain,94.0,very_high_>=90
+P2RX4,Q99571,261,CYS,C,Extracellular domain,95.69,very_high_>=90
+P2RX4,Q99571,262,ASN,N,Extracellular domain,95.0,very_high_>=90
+P2RX4,Q99571,263,LEU,L,Extracellular domain,95.06,very_high_>=90
+P2RX4,Q99571,264,ASP,D,Extracellular domain,93.38,very_high_>=90
+P2RX4,Q99571,265,ARG,R,Extracellular domain,92.31,very_high_>=90
+P2RX4,Q99571,266,ALA,A,Extracellular domain,92.19,very_high_>=90
+P2RX4,Q99571,267,ALA,A,Extracellular domain,89.12,confident_70_90
+P2RX4,Q99571,268,SER,S,Extracellular domain,89.81,confident_70_90
+P2RX4,Q99571,269,LEU,L,Extracellular domain,92.62,very_high_>=90
+P2RX4,Q99571,270,CYS,C,Extracellular domain,94.44,very_high_>=90
+P2RX4,Q99571,271,LEU,L,Extracellular domain,94.44,very_high_>=90
+P2RX4,Q99571,272,PRO,P,Extracellular domain,95.81,very_high_>=90
+P2RX4,Q99571,273,ARG,R,Extracellular domain,95.44,very_high_>=90
+P2RX4,Q99571,274,TYR,Y,Extracellular domain,96.94,very_high_>=90
+P2RX4,Q99571,275,SER,S,Extracellular domain,96.25,very_high_>=90
+P2RX4,Q99571,276,PHE,F,Extracellular domain,96.69,very_high_>=90
+P2RX4,Q99571,277,ARG,R,Extracellular domain,95.19,very_high_>=90
+P2RX4,Q99571,278,ARG,R,Extracellular domain,93.75,very_high_>=90
+P2RX4,Q99571,279,LEU,L,Extracellular domain,92.38,very_high_>=90
+P2RX4,Q99571,280,ASP,D,Extracellular domain,88.25,confident_70_90
+P2RX4,Q99571,281,THR,T,Extracellular domain,72.31,confident_70_90
+P2RX4,Q99571,282,ARG,R,Extracellular domain,67.38,low_50_70
+P2RX4,Q99571,283,ASP,D,Extracellular domain,64.75,low_50_70
+P2RX4,Q99571,284,VAL,V,Extracellular domain,64.75,low_50_70
+P2RX4,Q99571,285,GLU,E,Extracellular domain,59.72,low_50_70
+P2RX4,Q99571,286,HIS,H,Extracellular domain,58.84,low_50_70
+P2RX4,Q99571,287,ASN,N,Extracellular domain,62.62,low_50_70
+P2RX4,Q99571,288,VAL,V,Extracellular domain,63.03,low_50_70
+P2RX4,Q99571,289,SER,S,Extracellular domain,69.12,low_50_70
+P2RX4,Q99571,290,PRO,P,Extracellular domain,76.81,confident_70_90
+P2RX4,Q99571,291,GLY,G,Extracellular domain,84.0,confident_70_90
+P2RX4,Q99571,292,TYR,Y,Extracellular domain,91.19,very_high_>=90
+P2RX4,Q99571,293,ASN,N,Extracellular domain,92.81,very_high_>=90
+P2RX4,Q99571,294,PHE,F,Extracellular domain,94.5,very_high_>=90
+P2RX4,Q99571,295,ARG,R,Extracellular domain,94.56,very_high_>=90
+P2RX4,Q99571,296,PHE,F,Extracellular domain,96.0,very_high_>=90
+P2RX4,Q99571,297,ALA,A,Extracellular domain,95.88,very_high_>=90
+P2RX4,Q99571,298,LYS,K,Extracellular domain,94.81,very_high_>=90
+P2RX4,Q99571,299,TYR,Y,Extracellular domain,95.69,very_high_>=90
+P2RX4,Q99571,300,TYR,Y,Extracellular domain,95.38,very_high_>=90
+P2RX4,Q99571,301,ARG,R,Extracellular domain,93.62,very_high_>=90
+P2RX4,Q99571,302,ASP,D,Extracellular domain,88.56,confident_70_90
+P2RX4,Q99571,303,LEU,L,Extracellular domain,90.0,very_high_>=90
+P2RX4,Q99571,304,ALA,A,Extracellular domain,89.19,confident_70_90
+P2RX4,Q99571,305,GLY,G,Extracellular domain,89.94,confident_70_90
+P2RX4,Q99571,306,ASN,N,Extracellular domain,90.62,very_high_>=90
+P2RX4,Q99571,307,GLU,E,Extracellular domain,94.38,very_high_>=90
+P2RX4,Q99571,308,GLN,Q,Extracellular domain,95.5,very_high_>=90
+P2RX4,Q99571,309,ARG,R,Extracellular domain,95.88,very_high_>=90
+P2RX4,Q99571,310,THR,T,Extracellular domain,95.06,very_high_>=90
+P2RX4,Q99571,311,LEU,L,Extracellular domain,96.38,very_high_>=90
+P2RX4,Q99571,312,ILE,I,Extracellular domain,94.75,very_high_>=90
+P2RX4,Q99571,313,LYS,K,Extracellular domain,95.19,very_high_>=90
+P2RX4,Q99571,314,ALA,A,Extracellular domain,95.06,very_high_>=90
+P2RX4,Q99571,315,TYR,Y,Extracellular domain,95.31,very_high_>=90
+P2RX4,Q99571,316,GLY,G,Extracellular domain,94.81,very_high_>=90
+P2RX4,Q99571,317,ILE,I,Extracellular domain,95.5,very_high_>=90
+P2RX4,Q99571,318,ARG,R,Extracellular domain,95.31,very_high_>=90
+P2RX4,Q99571,319,PHE,F,Extracellular domain,95.81,very_high_>=90
+P2RX4,Q99571,320,ASP,D,Extracellular domain,95.69,very_high_>=90
+P2RX4,Q99571,321,ILE,I,Extracellular domain,96.25,very_high_>=90
+P2RX4,Q99571,322,ILE,I,Extracellular domain,96.44,very_high_>=90
+P2RX4,Q99571,323,VAL,V,Extracellular domain,96.81,very_high_>=90
+P2RX4,Q99571,324,PHE,F,Extracellular domain,96.75,very_high_>=90
+P2RX4,Q99571,325,GLY,G,Extracellular domain,95.25,very_high_>=90
+P2RX4,Q99571,326,LYS,K,Extracellular domain,95.56,very_high_>=90
+P2RX4,Q99571,327,ALA,A,Extracellular domain,96.19,very_high_>=90
+P2RX4,Q99571,328,GLY,G,Extracellular domain,95.94,very_high_>=90
+P2RX4,Q99571,329,LYS,K,Extracellular domain,95.94,very_high_>=90
+P2RX4,Q99571,330,PHE,F,Extracellular domain,96.19,very_high_>=90
+P2RX4,Q99571,331,ASP,D,Extracellular domain,96.12,very_high_>=90
+P2RX4,Q99571,332,ILE,I,Extracellular domain,95.25,very_high_>=90
+P2RX4,Q99571,333,ILE,I,Extracellular domain,95.25,very_high_>=90
+P2RX4,Q99571,334,PRO,P,Extracellular domain,95.0,very_high_>=90
+P2RX4,Q99571,335,THR,T,Extracellular domain,94.94,very_high_>=90
+P2RX4,Q99571,336,MET,M,Extracellular domain,95.62,very_high_>=90
+P2RX4,Q99571,337,ILE,I,Extracellular domain,94.56,very_high_>=90
+P2RX4,Q99571,338,ASN,N,Extracellular domain,94.06,very_high_>=90
+P2RX4,Q99571,339,ILE,I,TM2,93.69,very_high_>=90
+P2RX4,Q99571,340,GLY,G,TM2,94.75,very_high_>=90
+P2RX4,Q99571,341,SER,S,TM2,93.62,very_high_>=90
+P2RX4,Q99571,342,GLY,G,TM2,92.06,very_high_>=90
+P2RX4,Q99571,343,LEU,L,TM2,91.5,very_high_>=90
+P2RX4,Q99571,344,ALA,A,TM2,92.5,very_high_>=90
+P2RX4,Q99571,345,LEU,L,TM2,91.38,very_high_>=90
+P2RX4,Q99571,346,LEU,L,TM2,89.81,confident_70_90
+P2RX4,Q99571,347,GLY,G,TM2,87.69,confident_70_90
+P2RX4,Q99571,348,MET,M,TM2,87.25,confident_70_90
+P2RX4,Q99571,349,ALA,A,TM2,86.56,confident_70_90
+P2RX4,Q99571,350,THR,T,TM2,87.56,confident_70_90
+P2RX4,Q99571,351,VAL,V,TM2,89.31,confident_70_90
+P2RX4,Q99571,352,LEU,L,TM2,87.75,confident_70_90
+P2RX4,Q99571,353,CYS,C,TM2,87.38,confident_70_90
+P2RX4,Q99571,354,ASP,D,TM2,88.62,confident_70_90
+P2RX4,Q99571,355,ILE,I,TM2,89.12,confident_70_90
+P2RX4,Q99571,356,ILE,I,TM2,87.44,confident_70_90
+P2RX4,Q99571,357,VAL,V,TM2,87.62,confident_70_90
+P2RX4,Q99571,358,LEU,L,TM2,86.69,confident_70_90
+P2RX4,Q99571,359,TYR,Y,TM2,87.44,confident_70_90
+P2RX4,Q99571,360,CYS,C,C-terminal,85.5,confident_70_90
+P2RX4,Q99571,361,MET,M,C-terminal,84.88,confident_70_90
+P2RX4,Q99571,362,LYS,K,C-terminal,82.44,confident_70_90
+P2RX4,Q99571,363,LYS,K,C-terminal,82.62,confident_70_90
+P2RX4,Q99571,364,ARG,R,C-terminal,84.19,confident_70_90
+P2RX4,Q99571,365,LEU,L,C-terminal,82.44,confident_70_90
+P2RX4,Q99571,366,TYR,Y,C-terminal,85.56,confident_70_90
+P2RX4,Q99571,367,TYR,Y,C-terminal,83.88,confident_70_90
+P2RX4,Q99571,368,ARG,R,C-terminal,84.31,confident_70_90
+P2RX4,Q99571,369,GLU,E,C-terminal,85.69,confident_70_90
+P2RX4,Q99571,370,LYS,K,C-terminal,85.19,confident_70_90
+P2RX4,Q99571,371,LYS,K,C-terminal,85.12,confident_70_90
+P2RX4,Q99571,372,TYR,Y,C-terminal,86.12,confident_70_90
+P2RX4,Q99571,373,LYS,K,C-terminal,82.31,confident_70_90
+P2RX4,Q99571,374,TYR,Y,C-terminal,78.0,confident_70_90
+P2RX4,Q99571,375,VAL,V,C-terminal,80.0,confident_70_90
+P2RX4,Q99571,376,GLU,E,C-terminal,77.56,confident_70_90
+P2RX4,Q99571,377,ASP,D,C-terminal,73.12,confident_70_90
+P2RX4,Q99571,378,TYR,Y,C-terminal,65.75,low_50_70
+P2RX4,Q99571,379,GLU,E,C-terminal,63.97,low_50_70
+P2RX4,Q99571,380,GLN,Q,C-terminal,56.28,low_50_70
+P2RX4,Q99571,381,GLY,G,C-terminal,55.09,low_50_70
+P2RX4,Q99571,382,LEU,L,C-terminal,52.28,low_50_70
+P2RX4,Q99571,383,ALA,A,C-terminal,52.47,low_50_70
+P2RX4,Q99571,384,SER,S,C-terminal,52.16,low_50_70
+P2RX4,Q99571,385,GLU,E,C-terminal,53.72,low_50_70
+P2RX4,Q99571,386,LEU,L,C-terminal,57.56,low_50_70
+P2RX4,Q99571,387,ASP,D,C-terminal,56.88,low_50_70
+P2RX4,Q99571,388,GLN,Q,C-terminal,40.75,very_low_<50
+P2RX5,Q93086,1,MET,M,N-terminal,45.19,very_low_<50
+P2RX5,Q93086,2,GLY,G,N-terminal,53.88,low_50_70
+P2RX5,Q93086,3,GLN,Q,N-terminal,52.81,low_50_70
+P2RX5,Q93086,4,ALA,A,N-terminal,54.75,low_50_70
+P2RX5,Q93086,5,GLY,G,N-terminal,60.72,low_50_70
+P2RX5,Q93086,6,CYS,C,N-terminal,61.44,low_50_70
+P2RX5,Q93086,7,LYS,K,N-terminal,64.94,low_50_70
+P2RX5,Q93086,8,GLY,G,N-terminal,71.38,confident_70_90
+P2RX5,Q93086,9,LEU,L,N-terminal,68.56,low_50_70
+P2RX5,Q93086,10,CYS,C,N-terminal,69.69,low_50_70
+P2RX5,Q93086,11,LEU,L,N-terminal,76.75,confident_70_90
+P2RX5,Q93086,12,SER,S,N-terminal,80.75,confident_70_90
+P2RX5,Q93086,13,LEU,L,N-terminal,81.69,confident_70_90
+P2RX5,Q93086,14,PHE,F,N-terminal,86.44,confident_70_90
+P2RX5,Q93086,15,ASP,D,N-terminal,88.12,confident_70_90
+P2RX5,Q93086,16,TYR,Y,N-terminal,87.5,confident_70_90
+P2RX5,Q93086,17,LYS,K,N-terminal,88.19,confident_70_90
+P2RX5,Q93086,18,THR,T,N-terminal,89.94,confident_70_90
+P2RX5,Q93086,19,GLU,E,N-terminal,86.62,confident_70_90
+P2RX5,Q93086,20,LYS,K,N-terminal,88.06,confident_70_90
+P2RX5,Q93086,21,TYR,Y,N-terminal,84.88,confident_70_90
+P2RX5,Q93086,22,VAL,V,N-terminal,85.25,confident_70_90
+P2RX5,Q93086,23,ILE,I,N-terminal,85.38,confident_70_90
+P2RX5,Q93086,24,ALA,A,N-terminal,83.5,confident_70_90
+P2RX5,Q93086,25,LYS,K,N-terminal,84.56,confident_70_90
+P2RX5,Q93086,26,ASN,N,N-terminal,85.75,confident_70_90
+P2RX5,Q93086,27,LYS,K,N-terminal,88.88,confident_70_90
+P2RX5,Q93086,28,LYS,K,N-terminal,88.06,confident_70_90
+P2RX5,Q93086,29,VAL,V,N-terminal,87.44,confident_70_90
+P2RX5,Q93086,30,GLY,G,N-terminal,89.75,confident_70_90
+P2RX5,Q93086,31,LEU,L,TM1,92.31,very_high_>=90
+P2RX5,Q93086,32,LEU,L,TM1,91.06,very_high_>=90
+P2RX5,Q93086,33,TYR,Y,TM1,91.31,very_high_>=90
+P2RX5,Q93086,34,ARG,R,TM1,92.94,very_high_>=90
+P2RX5,Q93086,35,LEU,L,TM1,93.94,very_high_>=90
+P2RX5,Q93086,36,LEU,L,TM1,92.19,very_high_>=90
+P2RX5,Q93086,37,GLN,Q,TM1,92.25,very_high_>=90
+P2RX5,Q93086,38,ALA,A,TM1,93.69,very_high_>=90
+P2RX5,Q93086,39,SER,S,TM1,93.0,very_high_>=90
+P2RX5,Q93086,40,ILE,I,TM1,92.44,very_high_>=90
+P2RX5,Q93086,41,LEU,L,TM1,93.06,very_high_>=90
+P2RX5,Q93086,42,ALA,A,TM1,94.56,very_high_>=90
+P2RX5,Q93086,43,TYR,Y,TM1,93.38,very_high_>=90
+P2RX5,Q93086,44,LEU,L,TM1,93.25,very_high_>=90
+P2RX5,Q93086,45,VAL,V,TM1,93.81,very_high_>=90
+P2RX5,Q93086,46,VAL,V,TM1,95.25,very_high_>=90
+P2RX5,Q93086,47,TRP,W,TM1,95.06,very_high_>=90
+P2RX5,Q93086,48,VAL,V,TM1,94.5,very_high_>=90
+P2RX5,Q93086,49,PHE,F,TM1,93.69,very_high_>=90
+P2RX5,Q93086,50,LEU,L,TM1,92.19,very_high_>=90
+P2RX5,Q93086,51,ILE,I,TM1,93.69,very_high_>=90
+P2RX5,Q93086,52,LYS,K,Extracellular domain,93.44,very_high_>=90
+P2RX5,Q93086,53,LYS,K,Extracellular domain,94.19,very_high_>=90
+P2RX5,Q93086,54,GLY,G,Extracellular domain,92.88,very_high_>=90
+P2RX5,Q93086,55,TYR,Y,Extracellular domain,94.69,very_high_>=90
+P2RX5,Q93086,56,GLN,Q,Extracellular domain,95.56,very_high_>=90
+P2RX5,Q93086,57,ASP,D,Extracellular domain,95.5,very_high_>=90
+P2RX5,Q93086,58,VAL,V,Extracellular domain,95.25,very_high_>=90
+P2RX5,Q93086,59,ASP,D,Extracellular domain,95.19,very_high_>=90
+P2RX5,Q93086,60,THR,T,Extracellular domain,94.31,very_high_>=90
+P2RX5,Q93086,61,SER,S,Extracellular domain,92.62,very_high_>=90
+P2RX5,Q93086,62,LEU,L,Extracellular domain,93.25,very_high_>=90
+P2RX5,Q93086,63,GLN,Q,Extracellular domain,95.62,very_high_>=90
+P2RX5,Q93086,64,SER,S,Extracellular domain,95.31,very_high_>=90
+P2RX5,Q93086,65,ALA,A,Extracellular domain,95.31,very_high_>=90
+P2RX5,Q93086,66,VAL,V,Extracellular domain,96.12,very_high_>=90
+P2RX5,Q93086,67,ILE,I,Extracellular domain,95.06,very_high_>=90
+P2RX5,Q93086,68,THR,T,Extracellular domain,96.06,very_high_>=90
+P2RX5,Q93086,69,LYS,K,Extracellular domain,95.19,very_high_>=90
+P2RX5,Q93086,70,VAL,V,Extracellular domain,95.56,very_high_>=90
+P2RX5,Q93086,71,LYS,K,Extracellular domain,94.56,very_high_>=90
+P2RX5,Q93086,72,GLY,G,Extracellular domain,94.25,very_high_>=90
+P2RX5,Q93086,73,VAL,V,Extracellular domain,95.12,very_high_>=90
+P2RX5,Q93086,74,ALA,A,Extracellular domain,94.0,very_high_>=90
+P2RX5,Q93086,75,PHE,F,Extracellular domain,92.25,very_high_>=90
+P2RX5,Q93086,76,THR,T,Extracellular domain,90.12,very_high_>=90
+P2RX5,Q93086,77,ASN,N,Extracellular domain,88.25,confident_70_90
+P2RX5,Q93086,78,THR,T,Extracellular domain,82.94,confident_70_90
+P2RX5,Q93086,79,SER,S,Extracellular domain,79.5,confident_70_90
+P2RX5,Q93086,80,ASP,D,Extracellular domain,75.56,confident_70_90
+P2RX5,Q93086,81,LEU,L,Extracellular domain,81.38,confident_70_90
+P2RX5,Q93086,82,GLY,G,Extracellular domain,85.5,confident_70_90
+P2RX5,Q93086,83,GLN,Q,Extracellular domain,90.25,very_high_>=90
+P2RX5,Q93086,84,ARG,R,Extracellular domain,90.25,very_high_>=90
+P2RX5,Q93086,85,ILE,I,Extracellular domain,93.44,very_high_>=90
+P2RX5,Q93086,86,TRP,W,Extracellular domain,93.81,very_high_>=90
+P2RX5,Q93086,87,ASP,D,Extracellular domain,95.06,very_high_>=90
+P2RX5,Q93086,88,VAL,V,Extracellular domain,94.5,very_high_>=90
+P2RX5,Q93086,89,ALA,A,Extracellular domain,93.75,very_high_>=90
+P2RX5,Q93086,90,ASP,D,Extracellular domain,93.5,very_high_>=90
+P2RX5,Q93086,91,TYR,Y,Extracellular domain,93.62,very_high_>=90
+P2RX5,Q93086,92,VAL,V,Extracellular domain,95.25,very_high_>=90
+P2RX5,Q93086,93,ILE,I,Extracellular domain,93.81,very_high_>=90
+P2RX5,Q93086,94,PRO,P,Extracellular domain,94.38,very_high_>=90
+P2RX5,Q93086,95,ALA,A,Extracellular domain,90.0,very_high_>=90
+P2RX5,Q93086,96,GLN,Q,Extracellular domain,89.31,confident_70_90
+P2RX5,Q93086,97,GLY,G,Extracellular domain,78.75,confident_70_90
+P2RX5,Q93086,98,GLU,E,Extracellular domain,90.31,very_high_>=90
+P2RX5,Q93086,99,ASN,N,Extracellular domain,93.25,very_high_>=90
+P2RX5,Q93086,100,VAL,V,Extracellular domain,95.81,very_high_>=90
+P2RX5,Q93086,101,PHE,F,Extracellular domain,95.31,very_high_>=90
+P2RX5,Q93086,102,PHE,F,Extracellular domain,95.75,very_high_>=90
+P2RX5,Q93086,103,VAL,V,Extracellular domain,95.81,very_high_>=90
+P2RX5,Q93086,104,VAL,V,Extracellular domain,94.81,very_high_>=90
+P2RX5,Q93086,105,THR,T,Extracellular domain,93.75,very_high_>=90
+P2RX5,Q93086,106,ASN,N,Extracellular domain,91.44,very_high_>=90
+P2RX5,Q93086,107,LEU,L,Extracellular domain,89.38,confident_70_90
+P2RX5,Q93086,108,ILE,I,Extracellular domain,89.19,confident_70_90
+P2RX5,Q93086,109,VAL,V,Extracellular domain,89.38,confident_70_90
+P2RX5,Q93086,110,THR,T,Extracellular domain,91.94,very_high_>=90
+P2RX5,Q93086,111,PRO,P,Extracellular domain,91.25,very_high_>=90
+P2RX5,Q93086,112,ASN,N,Extracellular domain,91.94,very_high_>=90
+P2RX5,Q93086,113,GLN,Q,Extracellular domain,94.69,very_high_>=90
+P2RX5,Q93086,114,ARG,R,Extracellular domain,94.94,very_high_>=90
+P2RX5,Q93086,115,GLN,Q,Extracellular domain,94.06,very_high_>=90
+P2RX5,Q93086,116,ASN,N,Extracellular domain,93.94,very_high_>=90
+P2RX5,Q93086,117,VAL,V,Extracellular domain,94.88,very_high_>=90
+P2RX5,Q93086,118,CYS,C,Extracellular domain,94.31,very_high_>=90
+P2RX5,Q93086,119,ALA,A,Extracellular domain,93.25,very_high_>=90
+P2RX5,Q93086,120,GLU,E,Extracellular domain,92.69,very_high_>=90
+P2RX5,Q93086,121,ASN,N,Extracellular domain,89.56,confident_70_90
+P2RX5,Q93086,122,GLU,E,Extracellular domain,86.69,confident_70_90
+P2RX5,Q93086,123,GLY,G,Extracellular domain,84.19,confident_70_90
+P2RX5,Q93086,124,ILE,I,Extracellular domain,88.5,confident_70_90
+P2RX5,Q93086,125,PRO,P,Extracellular domain,89.12,confident_70_90
+P2RX5,Q93086,126,ASP,D,Extracellular domain,90.56,very_high_>=90
+P2RX5,Q93086,127,GLY,G,Extracellular domain,88.88,confident_70_90
+P2RX5,Q93086,128,ALA,A,Extracellular domain,91.75,very_high_>=90
+P2RX5,Q93086,129,CYS,C,Extracellular domain,92.31,very_high_>=90
+P2RX5,Q93086,130,SER,S,Extracellular domain,90.5,very_high_>=90
+P2RX5,Q93086,131,LYS,K,Extracellular domain,90.94,very_high_>=90
+P2RX5,Q93086,132,ASP,D,Extracellular domain,92.12,very_high_>=90
+P2RX5,Q93086,133,SER,S,Extracellular domain,90.94,very_high_>=90
+P2RX5,Q93086,134,ASP,D,Extracellular domain,91.19,very_high_>=90
+P2RX5,Q93086,135,CYS,C,Extracellular domain,92.69,very_high_>=90
+P2RX5,Q93086,136,HIS,H,Extracellular domain,93.56,very_high_>=90
+P2RX5,Q93086,137,ALA,A,Extracellular domain,93.31,very_high_>=90
+P2RX5,Q93086,138,GLY,G,Extracellular domain,91.88,very_high_>=90
+P2RX5,Q93086,139,GLU,E,Extracellular domain,93.06,very_high_>=90
+P2RX5,Q93086,140,ALA,A,Extracellular domain,94.19,very_high_>=90
+P2RX5,Q93086,141,VAL,V,Extracellular domain,91.06,very_high_>=90
+P2RX5,Q93086,142,THR,T,Extracellular domain,89.88,confident_70_90
+P2RX5,Q93086,143,ALA,A,Extracellular domain,86.62,confident_70_90
+P2RX5,Q93086,144,GLY,G,Extracellular domain,89.0,confident_70_90
+P2RX5,Q93086,145,ASN,N,Extracellular domain,92.62,very_high_>=90
+P2RX5,Q93086,146,GLY,G,Extracellular domain,93.44,very_high_>=90
+P2RX5,Q93086,147,VAL,V,Extracellular domain,95.81,very_high_>=90
+P2RX5,Q93086,148,LYS,K,Extracellular domain,95.75,very_high_>=90
+P2RX5,Q93086,149,THR,T,Extracellular domain,95.12,very_high_>=90
+P2RX5,Q93086,150,GLY,G,Extracellular domain,93.75,very_high_>=90
+P2RX5,Q93086,151,ARG,R,Extracellular domain,94.5,very_high_>=90
+P2RX5,Q93086,152,CYS,C,Extracellular domain,93.5,very_high_>=90
+P2RX5,Q93086,153,LEU,L,Extracellular domain,91.69,very_high_>=90
+P2RX5,Q93086,154,ARG,R,Extracellular domain,85.44,confident_70_90
+P2RX5,Q93086,155,ARG,R,Extracellular domain,78.5,confident_70_90
+P2RX5,Q93086,156,GLU,E,Extracellular domain,69.06,low_50_70
+P2RX5,Q93086,157,ASN,N,Extracellular domain,69.69,low_50_70
+P2RX5,Q93086,158,LEU,L,Extracellular domain,73.56,confident_70_90
+P2RX5,Q93086,159,ALA,A,Extracellular domain,71.44,confident_70_90
+P2RX5,Q93086,160,ARG,R,Extracellular domain,82.88,confident_70_90
+P2RX5,Q93086,161,GLY,G,Extracellular domain,89.12,confident_70_90
+P2RX5,Q93086,162,THR,T,Extracellular domain,92.94,very_high_>=90
+P2RX5,Q93086,163,CYS,C,Extracellular domain,94.25,very_high_>=90
+P2RX5,Q93086,164,GLU,E,Extracellular domain,95.31,very_high_>=90
+P2RX5,Q93086,165,ILE,I,Extracellular domain,95.94,very_high_>=90
+P2RX5,Q93086,166,PHE,F,Extracellular domain,96.38,very_high_>=90
+P2RX5,Q93086,167,ALA,A,Extracellular domain,95.31,very_high_>=90
+P2RX5,Q93086,168,TRP,W,Extracellular domain,95.5,very_high_>=90
+P2RX5,Q93086,169,CYS,C,Extracellular domain,94.44,very_high_>=90
+P2RX5,Q93086,170,PRO,P,Extracellular domain,93.38,very_high_>=90
+P2RX5,Q93086,171,LEU,L,Extracellular domain,92.5,very_high_>=90
+P2RX5,Q93086,172,GLU,E,Extracellular domain,88.19,confident_70_90
+P2RX5,Q93086,173,THR,T,Extracellular domain,75.94,confident_70_90
+P2RX5,Q93086,174,SER,S,Extracellular domain,65.62,low_50_70
+P2RX5,Q93086,175,SER,S,Extracellular domain,67.62,low_50_70
+P2RX5,Q93086,176,ARG,R,Extracellular domain,69.5,low_50_70
+P2RX5,Q93086,177,PRO,P,Extracellular domain,69.75,low_50_70
+P2RX5,Q93086,178,GLU,E,Extracellular domain,74.38,confident_70_90
+P2RX5,Q93086,179,GLU,E,Extracellular domain,78.62,confident_70_90
+P2RX5,Q93086,180,PRO,P,Extracellular domain,78.62,confident_70_90
+P2RX5,Q93086,181,PHE,F,Extracellular domain,83.56,confident_70_90
+P2RX5,Q93086,182,LEU,L,Extracellular domain,89.06,confident_70_90
+P2RX5,Q93086,183,LYS,K,Extracellular domain,88.62,confident_70_90
+P2RX5,Q93086,184,GLU,E,Extracellular domain,91.44,very_high_>=90
+P2RX5,Q93086,185,ALA,A,Extracellular domain,93.75,very_high_>=90
+P2RX5,Q93086,186,GLU,E,Extracellular domain,94.44,very_high_>=90
+P2RX5,Q93086,187,ASP,D,Extracellular domain,94.94,very_high_>=90
+P2RX5,Q93086,188,PHE,F,Extracellular domain,96.31,very_high_>=90
+P2RX5,Q93086,189,THR,T,Extracellular domain,95.62,very_high_>=90
+P2RX5,Q93086,190,ILE,I,Extracellular domain,95.56,very_high_>=90
+P2RX5,Q93086,191,PHE,F,Extracellular domain,94.69,very_high_>=90
+P2RX5,Q93086,192,ILE,I,Extracellular domain,95.56,very_high_>=90
+P2RX5,Q93086,193,LYS,K,Extracellular domain,94.19,very_high_>=90
+P2RX5,Q93086,194,ASN,N,Extracellular domain,95.69,very_high_>=90
+P2RX5,Q93086,195,HIS,H,Extracellular domain,94.88,very_high_>=90
+P2RX5,Q93086,196,ILE,I,Extracellular domain,95.5,very_high_>=90
+P2RX5,Q93086,197,ARG,R,Extracellular domain,96.12,very_high_>=90
+P2RX5,Q93086,198,PHE,F,Extracellular domain,96.19,very_high_>=90
+P2RX5,Q93086,199,PRO,P,Extracellular domain,95.25,very_high_>=90
+P2RX5,Q93086,200,LYS,K,Extracellular domain,93.75,very_high_>=90
+P2RX5,Q93086,201,PHE,F,Extracellular domain,93.25,very_high_>=90
+P2RX5,Q93086,202,ASN,N,Extracellular domain,93.56,very_high_>=90
+P2RX5,Q93086,203,PHE,F,Extracellular domain,93.88,very_high_>=90
+P2RX5,Q93086,204,SER,S,Extracellular domain,93.38,very_high_>=90
+P2RX5,Q93086,205,LYS,K,Extracellular domain,93.06,very_high_>=90
+P2RX5,Q93086,206,SER,S,Extracellular domain,92.69,very_high_>=90
+P2RX5,Q93086,207,ASN,N,Extracellular domain,92.31,very_high_>=90
+P2RX5,Q93086,208,VAL,V,Extracellular domain,87.25,confident_70_90
+P2RX5,Q93086,209,MET,M,Extracellular domain,77.06,confident_70_90
+P2RX5,Q93086,210,ASP,D,Extracellular domain,67.81,low_50_70
+P2RX5,Q93086,211,VAL,V,Extracellular domain,62.66,low_50_70
+P2RX5,Q93086,212,LYS,K,Extracellular domain,61.62,low_50_70
+P2RX5,Q93086,213,ASP,D,Extracellular domain,67.69,low_50_70
+P2RX5,Q93086,214,ARG,R,Extracellular domain,75.62,confident_70_90
+P2RX5,Q93086,215,SER,S,Extracellular domain,78.25,confident_70_90
+P2RX5,Q93086,216,PHE,F,Extracellular domain,82.0,confident_70_90
+P2RX5,Q93086,217,LEU,L,Extracellular domain,83.12,confident_70_90
+P2RX5,Q93086,218,LYS,K,Extracellular domain,82.94,confident_70_90
+P2RX5,Q93086,219,SER,S,Extracellular domain,85.19,confident_70_90
+P2RX5,Q93086,220,CYS,C,Extracellular domain,90.5,very_high_>=90
+P2RX5,Q93086,221,HIS,H,Extracellular domain,90.5,very_high_>=90
+P2RX5,Q93086,222,PHE,F,Extracellular domain,92.75,very_high_>=90
+P2RX5,Q93086,223,GLY,G,Extracellular domain,89.06,confident_70_90
+P2RX5,Q93086,224,PRO,P,Extracellular domain,81.25,confident_70_90
+P2RX5,Q93086,225,LYS,K,Extracellular domain,82.56,confident_70_90
+P2RX5,Q93086,226,ASN,N,Extracellular domain,86.56,confident_70_90
+P2RX5,Q93086,227,HIS,H,Extracellular domain,85.81,confident_70_90
+P2RX5,Q93086,228,TYR,Y,Extracellular domain,86.06,confident_70_90
+P2RX5,Q93086,229,CYS,C,Extracellular domain,92.0,very_high_>=90
+P2RX5,Q93086,230,PRO,P,Extracellular domain,93.31,very_high_>=90
+P2RX5,Q93086,231,ILE,I,Extracellular domain,94.62,very_high_>=90
+P2RX5,Q93086,232,PHE,F,Extracellular domain,95.75,very_high_>=90
+P2RX5,Q93086,233,ARG,R,Extracellular domain,95.5,very_high_>=90
+P2RX5,Q93086,234,LEU,L,Extracellular domain,95.5,very_high_>=90
+P2RX5,Q93086,235,GLY,G,Extracellular domain,94.75,very_high_>=90
+P2RX5,Q93086,236,SER,S,Extracellular domain,95.0,very_high_>=90
+P2RX5,Q93086,237,VAL,V,Extracellular domain,95.56,very_high_>=90
+P2RX5,Q93086,238,ILE,I,Extracellular domain,94.75,very_high_>=90
+P2RX5,Q93086,239,ARG,R,Extracellular domain,94.94,very_high_>=90
+P2RX5,Q93086,240,TRP,W,Extracellular domain,94.38,very_high_>=90
+P2RX5,Q93086,241,ALA,A,Extracellular domain,93.75,very_high_>=90
+P2RX5,Q93086,242,GLY,G,Extracellular domain,92.19,very_high_>=90
+P2RX5,Q93086,243,SER,S,Extracellular domain,89.56,confident_70_90
+P2RX5,Q93086,244,ASP,D,Extracellular domain,91.31,very_high_>=90
+P2RX5,Q93086,245,PHE,F,Extracellular domain,92.25,very_high_>=90
+P2RX5,Q93086,246,GLN,Q,Extracellular domain,89.62,confident_70_90
+P2RX5,Q93086,247,ASP,D,Extracellular domain,87.25,confident_70_90
+P2RX5,Q93086,248,ILE,I,Extracellular domain,90.56,very_high_>=90
+P2RX5,Q93086,249,ALA,A,Extracellular domain,91.69,very_high_>=90
+P2RX5,Q93086,250,LEU,L,Extracellular domain,88.81,confident_70_90
+P2RX5,Q93086,251,GLU,E,Extracellular domain,85.62,confident_70_90
+P2RX5,Q93086,252,GLY,G,Extracellular domain,90.88,very_high_>=90
+P2RX5,Q93086,253,GLY,G,Extracellular domain,91.88,very_high_>=90
+P2RX5,Q93086,254,VAL,V,Extracellular domain,94.69,very_high_>=90
+P2RX5,Q93086,255,ILE,I,Extracellular domain,95.81,very_high_>=90
+P2RX5,Q93086,256,GLY,G,Extracellular domain,96.38,very_high_>=90
+P2RX5,Q93086,257,ILE,I,Extracellular domain,97.06,very_high_>=90
+P2RX5,Q93086,258,ASN,N,Extracellular domain,96.5,very_high_>=90
+P2RX5,Q93086,259,ILE,I,Extracellular domain,96.56,very_high_>=90
+P2RX5,Q93086,260,GLU,E,Extracellular domain,96.44,very_high_>=90
+P2RX5,Q93086,261,TRP,W,Extracellular domain,95.88,very_high_>=90
+P2RX5,Q93086,262,ASN,N,Extracellular domain,94.62,very_high_>=90
+P2RX5,Q93086,263,CYS,C,Extracellular domain,95.25,very_high_>=90
+P2RX5,Q93086,264,ASP,D,Extracellular domain,95.06,very_high_>=90
+P2RX5,Q93086,265,LEU,L,Extracellular domain,94.44,very_high_>=90
+P2RX5,Q93086,266,ASP,D,Extracellular domain,93.25,very_high_>=90
+P2RX5,Q93086,267,LYS,K,Extracellular domain,91.88,very_high_>=90
+P2RX5,Q93086,268,ALA,A,Extracellular domain,91.56,very_high_>=90
+P2RX5,Q93086,269,ALA,A,Extracellular domain,87.81,confident_70_90
+P2RX5,Q93086,270,SER,S,Extracellular domain,86.06,confident_70_90
+P2RX5,Q93086,271,GLU,E,Extracellular domain,90.0,very_high_>=90
+P2RX5,Q93086,272,CYS,C,Extracellular domain,93.0,very_high_>=90
+P2RX5,Q93086,273,HIS,H,Extracellular domain,92.12,very_high_>=90
+P2RX5,Q93086,274,PRO,P,Extracellular domain,94.56,very_high_>=90
+P2RX5,Q93086,275,HIS,H,Extracellular domain,94.25,very_high_>=90
+P2RX5,Q93086,276,TYR,Y,Extracellular domain,95.12,very_high_>=90
+P2RX5,Q93086,277,SER,S,Extracellular domain,95.12,very_high_>=90
+P2RX5,Q93086,278,PHE,F,Extracellular domain,95.62,very_high_>=90
+P2RX5,Q93086,279,SER,S,Extracellular domain,94.75,very_high_>=90
+P2RX5,Q93086,280,ARG,R,Extracellular domain,93.06,very_high_>=90
+P2RX5,Q93086,281,LEU,L,Extracellular domain,92.0,very_high_>=90
+P2RX5,Q93086,282,ASP,D,Extracellular domain,87.0,confident_70_90
+P2RX5,Q93086,283,ASN,N,Extracellular domain,74.81,confident_70_90
+P2RX5,Q93086,284,LYS,K,Extracellular domain,68.44,low_50_70
+P2RX5,Q93086,285,LEU,L,Extracellular domain,58.0,low_50_70
+P2RX5,Q93086,286,SER,S,Extracellular domain,56.5,low_50_70
+P2RX5,Q93086,287,LYS,K,Extracellular domain,55.97,low_50_70
+P2RX5,Q93086,288,SER,S,Extracellular domain,56.53,low_50_70
+P2RX5,Q93086,289,VAL,V,Extracellular domain,60.53,low_50_70
+P2RX5,Q93086,290,SER,S,Extracellular domain,65.69,low_50_70
+P2RX5,Q93086,291,SER,S,Extracellular domain,71.88,confident_70_90
+P2RX5,Q93086,292,GLY,G,Extracellular domain,82.06,confident_70_90
+P2RX5,Q93086,293,TYR,Y,Extracellular domain,88.75,confident_70_90
+P2RX5,Q93086,294,ASN,N,Extracellular domain,91.12,very_high_>=90
+P2RX5,Q93086,295,PHE,F,Extracellular domain,93.19,very_high_>=90
+P2RX5,Q93086,296,ARG,R,Extracellular domain,93.62,very_high_>=90
+P2RX5,Q93086,297,PHE,F,Extracellular domain,95.19,very_high_>=90
+P2RX5,Q93086,298,ALA,A,Extracellular domain,95.25,very_high_>=90
+P2RX5,Q93086,299,ARG,R,Extracellular domain,94.69,very_high_>=90
+P2RX5,Q93086,300,TYR,Y,Extracellular domain,96.0,very_high_>=90
+P2RX5,Q93086,301,TYR,Y,Extracellular domain,96.12,very_high_>=90
+P2RX5,Q93086,302,ARG,R,Extracellular domain,95.25,very_high_>=90
+P2RX5,Q93086,303,ASP,D,Extracellular domain,92.44,very_high_>=90
+P2RX5,Q93086,304,ALA,A,Extracellular domain,94.25,very_high_>=90
+P2RX5,Q93086,305,ALA,A,Extracellular domain,92.75,very_high_>=90
+P2RX5,Q93086,306,GLY,G,Extracellular domain,91.56,very_high_>=90
+P2RX5,Q93086,307,VAL,V,Extracellular domain,92.88,very_high_>=90
+P2RX5,Q93086,308,GLU,E,Extracellular domain,94.75,very_high_>=90
+P2RX5,Q93086,309,PHE,F,Extracellular domain,96.0,very_high_>=90
+P2RX5,Q93086,310,ARG,R,Extracellular domain,96.19,very_high_>=90
+P2RX5,Q93086,311,THR,T,Extracellular domain,94.19,very_high_>=90
+P2RX5,Q93086,312,LEU,L,Extracellular domain,94.94,very_high_>=90
+P2RX5,Q93086,313,MET,M,Extracellular domain,91.81,very_high_>=90
+P2RX5,Q93086,314,LYS,K,Extracellular domain,92.62,very_high_>=90
+P2RX5,Q93086,315,ALA,A,Extracellular domain,92.75,very_high_>=90
+P2RX5,Q93086,316,TYR,Y,Extracellular domain,92.81,very_high_>=90
+P2RX5,Q93086,317,GLY,G,Extracellular domain,93.12,very_high_>=90
+P2RX5,Q93086,318,ILE,I,Extracellular domain,95.12,very_high_>=90
+P2RX5,Q93086,319,ARG,R,Extracellular domain,95.5,very_high_>=90
+P2RX5,Q93086,320,PHE,F,TM2,96.56,very_high_>=90
+P2RX5,Q93086,321,ASP,D,TM2,96.56,very_high_>=90
+P2RX5,Q93086,322,VAL,V,TM2,97.06,very_high_>=90
+P2RX5,Q93086,323,MET,M,TM2,96.44,very_high_>=90
+P2RX5,Q93086,324,VAL,V,TM2,96.81,very_high_>=90
+P2RX5,Q93086,325,ASN,N,TM2,96.06,very_high_>=90
+P2RX5,Q93086,326,GLY,G,TM2,95.0,very_high_>=90
+P2RX5,Q93086,327,LYS,K,TM2,95.5,very_high_>=90
+P2RX5,Q93086,328,ALA,A,TM2,95.94,very_high_>=90
+P2RX5,Q93086,329,GLY,G,TM2,95.81,very_high_>=90
+P2RX5,Q93086,330,LYS,K,TM2,95.88,very_high_>=90
+P2RX5,Q93086,331,PHE,F,TM2,95.75,very_high_>=90
+P2RX5,Q93086,332,SER,S,TM2,96.12,very_high_>=90
+P2RX5,Q93086,333,ILE,I,TM2,94.56,very_high_>=90
+P2RX5,Q93086,334,ILE,I,TM2,94.62,very_high_>=90
+P2RX5,Q93086,335,PRO,P,TM2,94.5,very_high_>=90
+P2RX5,Q93086,336,THR,T,TM2,94.38,very_high_>=90
+P2RX5,Q93086,337,ILE,I,TM2,95.69,very_high_>=90
+P2RX5,Q93086,338,ILE,I,TM2,94.69,very_high_>=90
+P2RX5,Q93086,339,ASN,N,TM2,93.38,very_high_>=90
+P2RX5,Q93086,340,VAL,V,TM2,92.94,very_high_>=90
+P2RX5,Q93086,341,GLY,G,TM2,93.25,very_high_>=90
+P2RX5,Q93086,342,SER,S,TM2,92.06,very_high_>=90
+P2RX5,Q93086,343,GLY,G,TM2,90.38,very_high_>=90
+P2RX5,Q93086,344,VAL,V,TM2,90.06,very_high_>=90
+P2RX5,Q93086,345,ALA,A,TM2,91.62,very_high_>=90
+P2RX5,Q93086,346,LEU,L,TM2,90.31,very_high_>=90
+P2RX5,Q93086,347,MET,M,TM2,88.5,confident_70_90
+P2RX5,Q93086,348,GLY,G,TM2,88.19,confident_70_90
+P2RX5,Q93086,349,ALA,A,TM2,88.38,confident_70_90
+P2RX5,Q93086,350,GLY,G,TM2,87.31,confident_70_90
+P2RX5,Q93086,351,ALA,A,TM2,87.44,confident_70_90
+P2RX5,Q93086,352,PHE,F,TM2,89.19,confident_70_90
+P2RX5,Q93086,353,PHE,F,TM2,88.56,confident_70_90
+P2RX5,Q93086,354,CYS,C,TM2,88.0,confident_70_90
+P2RX5,Q93086,355,ASP,D,TM2,87.81,confident_70_90
+P2RX5,Q93086,356,LEU,L,TM2,87.81,confident_70_90
+P2RX5,Q93086,357,VAL,V,TM2,87.25,confident_70_90
+P2RX5,Q93086,358,LEU,L,TM2,86.44,confident_70_90
+P2RX5,Q93086,359,ILE,I,TM2,86.69,confident_70_90
+P2RX5,Q93086,360,TYR,Y,TM2,85.94,confident_70_90
+P2RX5,Q93086,361,LEU,L,TM2,85.5,confident_70_90
+P2RX5,Q93086,362,ILE,I,TM2,84.5,confident_70_90
+P2RX5,Q93086,363,LYS,K,C-terminal,78.62,confident_70_90
+P2RX5,Q93086,364,LYS,K,C-terminal,79.75,confident_70_90
+P2RX5,Q93086,365,ARG,R,C-terminal,82.44,confident_70_90
+P2RX5,Q93086,366,GLU,E,C-terminal,80.38,confident_70_90
+P2RX5,Q93086,367,PHE,F,C-terminal,84.44,confident_70_90
+P2RX5,Q93086,368,TYR,Y,C-terminal,82.56,confident_70_90
+P2RX5,Q93086,369,ARG,R,C-terminal,84.75,confident_70_90
+P2RX5,Q93086,370,ASP,D,C-terminal,84.62,confident_70_90
+P2RX5,Q93086,371,LYS,K,C-terminal,85.5,confident_70_90
+P2RX5,Q93086,372,LYS,K,C-terminal,84.94,confident_70_90
+P2RX5,Q93086,373,TYR,Y,C-terminal,86.94,confident_70_90
+P2RX5,Q93086,374,GLU,E,C-terminal,85.31,confident_70_90
+P2RX5,Q93086,375,GLU,E,C-terminal,80.81,confident_70_90
+P2RX5,Q93086,376,VAL,V,C-terminal,82.31,confident_70_90
+P2RX5,Q93086,377,ARG,R,C-terminal,77.62,confident_70_90
+P2RX5,Q93086,378,GLY,G,C-terminal,73.31,confident_70_90
+P2RX5,Q93086,379,LEU,L,C-terminal,69.44,low_50_70
+P2RX5,Q93086,380,GLU,E,C-terminal,65.69,low_50_70
+P2RX5,Q93086,381,ASP,D,C-terminal,61.62,low_50_70
+P2RX5,Q93086,382,SER,S,C-terminal,60.12,low_50_70
+P2RX5,Q93086,383,SER,S,C-terminal,61.12,low_50_70
+P2RX5,Q93086,384,GLN,Q,C-terminal,59.91,low_50_70
+P2RX5,Q93086,385,GLU,E,C-terminal,62.22,low_50_70
+P2RX5,Q93086,386,ALA,A,C-terminal,63.81,low_50_70
+P2RX5,Q93086,387,GLU,E,C-terminal,63.12,low_50_70
+P2RX5,Q93086,388,ASP,D,C-terminal,66.44,low_50_70
+P2RX5,Q93086,389,GLU,E,C-terminal,65.56,low_50_70
+P2RX5,Q93086,390,ALA,A,C-terminal,59.0,low_50_70
+P2RX5,Q93086,391,SER,S,C-terminal,58.47,low_50_70
+P2RX5,Q93086,392,GLY,G,C-terminal,52.38,low_50_70
+P2RX5,Q93086,393,LEU,L,C-terminal,56.25,low_50_70
+P2RX5,Q93086,394,GLY,G,C-terminal,38.22,very_low_<50
+P2RX5,Q93086,395,LEU,L,C-terminal,42.78,very_low_<50
+P2RX5,Q93086,396,SER,S,C-terminal,35.56,very_low_<50
+P2RX5,Q93086,397,GLU,E,C-terminal,38.0,very_low_<50
+P2RX5,Q93086,398,GLN,Q,C-terminal,35.28,very_low_<50
+P2RX5,Q93086,399,LEU,L,C-terminal,35.91,very_low_<50
+P2RX5,Q93086,400,THR,T,C-terminal,32.03,very_low_<50
+P2RX5,Q93086,401,SER,S,C-terminal,34.75,very_low_<50
+P2RX5,Q93086,402,GLY,G,C-terminal,36.72,very_low_<50
+P2RX5,Q93086,403,PRO,P,C-terminal,39.97,very_low_<50
+P2RX5,Q93086,404,GLY,G,C-terminal,31.23,very_low_<50
+P2RX5,Q93086,405,LEU,L,C-terminal,33.66,very_low_<50
+P2RX5,Q93086,406,LEU,L,C-terminal,30.19,very_low_<50
+P2RX5,Q93086,407,GLY,G,C-terminal,31.98,very_low_<50
+P2RX5,Q93086,408,MET,M,C-terminal,31.48,very_low_<50
+P2RX5,Q93086,409,PRO,P,C-terminal,34.38,very_low_<50
+P2RX5,Q93086,410,GLU,E,C-terminal,31.92,very_low_<50
+P2RX5,Q93086,411,GLN,Q,C-terminal,26.11,very_low_<50
+P2RX5,Q93086,412,GLN,Q,C-terminal,28.19,very_low_<50
+P2RX5,Q93086,413,GLU,E,C-terminal,26.91,very_low_<50
+P2RX5,Q93086,414,LEU,L,C-terminal,29.52,very_low_<50
+P2RX5,Q93086,415,GLN,Q,C-terminal,30.14,very_low_<50
+P2RX5,Q93086,416,GLU,E,C-terminal,27.92,very_low_<50
+P2RX5,Q93086,417,PRO,P,C-terminal,41.44,very_low_<50
+P2RX5,Q93086,418,PRO,P,C-terminal,35.53,very_low_<50
+P2RX5,Q93086,419,GLU,E,C-terminal,29.52,very_low_<50
+P2RX5,Q93086,420,ALA,A,C-terminal,28.89,very_low_<50
+P2RX5,Q93086,421,LYS,K,C-terminal,26.77,very_low_<50
+P2RX5,Q93086,422,ARG,R,C-terminal,29.33,very_low_<50
+P2RX5,Q93086,423,GLY,G,C-terminal,30.19,very_low_<50
+P2RX5,Q93086,424,SER,S,C-terminal,27.75,very_low_<50
+P2RX5,Q93086,425,SER,S,C-terminal,28.86,very_low_<50
+P2RX5,Q93086,426,SER,S,C-terminal,27.39,very_low_<50
+P2RX5,Q93086,427,GLN,Q,C-terminal,29.66,very_low_<50
+P2RX5,Q93086,428,LYS,K,C-terminal,28.77,very_low_<50
+P2RX5,Q93086,429,GLY,G,C-terminal,28.45,very_low_<50
+P2RX5,Q93086,430,ASN,N,C-terminal,29.22,very_low_<50
+P2RX5,Q93086,431,GLY,G,C-terminal,27.69,very_low_<50
+P2RX5,Q93086,432,SER,S,C-terminal,31.34,very_low_<50
+P2RX5,Q93086,433,VAL,V,C-terminal,31.11,very_low_<50
+P2RX5,Q93086,434,CYS,C,C-terminal,30.69,very_low_<50
+P2RX5,Q93086,435,PRO,P,C-terminal,32.75,very_low_<50
+P2RX5,Q93086,436,GLN,Q,C-terminal,30.38,very_low_<50
+P2RX5,Q93086,437,LEU,L,C-terminal,33.25,very_low_<50
+P2RX5,Q93086,438,LEU,L,C-terminal,32.19,very_low_<50
+P2RX5,Q93086,439,GLU,E,C-terminal,38.56,very_low_<50
+P2RX5,Q93086,440,PRO,P,C-terminal,34.59,very_low_<50
+P2RX5,Q93086,441,HIS,H,C-terminal,40.81,very_low_<50
+P2RX5,Q93086,442,ARG,R,C-terminal,41.75,very_low_<50
+P2RX5,Q93086,443,SER,S,C-terminal,40.69,very_low_<50
+P2RX5,Q93086,444,THR,T,C-terminal,47.62,very_low_<50
+P2RX6,O15547,1,MET,M,N-terminal,48.41,very_low_<50
+P2RX6,O15547,2,CYS,C,N-terminal,40.47,very_low_<50
+P2RX6,O15547,3,PRO,P,N-terminal,46.97,very_low_<50
+P2RX6,O15547,4,GLN,Q,N-terminal,35.0,very_low_<50
+P2RX6,O15547,5,LEU,L,N-terminal,36.56,very_low_<50
+P2RX6,O15547,6,ALA,A,N-terminal,34.19,very_low_<50
+P2RX6,O15547,7,GLY,G,N-terminal,38.09,very_low_<50
+P2RX6,O15547,8,ALA,A,N-terminal,39.03,very_low_<50
+P2RX6,O15547,9,GLY,G,N-terminal,34.25,very_low_<50
+P2RX6,O15547,10,SER,S,N-terminal,36.81,very_low_<50
+P2RX6,O15547,11,MET,M,N-terminal,37.16,very_low_<50
+P2RX6,O15547,12,GLY,G,N-terminal,39.81,very_low_<50
+P2RX6,O15547,13,SER,S,N-terminal,39.66,very_low_<50
+P2RX6,O15547,14,PRO,P,N-terminal,40.56,very_low_<50
+P2RX6,O15547,15,GLY,G,N-terminal,39.44,very_low_<50
+P2RX6,O15547,16,ALA,A,N-terminal,46.5,very_low_<50
+P2RX6,O15547,17,THR,T,N-terminal,51.12,low_50_70
+P2RX6,O15547,18,THR,T,N-terminal,56.84,low_50_70
+P2RX6,O15547,19,GLY,G,N-terminal,58.69,low_50_70
+P2RX6,O15547,20,TRP,W,N-terminal,64.0,low_50_70
+P2RX6,O15547,21,GLY,G,N-terminal,72.88,confident_70_90
+P2RX6,O15547,22,LEU,L,N-terminal,74.69,confident_70_90
+P2RX6,O15547,23,LEU,L,N-terminal,82.62,confident_70_90
+P2RX6,O15547,24,ASP,D,N-terminal,87.38,confident_70_90
+P2RX6,O15547,25,TYR,Y,N-terminal,85.88,confident_70_90
+P2RX6,O15547,26,LYS,K,N-terminal,89.56,confident_70_90
+P2RX6,O15547,27,THR,T,N-terminal,89.0,confident_70_90
+P2RX6,O15547,28,GLU,E,N-terminal,86.5,confident_70_90
+P2RX6,O15547,29,LYS,K,N-terminal,87.31,confident_70_90
+P2RX6,O15547,30,TYR,Y,N-terminal,83.56,confident_70_90
+P2RX6,O15547,31,VAL,V,N-terminal,84.19,confident_70_90
+P2RX6,O15547,32,MET,M,N-terminal,82.44,confident_70_90
+P2RX6,O15547,33,THR,T,N-terminal,81.44,confident_70_90
+P2RX6,O15547,34,ARG,R,N-terminal,81.0,confident_70_90
+P2RX6,O15547,35,ASN,N,N-terminal,83.31,confident_70_90
+P2RX6,O15547,36,TRP,W,N-terminal,87.56,confident_70_90
+P2RX6,O15547,37,ARG,R,N-terminal,88.62,confident_70_90
+P2RX6,O15547,38,VAL,V,N-terminal,87.75,confident_70_90
+P2RX6,O15547,39,GLY,G,N-terminal,89.88,confident_70_90
+P2RX6,O15547,40,ALA,A,TM1,92.38,very_high_>=90
+P2RX6,O15547,41,LEU,L,TM1,92.0,very_high_>=90
+P2RX6,O15547,42,GLN,Q,TM1,92.5,very_high_>=90
+P2RX6,O15547,43,ARG,R,TM1,94.5,very_high_>=90
+P2RX6,O15547,44,LEU,L,TM1,95.19,very_high_>=90
+P2RX6,O15547,45,LEU,L,TM1,94.75,very_high_>=90
+P2RX6,O15547,46,GLN,Q,TM1,95.0,very_high_>=90
+P2RX6,O15547,47,PHE,F,TM1,95.44,very_high_>=90
+P2RX6,O15547,48,GLY,G,TM1,95.38,very_high_>=90
+P2RX6,O15547,49,ILE,I,TM1,95.12,very_high_>=90
+P2RX6,O15547,50,VAL,V,TM1,95.25,very_high_>=90
+P2RX6,O15547,51,VAL,V,TM1,96.12,very_high_>=90
+P2RX6,O15547,52,TYR,Y,TM1,95.38,very_high_>=90
+P2RX6,O15547,53,VAL,V,TM1,95.19,very_high_>=90
+P2RX6,O15547,54,VAL,V,TM1,94.62,very_high_>=90
+P2RX6,O15547,55,GLY,G,TM1,94.94,very_high_>=90
+P2RX6,O15547,56,TRP,W,TM1,95.38,very_high_>=90
+P2RX6,O15547,57,ALA,A,TM1,94.94,very_high_>=90
+P2RX6,O15547,58,LEU,L,TM1,93.62,very_high_>=90
+P2RX6,O15547,59,LEU,L,TM1,92.94,very_high_>=90
+P2RX6,O15547,60,ALA,A,TM1,93.06,very_high_>=90
+P2RX6,O15547,61,LYS,K,Extracellular domain,93.62,very_high_>=90
+P2RX6,O15547,62,LYS,K,Extracellular domain,93.62,very_high_>=90
+P2RX6,O15547,63,GLY,G,Extracellular domain,92.81,very_high_>=90
+P2RX6,O15547,64,TYR,Y,Extracellular domain,94.5,very_high_>=90
+P2RX6,O15547,65,GLN,Q,Extracellular domain,94.56,very_high_>=90
+P2RX6,O15547,66,GLU,E,Extracellular domain,94.5,very_high_>=90
+P2RX6,O15547,67,ARG,R,Extracellular domain,93.88,very_high_>=90
+P2RX6,O15547,68,ASP,D,Extracellular domain,94.25,very_high_>=90
+P2RX6,O15547,69,LEU,L,Extracellular domain,93.38,very_high_>=90
+P2RX6,O15547,70,GLU,E,Extracellular domain,92.31,very_high_>=90
+P2RX6,O15547,71,PRO,P,Extracellular domain,92.69,very_high_>=90
+P2RX6,O15547,72,GLN,Q,Extracellular domain,94.62,very_high_>=90
+P2RX6,O15547,73,PHE,F,Extracellular domain,94.0,very_high_>=90
+P2RX6,O15547,74,SER,S,Extracellular domain,94.06,very_high_>=90
+P2RX6,O15547,75,ILE,I,Extracellular domain,94.81,very_high_>=90
+P2RX6,O15547,76,ILE,I,Extracellular domain,93.69,very_high_>=90
+P2RX6,O15547,77,THR,T,Extracellular domain,94.94,very_high_>=90
+P2RX6,O15547,78,LYS,K,Extracellular domain,93.75,very_high_>=90
+P2RX6,O15547,79,LEU,L,Extracellular domain,94.0,very_high_>=90
+P2RX6,O15547,80,LYS,K,Extracellular domain,93.5,very_high_>=90
+P2RX6,O15547,81,GLY,G,Extracellular domain,93.44,very_high_>=90
+P2RX6,O15547,82,VAL,V,Extracellular domain,94.06,very_high_>=90
+P2RX6,O15547,83,SER,S,Extracellular domain,92.19,very_high_>=90
+P2RX6,O15547,84,VAL,V,Extracellular domain,89.12,confident_70_90
+P2RX6,O15547,85,THR,T,Extracellular domain,87.44,confident_70_90
+P2RX6,O15547,86,GLN,Q,Extracellular domain,81.38,confident_70_90
+P2RX6,O15547,87,ILE,I,Extracellular domain,79.0,confident_70_90
+P2RX6,O15547,88,LYS,K,Extracellular domain,73.62,confident_70_90
+P2RX6,O15547,89,GLU,E,Extracellular domain,70.62,confident_70_90
+P2RX6,O15547,90,LEU,L,Extracellular domain,73.75,confident_70_90
+P2RX6,O15547,91,GLY,G,Extracellular domain,79.0,confident_70_90
+P2RX6,O15547,92,ASN,N,Extracellular domain,83.56,confident_70_90
+P2RX6,O15547,93,ARG,R,Extracellular domain,87.69,confident_70_90
+P2RX6,O15547,94,LEU,L,Extracellular domain,92.06,very_high_>=90
+P2RX6,O15547,95,TRP,W,Extracellular domain,92.75,very_high_>=90
+P2RX6,O15547,96,ASP,D,Extracellular domain,93.81,very_high_>=90
+P2RX6,O15547,97,VAL,V,Extracellular domain,93.56,very_high_>=90
+P2RX6,O15547,98,ALA,A,Extracellular domain,92.62,very_high_>=90
+P2RX6,O15547,99,ASP,D,Extracellular domain,92.88,very_high_>=90
+P2RX6,O15547,100,PHE,F,Extracellular domain,92.94,very_high_>=90
+P2RX6,O15547,101,VAL,V,Extracellular domain,95.0,very_high_>=90
+P2RX6,O15547,102,LYS,K,Extracellular domain,93.5,very_high_>=90
+P2RX6,O15547,103,PRO,P,Extracellular domain,94.25,very_high_>=90
+P2RX6,O15547,104,PRO,P,Extracellular domain,89.5,confident_70_90
+P2RX6,O15547,105,GLN,Q,Extracellular domain,87.88,confident_70_90
+P2RX6,O15547,106,GLY,G,Extracellular domain,75.25,confident_70_90
+P2RX6,O15547,107,GLU,E,Extracellular domain,88.75,confident_70_90
+P2RX6,O15547,108,ASN,N,Extracellular domain,92.81,very_high_>=90
+P2RX6,O15547,109,VAL,V,Extracellular domain,94.94,very_high_>=90
+P2RX6,O15547,110,PHE,F,Extracellular domain,94.5,very_high_>=90
+P2RX6,O15547,111,PHE,F,Extracellular domain,95.5,very_high_>=90
+P2RX6,O15547,112,LEU,L,Extracellular domain,95.75,very_high_>=90
+P2RX6,O15547,113,VAL,V,Extracellular domain,95.38,very_high_>=90
+P2RX6,O15547,114,THR,T,Extracellular domain,94.62,very_high_>=90
+P2RX6,O15547,115,ASN,N,Extracellular domain,93.62,very_high_>=90
+P2RX6,O15547,116,PHE,F,Extracellular domain,92.06,very_high_>=90
+P2RX6,O15547,117,LEU,L,Extracellular domain,91.19,very_high_>=90
+P2RX6,O15547,118,VAL,V,Extracellular domain,90.12,very_high_>=90
+P2RX6,O15547,119,THR,T,Extracellular domain,92.44,very_high_>=90
+P2RX6,O15547,120,PRO,P,Extracellular domain,90.44,very_high_>=90
+P2RX6,O15547,121,ALA,A,Extracellular domain,90.06,very_high_>=90
+P2RX6,O15547,122,GLN,Q,Extracellular domain,94.56,very_high_>=90
+P2RX6,O15547,123,VAL,V,Extracellular domain,94.94,very_high_>=90
+P2RX6,O15547,124,GLN,Q,Extracellular domain,94.06,very_high_>=90
+P2RX6,O15547,125,GLY,G,Extracellular domain,94.12,very_high_>=90
+P2RX6,O15547,126,ARG,R,Extracellular domain,95.31,very_high_>=90
+P2RX6,O15547,127,CYS,C,Extracellular domain,95.0,very_high_>=90
+P2RX6,O15547,128,PRO,P,Extracellular domain,95.06,very_high_>=90
+P2RX6,O15547,129,GLU,E,Extracellular domain,93.88,very_high_>=90
+P2RX6,O15547,130,HIS,H,Extracellular domain,92.56,very_high_>=90
+P2RX6,O15547,131,PRO,P,Extracellular domain,91.31,very_high_>=90
+P2RX6,O15547,132,SER,S,Extracellular domain,88.0,confident_70_90
+P2RX6,O15547,133,VAL,V,Extracellular domain,88.75,confident_70_90
+P2RX6,O15547,134,PRO,P,Extracellular domain,87.44,confident_70_90
+P2RX6,O15547,135,LEU,L,Extracellular domain,86.62,confident_70_90
+P2RX6,O15547,136,ALA,A,Extracellular domain,90.0,very_high_>=90
+P2RX6,O15547,137,ASN,N,Extracellular domain,92.94,very_high_>=90
+P2RX6,O15547,138,CYS,C,Extracellular domain,93.5,very_high_>=90
+P2RX6,O15547,139,TRP,W,Extracellular domain,92.69,very_high_>=90
+P2RX6,O15547,140,VAL,V,Extracellular domain,93.75,very_high_>=90
+P2RX6,O15547,141,ASP,D,Extracellular domain,93.12,very_high_>=90
+P2RX6,O15547,142,GLU,E,Extracellular domain,91.31,very_high_>=90
+P2RX6,O15547,143,ASP,D,Extracellular domain,91.31,very_high_>=90
+P2RX6,O15547,144,CYS,C,Extracellular domain,91.81,very_high_>=90
+P2RX6,O15547,145,PRO,P,Extracellular domain,91.5,very_high_>=90
+P2RX6,O15547,146,GLU,E,Extracellular domain,92.06,very_high_>=90
+P2RX6,O15547,147,GLY,G,Extracellular domain,89.38,confident_70_90
+P2RX6,O15547,148,GLU,E,Extracellular domain,87.31,confident_70_90
+P2RX6,O15547,149,GLY,G,Extracellular domain,83.81,confident_70_90
+P2RX6,O15547,150,GLY,G,Extracellular domain,76.69,confident_70_90
+P2RX6,O15547,151,THR,T,Extracellular domain,80.44,confident_70_90
+P2RX6,O15547,152,HIS,H,Extracellular domain,84.31,confident_70_90
+P2RX6,O15547,153,SER,S,Extracellular domain,89.44,confident_70_90
+P2RX6,O15547,154,HIS,H,Extracellular domain,91.5,very_high_>=90
+P2RX6,O15547,155,GLY,G,Extracellular domain,92.62,very_high_>=90
+P2RX6,O15547,156,VAL,V,Extracellular domain,94.25,very_high_>=90
+P2RX6,O15547,157,LYS,K,Extracellular domain,94.5,very_high_>=90
+P2RX6,O15547,158,THR,T,Extracellular domain,94.5,very_high_>=90
+P2RX6,O15547,159,GLY,G,Extracellular domain,93.75,very_high_>=90
+P2RX6,O15547,160,GLN,Q,Extracellular domain,95.38,very_high_>=90
+P2RX6,O15547,161,CYS,C,Extracellular domain,95.31,very_high_>=90
+P2RX6,O15547,162,VAL,V,Extracellular domain,95.69,very_high_>=90
+P2RX6,O15547,163,VAL,V,Extracellular domain,94.56,very_high_>=90
+P2RX6,O15547,164,PHE,F,Extracellular domain,91.56,very_high_>=90
+P2RX6,O15547,165,ASN,N,Extracellular domain,89.25,confident_70_90
+P2RX6,O15547,166,GLY,G,Extracellular domain,86.94,confident_70_90
+P2RX6,O15547,167,THR,T,Extracellular domain,88.56,confident_70_90
+P2RX6,O15547,168,HIS,H,Extracellular domain,89.81,confident_70_90
+P2RX6,O15547,169,ARG,R,Extracellular domain,94.62,very_high_>=90
+P2RX6,O15547,170,THR,T,Extracellular domain,94.81,very_high_>=90
+P2RX6,O15547,171,CYS,C,Extracellular domain,94.62,very_high_>=90
+P2RX6,O15547,172,GLU,E,Extracellular domain,95.81,very_high_>=90
+P2RX6,O15547,173,ILE,I,Extracellular domain,95.44,very_high_>=90
+P2RX6,O15547,174,TRP,W,Extracellular domain,95.31,very_high_>=90
+P2RX6,O15547,175,SER,S,Extracellular domain,94.56,very_high_>=90
+P2RX6,O15547,176,TRP,W,Extracellular domain,95.25,very_high_>=90
+P2RX6,O15547,177,CYS,C,Extracellular domain,94.5,very_high_>=90
+P2RX6,O15547,178,PRO,P,Extracellular domain,93.69,very_high_>=90
+P2RX6,O15547,179,VAL,V,Extracellular domain,93.19,very_high_>=90
+P2RX6,O15547,180,GLU,E,Extracellular domain,91.19,very_high_>=90
+P2RX6,O15547,181,SER,S,Extracellular domain,81.25,confident_70_90
+P2RX6,O15547,182,GLY,G,Extracellular domain,73.12,confident_70_90
+P2RX6,O15547,183,VAL,V,Extracellular domain,80.06,confident_70_90
+P2RX6,O15547,184,VAL,V,Extracellular domain,79.38,confident_70_90
+P2RX6,O15547,185,PRO,P,Extracellular domain,80.12,confident_70_90
+P2RX6,O15547,186,SER,S,Extracellular domain,81.62,confident_70_90
+P2RX6,O15547,187,ARG,R,Extracellular domain,87.25,confident_70_90
+P2RX6,O15547,188,PRO,P,Extracellular domain,87.94,confident_70_90
+P2RX6,O15547,189,LEU,L,Extracellular domain,90.19,very_high_>=90
+P2RX6,O15547,190,LEU,L,Extracellular domain,91.44,very_high_>=90
+P2RX6,O15547,191,ALA,A,Extracellular domain,89.31,confident_70_90
+P2RX6,O15547,192,GLN,Q,Extracellular domain,92.44,very_high_>=90
+P2RX6,O15547,193,ALA,A,Extracellular domain,94.44,very_high_>=90
+P2RX6,O15547,194,GLN,Q,Extracellular domain,95.0,very_high_>=90
+P2RX6,O15547,195,ASN,N,Extracellular domain,95.19,very_high_>=90
+P2RX6,O15547,196,PHE,F,Extracellular domain,95.94,very_high_>=90
+P2RX6,O15547,197,THR,T,Extracellular domain,95.38,very_high_>=90
+P2RX6,O15547,198,LEU,L,Extracellular domain,95.12,very_high_>=90
+P2RX6,O15547,199,PHE,F,Extracellular domain,94.25,very_high_>=90
+P2RX6,O15547,200,ILE,I,Extracellular domain,95.0,very_high_>=90
+P2RX6,O15547,201,LYS,K,Extracellular domain,94.0,very_high_>=90
+P2RX6,O15547,202,ASN,N,Extracellular domain,95.25,very_high_>=90
+P2RX6,O15547,203,THR,T,Extracellular domain,94.25,very_high_>=90
+P2RX6,O15547,204,VAL,V,Extracellular domain,94.62,very_high_>=90
+P2RX6,O15547,205,THR,T,Extracellular domain,95.25,very_high_>=90
+P2RX6,O15547,206,PHE,F,Extracellular domain,95.06,very_high_>=90
+P2RX6,O15547,207,SER,S,Extracellular domain,93.69,very_high_>=90
+P2RX6,O15547,208,LYS,K,Extracellular domain,92.69,very_high_>=90
+P2RX6,O15547,209,PHE,F,Extracellular domain,91.94,very_high_>=90
+P2RX6,O15547,210,ASN,N,Extracellular domain,92.31,very_high_>=90
+P2RX6,O15547,211,PHE,F,Extracellular domain,92.56,very_high_>=90
+P2RX6,O15547,212,SER,S,Extracellular domain,92.69,very_high_>=90
+P2RX6,O15547,213,LYS,K,Extracellular domain,92.56,very_high_>=90
+P2RX6,O15547,214,SER,S,Extracellular domain,92.81,very_high_>=90
+P2RX6,O15547,215,ASN,N,Extracellular domain,92.44,very_high_>=90
+P2RX6,O15547,216,ALA,A,Extracellular domain,85.88,confident_70_90
+P2RX6,O15547,217,LEU,L,Extracellular domain,81.88,confident_70_90
+P2RX6,O15547,218,GLU,E,Extracellular domain,80.75,confident_70_90
+P2RX6,O15547,219,THR,T,Extracellular domain,78.12,confident_70_90
+P2RX6,O15547,220,TRP,W,Extracellular domain,77.56,confident_70_90
+P2RX6,O15547,221,ASP,D,Extracellular domain,86.44,confident_70_90
+P2RX6,O15547,222,PRO,P,Extracellular domain,83.5,confident_70_90
+P2RX6,O15547,223,THR,T,Extracellular domain,87.31,confident_70_90
+P2RX6,O15547,224,TYR,Y,Extracellular domain,87.56,confident_70_90
+P2RX6,O15547,225,PHE,F,Extracellular domain,86.62,confident_70_90
+P2RX6,O15547,226,LYS,K,Extracellular domain,85.94,confident_70_90
+P2RX6,O15547,227,HIS,H,Extracellular domain,89.0,confident_70_90
+P2RX6,O15547,228,CYS,C,Extracellular domain,92.38,very_high_>=90
+P2RX6,O15547,229,ARG,R,Extracellular domain,92.88,very_high_>=90
+P2RX6,O15547,230,TYR,Y,Extracellular domain,93.88,very_high_>=90
+P2RX6,O15547,231,GLU,E,Extracellular domain,91.69,very_high_>=90
+P2RX6,O15547,232,PRO,P,Extracellular domain,89.56,confident_70_90
+P2RX6,O15547,233,GLN,Q,Extracellular domain,88.69,confident_70_90
+P2RX6,O15547,234,PHE,F,Extracellular domain,89.69,confident_70_90
+P2RX6,O15547,235,SER,S,Extracellular domain,90.38,very_high_>=90
+P2RX6,O15547,236,PRO,P,Extracellular domain,89.62,confident_70_90
+P2RX6,O15547,237,TYR,Y,Extracellular domain,86.75,confident_70_90
+P2RX6,O15547,238,CYS,C,Extracellular domain,92.94,very_high_>=90
+P2RX6,O15547,239,PRO,P,Extracellular domain,93.75,very_high_>=90
+P2RX6,O15547,240,VAL,V,Extracellular domain,94.94,very_high_>=90
+P2RX6,O15547,241,PHE,F,Extracellular domain,95.88,very_high_>=90
+P2RX6,O15547,242,ARG,R,Extracellular domain,95.69,very_high_>=90
+P2RX6,O15547,243,ILE,I,Extracellular domain,96.19,very_high_>=90
+P2RX6,O15547,244,GLY,G,Extracellular domain,95.25,very_high_>=90
+P2RX6,O15547,245,ASP,D,Extracellular domain,94.94,very_high_>=90
+P2RX6,O15547,246,LEU,L,Extracellular domain,94.88,very_high_>=90
+P2RX6,O15547,247,VAL,V,Extracellular domain,95.88,very_high_>=90
+P2RX6,O15547,248,ALA,A,Extracellular domain,95.5,very_high_>=90
+P2RX6,O15547,249,LYS,K,Extracellular domain,94.5,very_high_>=90
+P2RX6,O15547,250,ALA,A,Extracellular domain,95.0,very_high_>=90
+P2RX6,O15547,251,GLY,G,Extracellular domain,94.06,very_high_>=90
+P2RX6,O15547,252,GLY,G,Extracellular domain,92.06,very_high_>=90
+P2RX6,O15547,253,THR,T,Extracellular domain,94.44,very_high_>=90
+P2RX6,O15547,254,PHE,F,Extracellular domain,94.38,very_high_>=90
+P2RX6,O15547,255,GLU,E,Extracellular domain,92.88,very_high_>=90
+P2RX6,O15547,256,ASP,D,Extracellular domain,92.25,very_high_>=90
+P2RX6,O15547,257,LEU,L,Extracellular domain,93.81,very_high_>=90
+P2RX6,O15547,258,ALA,A,Extracellular domain,93.94,very_high_>=90
+P2RX6,O15547,259,LEU,L,Extracellular domain,92.88,very_high_>=90
+P2RX6,O15547,260,LEU,L,Extracellular domain,91.44,very_high_>=90
+P2RX6,O15547,261,GLY,G,Extracellular domain,93.19,very_high_>=90
+P2RX6,O15547,262,GLY,G,Extracellular domain,94.94,very_high_>=90
+P2RX6,O15547,263,SER,S,Extracellular domain,96.12,very_high_>=90
+P2RX6,O15547,264,VAL,V,Extracellular domain,96.88,very_high_>=90
+P2RX6,O15547,265,GLY,G,Extracellular domain,96.62,very_high_>=90
+P2RX6,O15547,266,ILE,I,Extracellular domain,96.81,very_high_>=90
+P2RX6,O15547,267,ARG,R,Extracellular domain,96.12,very_high_>=90
+P2RX6,O15547,268,VAL,V,Extracellular domain,95.69,very_high_>=90
+P2RX6,O15547,269,HIS,H,Extracellular domain,95.5,very_high_>=90
+P2RX6,O15547,270,TRP,W,Extracellular domain,95.06,very_high_>=90
+P2RX6,O15547,271,ASP,D,Extracellular domain,93.69,very_high_>=90
+P2RX6,O15547,272,CYS,C,Extracellular domain,93.81,very_high_>=90
+P2RX6,O15547,273,ASP,D,Extracellular domain,93.31,very_high_>=90
+P2RX6,O15547,274,LEU,L,Extracellular domain,92.81,very_high_>=90
+P2RX6,O15547,275,ASP,D,Extracellular domain,91.12,very_high_>=90
+P2RX6,O15547,276,THR,T,Extracellular domain,83.38,confident_70_90
+P2RX6,O15547,277,GLY,G,Extracellular domain,79.94,confident_70_90
+P2RX6,O15547,278,ASP,D,Extracellular domain,77.06,confident_70_90
+P2RX6,O15547,279,SER,S,Extracellular domain,76.44,confident_70_90
+P2RX6,O15547,280,GLY,G,Extracellular domain,82.44,confident_70_90
+P2RX6,O15547,281,CYS,C,Extracellular domain,91.06,very_high_>=90
+P2RX6,O15547,282,TRP,W,Extracellular domain,91.0,very_high_>=90
+P2RX6,O15547,283,PRO,P,Extracellular domain,93.94,very_high_>=90
+P2RX6,O15547,284,HIS,H,Extracellular domain,93.38,very_high_>=90
+P2RX6,O15547,285,TYR,Y,Extracellular domain,95.06,very_high_>=90
+P2RX6,O15547,286,SER,S,Extracellular domain,95.0,very_high_>=90
+P2RX6,O15547,287,PHE,F,Extracellular domain,96.0,very_high_>=90
+P2RX6,O15547,288,GLN,Q,Extracellular domain,96.0,very_high_>=90
+P2RX6,O15547,289,LEU,L,Extracellular domain,95.81,very_high_>=90
+P2RX6,O15547,290,GLN,Q,Extracellular domain,93.88,very_high_>=90
+P2RX6,O15547,291,GLU,E,Extracellular domain,94.12,very_high_>=90
+P2RX6,O15547,292,LYS,K,Extracellular domain,91.44,very_high_>=90
+P2RX6,O15547,293,SER,S,Extracellular domain,91.12,very_high_>=90
+P2RX6,O15547,294,TYR,Y,Extracellular domain,92.75,very_high_>=90
+P2RX6,O15547,295,ASN,N,Extracellular domain,93.62,very_high_>=90
+P2RX6,O15547,296,PHE,F,Extracellular domain,94.5,very_high_>=90
+P2RX6,O15547,297,ARG,R,Extracellular domain,94.19,very_high_>=90
+P2RX6,O15547,298,THR,T,Extracellular domain,95.0,very_high_>=90
+P2RX6,O15547,299,ALA,A,Extracellular domain,94.69,very_high_>=90
+P2RX6,O15547,300,THR,T,Extracellular domain,93.0,very_high_>=90
+P2RX6,O15547,301,HIS,H,Extracellular domain,94.38,very_high_>=90
+P2RX6,O15547,302,TRP,W,Extracellular domain,93.62,very_high_>=90
+P2RX6,O15547,303,TRP,W,Extracellular domain,92.69,very_high_>=90
+P2RX6,O15547,304,GLU,E,Extracellular domain,85.38,confident_70_90
+P2RX6,O15547,305,GLN,Q,Extracellular domain,87.31,confident_70_90
+P2RX6,O15547,306,PRO,P,Extracellular domain,88.06,confident_70_90
+P2RX6,O15547,307,GLY,G,Extracellular domain,87.62,confident_70_90
+P2RX6,O15547,308,VAL,V,Extracellular domain,91.06,very_high_>=90
+P2RX6,O15547,309,GLU,E,Extracellular domain,93.81,very_high_>=90
+P2RX6,O15547,310,ALA,A,Extracellular domain,94.94,very_high_>=90
+P2RX6,O15547,311,ARG,R,Extracellular domain,95.25,very_high_>=90
+P2RX6,O15547,312,THR,T,Extracellular domain,93.31,very_high_>=90
+P2RX6,O15547,313,LEU,L,Extracellular domain,94.69,very_high_>=90
+P2RX6,O15547,314,LEU,L,Extracellular domain,92.38,very_high_>=90
+P2RX6,O15547,315,LYS,K,Extracellular domain,94.12,very_high_>=90
+P2RX6,O15547,316,LEU,L,Extracellular domain,94.44,very_high_>=90
+P2RX6,O15547,317,TYR,Y,Extracellular domain,95.19,very_high_>=90
+P2RX6,O15547,318,GLY,G,Extracellular domain,94.81,very_high_>=90
+P2RX6,O15547,319,ILE,I,Extracellular domain,96.38,very_high_>=90
+P2RX6,O15547,320,ARG,R,Extracellular domain,96.06,very_high_>=90
+P2RX6,O15547,321,PHE,F,Extracellular domain,96.19,very_high_>=90
+P2RX6,O15547,322,ASP,D,Extracellular domain,95.88,very_high_>=90
+P2RX6,O15547,323,ILE,I,Extracellular domain,96.25,very_high_>=90
+P2RX6,O15547,324,LEU,L,Extracellular domain,95.44,very_high_>=90
+P2RX6,O15547,325,VAL,V,Extracellular domain,95.5,very_high_>=90
+P2RX6,O15547,326,THR,T,Extracellular domain,95.25,very_high_>=90
+P2RX6,O15547,327,GLY,G,Extracellular domain,93.38,very_high_>=90
+P2RX6,O15547,328,GLN,Q,Extracellular domain,94.31,very_high_>=90
+P2RX6,O15547,329,ALA,A,Extracellular domain,94.81,very_high_>=90
+P2RX6,O15547,330,GLY,G,Extracellular domain,94.5,very_high_>=90
+P2RX6,O15547,331,LYS,K,Extracellular domain,94.31,very_high_>=90
+P2RX6,O15547,332,PHE,F,Extracellular domain,94.5,very_high_>=90
+P2RX6,O15547,333,GLY,G,Extracellular domain,94.81,very_high_>=90
+P2RX6,O15547,334,LEU,L,TM2,93.69,very_high_>=90
+P2RX6,O15547,335,ILE,I,TM2,94.12,very_high_>=90
+P2RX6,O15547,336,PRO,P,TM2,94.44,very_high_>=90
+P2RX6,O15547,337,THR,T,TM2,94.31,very_high_>=90
+P2RX6,O15547,338,ALA,A,TM2,95.5,very_high_>=90
+P2RX6,O15547,339,VAL,V,TM2,95.19,very_high_>=90
+P2RX6,O15547,340,THR,T,TM2,93.69,very_high_>=90
+P2RX6,O15547,341,LEU,L,TM2,94.0,very_high_>=90
+P2RX6,O15547,342,GLY,G,TM2,94.0,very_high_>=90
+P2RX6,O15547,343,THR,T,TM2,92.69,very_high_>=90
+P2RX6,O15547,344,GLY,G,TM2,91.88,very_high_>=90
+P2RX6,O15547,345,ALA,A,TM2,92.81,very_high_>=90
+P2RX6,O15547,346,ALA,A,TM2,94.19,very_high_>=90
+P2RX6,O15547,347,TRP,W,TM2,93.0,very_high_>=90
+P2RX6,O15547,348,LEU,L,TM2,93.06,very_high_>=90
+P2RX6,O15547,349,GLY,G,TM2,90.56,very_high_>=90
+P2RX6,O15547,350,VAL,V,TM2,92.62,very_high_>=90
+P2RX6,O15547,351,VAL,V,TM2,91.81,very_high_>=90
+P2RX6,O15547,352,THR,T,TM2,89.0,confident_70_90
+P2RX6,O15547,353,PHE,F,TM2,90.69,very_high_>=90
+P2RX6,O15547,354,PHE,F,TM2,90.19,very_high_>=90
+P2RX6,O15547,355,CYS,C,C-terminal,88.88,confident_70_90
+P2RX6,O15547,356,ASP,D,C-terminal,88.75,confident_70_90
+P2RX6,O15547,357,LEU,L,C-terminal,88.62,confident_70_90
+P2RX6,O15547,358,LEU,L,C-terminal,87.38,confident_70_90
+P2RX6,O15547,359,LEU,L,C-terminal,87.0,confident_70_90
+P2RX6,O15547,360,LEU,L,C-terminal,86.69,confident_70_90
+P2RX6,O15547,361,TYR,Y,C-terminal,86.75,confident_70_90
+P2RX6,O15547,362,VAL,V,C-terminal,84.69,confident_70_90
+P2RX6,O15547,363,ASP,D,C-terminal,82.69,confident_70_90
+P2RX6,O15547,364,ARG,R,C-terminal,79.38,confident_70_90
+P2RX6,O15547,365,GLU,E,C-terminal,81.25,confident_70_90
+P2RX6,O15547,366,ALA,A,C-terminal,81.12,confident_70_90
+P2RX6,O15547,367,HIS,H,C-terminal,81.75,confident_70_90
+P2RX6,O15547,368,PHE,F,C-terminal,84.69,confident_70_90
+P2RX6,O15547,369,TYR,Y,C-terminal,83.06,confident_70_90
+P2RX6,O15547,370,TRP,W,C-terminal,85.88,confident_70_90
+P2RX6,O15547,371,ARG,R,C-terminal,84.75,confident_70_90
+P2RX6,O15547,372,THR,T,C-terminal,84.81,confident_70_90
+P2RX6,O15547,373,LYS,K,C-terminal,85.44,confident_70_90
+P2RX6,O15547,374,TYR,Y,C-terminal,86.31,confident_70_90
+P2RX6,O15547,375,GLU,E,C-terminal,84.56,confident_70_90
+P2RX6,O15547,376,GLU,E,C-terminal,80.25,confident_70_90
+P2RX6,O15547,377,ALA,A,C-terminal,79.81,confident_70_90
+P2RX6,O15547,378,LYS,K,C-terminal,75.44,confident_70_90
+P2RX6,O15547,379,ALA,A,C-terminal,68.56,low_50_70
+P2RX6,O15547,380,PRO,P,C-terminal,64.75,low_50_70
+P2RX6,O15547,381,LYS,K,C-terminal,58.19,low_50_70
+P2RX6,O15547,382,ALA,A,C-terminal,46.81,very_low_<50
+P2RX6,O15547,383,THR,T,C-terminal,49.78,very_low_<50
+P2RX6,O15547,384,ALA,A,C-terminal,48.12,very_low_<50
+P2RX6,O15547,385,ASN,N,C-terminal,52.84,low_50_70
+P2RX6,O15547,386,SER,S,C-terminal,60.0,low_50_70
+P2RX6,O15547,387,VAL,V,C-terminal,60.72,low_50_70
+P2RX6,O15547,388,TRP,W,C-terminal,57.69,low_50_70
+P2RX6,O15547,389,ARG,R,C-terminal,61.25,low_50_70
+P2RX6,O15547,390,GLU,E,C-terminal,66.19,low_50_70
+P2RX6,O15547,391,LEU,L,C-terminal,67.12,low_50_70
+P2RX6,O15547,392,ALA,A,C-terminal,69.94,low_50_70
+P2RX6,O15547,393,LEU,L,C-terminal,72.62,confident_70_90
+P2RX6,O15547,394,ALA,A,C-terminal,72.88,confident_70_90
+P2RX6,O15547,395,SER,S,C-terminal,71.5,confident_70_90
+P2RX6,O15547,396,GLN,Q,C-terminal,71.25,confident_70_90
+P2RX6,O15547,397,ALA,A,C-terminal,70.81,confident_70_90
+P2RX6,O15547,398,ARG,R,C-terminal,68.69,low_50_70
+P2RX6,O15547,399,LEU,L,C-terminal,67.88,low_50_70
+P2RX6,O15547,400,ALA,A,C-terminal,67.81,low_50_70
+P2RX6,O15547,401,GLU,E,C-terminal,66.69,low_50_70
+P2RX6,O15547,402,CYS,C,C-terminal,65.06,low_50_70
+P2RX6,O15547,403,LEU,L,C-terminal,67.31,low_50_70
+P2RX6,O15547,404,ARG,R,C-terminal,59.44,low_50_70
+P2RX6,O15547,405,ARG,R,C-terminal,59.75,low_50_70
+P2RX6,O15547,406,SER,S,C-terminal,58.03,low_50_70
+P2RX6,O15547,407,SER,S,C-terminal,55.59,low_50_70
+P2RX6,O15547,408,ALA,A,C-terminal,49.25,very_low_<50
+P2RX6,O15547,409,PRO,P,C-terminal,45.34,very_low_<50
+P2RX6,O15547,410,ALA,A,C-terminal,46.19,very_low_<50
+P2RX6,O15547,411,PRO,P,C-terminal,49.5,very_low_<50
+P2RX6,O15547,412,THR,T,C-terminal,39.16,very_low_<50
+P2RX6,O15547,413,ALA,A,C-terminal,39.56,very_low_<50
+P2RX6,O15547,414,THR,T,C-terminal,43.84,very_low_<50
+P2RX6,O15547,415,ALA,A,C-terminal,35.94,very_low_<50
+P2RX6,O15547,416,ALA,A,C-terminal,40.59,very_low_<50
+P2RX6,O15547,417,GLY,G,C-terminal,34.47,very_low_<50
+P2RX6,O15547,418,SER,S,C-terminal,34.59,very_low_<50
+P2RX6,O15547,419,GLN,Q,C-terminal,35.0,very_low_<50
+P2RX6,O15547,420,THR,T,C-terminal,34.38,very_low_<50
+P2RX6,O15547,421,GLN,Q,C-terminal,33.69,very_low_<50
+P2RX6,O15547,422,THR,T,C-terminal,36.38,very_low_<50
+P2RX6,O15547,423,PRO,P,C-terminal,38.09,very_low_<50
+P2RX6,O15547,424,GLY,G,C-terminal,31.73,very_low_<50
+P2RX6,O15547,425,TRP,W,C-terminal,30.58,very_low_<50
+P2RX6,O15547,426,PRO,P,C-terminal,40.88,very_low_<50
+P2RX6,O15547,427,CYS,C,C-terminal,31.22,very_low_<50
+P2RX6,O15547,428,PRO,P,C-terminal,40.94,very_low_<50
+P2RX6,O15547,429,SER,S,C-terminal,36.81,very_low_<50
+P2RX6,O15547,430,SER,S,C-terminal,30.59,very_low_<50
+P2RX6,O15547,431,ASP,D,C-terminal,37.81,very_low_<50
+P2RX6,O15547,432,THR,T,C-terminal,33.12,very_low_<50
+P2RX6,O15547,433,HIS,H,C-terminal,36.62,very_low_<50
+P2RX6,O15547,434,LEU,L,C-terminal,33.12,very_low_<50
+P2RX6,O15547,435,PRO,P,C-terminal,39.09,very_low_<50
+P2RX6,O15547,436,THR,T,C-terminal,38.56,very_low_<50
+P2RX6,O15547,437,HIS,H,C-terminal,34.34,very_low_<50
+P2RX6,O15547,438,SER,S,C-terminal,43.09,very_low_<50
+P2RX6,O15547,439,GLY,G,C-terminal,35.53,very_low_<50
+P2RX6,O15547,440,SER,S,C-terminal,41.28,very_low_<50
+P2RX6,O15547,441,LEU,L,C-terminal,39.53,very_low_<50
+P2RX7,Q99572,1,MET,M,N-terminal,40.12,very_low_<50
+P2RX7,Q99572,2,PRO,P,N-terminal,43.09,very_low_<50
+P2RX7,Q99572,3,ALA,A,N-terminal,52.97,low_50_70
+P2RX7,Q99572,4,CYS,C,N-terminal,67.75,low_50_70
+P2RX7,Q99572,5,CYS,C,N-terminal,73.69,confident_70_90
+P2RX7,Q99572,6,SER,S,N-terminal,83.0,confident_70_90
+P2RX7,Q99572,7,CYS,C,N-terminal,79.31,confident_70_90
+P2RX7,Q99572,8,SER,S,N-terminal,84.5,confident_70_90
+P2RX7,Q99572,9,ASP,D,N-terminal,86.0,confident_70_90
+P2RX7,Q99572,10,VAL,V,N-terminal,85.12,confident_70_90
+P2RX7,Q99572,11,PHE,F,N-terminal,89.69,confident_70_90
+P2RX7,Q99572,12,GLN,Q,N-terminal,90.5,very_high_>=90
+P2RX7,Q99572,13,TYR,Y,N-terminal,89.94,confident_70_90
+P2RX7,Q99572,14,GLU,E,N-terminal,93.12,very_high_>=90
+P2RX7,Q99572,15,THR,T,N-terminal,93.06,very_high_>=90
+P2RX7,Q99572,16,ASN,N,N-terminal,93.31,very_high_>=90
+P2RX7,Q99572,17,LYS,K,N-terminal,93.75,very_high_>=90
+P2RX7,Q99572,18,VAL,V,N-terminal,93.38,very_high_>=90
+P2RX7,Q99572,19,THR,T,N-terminal,93.0,very_high_>=90
+P2RX7,Q99572,20,ARG,R,N-terminal,94.12,very_high_>=90
+P2RX7,Q99572,21,ILE,I,N-terminal,94.31,very_high_>=90
+P2RX7,Q99572,22,GLN,Q,N-terminal,93.94,very_high_>=90
+P2RX7,Q99572,23,SER,S,TM1,93.75,very_high_>=90
+P2RX7,Q99572,24,MET,M,TM1,94.56,very_high_>=90
+P2RX7,Q99572,25,ASN,N,TM1,94.25,very_high_>=90
+P2RX7,Q99572,26,TYR,Y,TM1,95.44,very_high_>=90
+P2RX7,Q99572,27,GLY,G,TM1,95.62,very_high_>=90
+P2RX7,Q99572,28,THR,T,TM1,96.5,very_high_>=90
+P2RX7,Q99572,29,ILE,I,TM1,95.38,very_high_>=90
+P2RX7,Q99572,30,LYS,K,TM1,97.06,very_high_>=90
+P2RX7,Q99572,31,TRP,W,TM1,96.94,very_high_>=90
+P2RX7,Q99572,32,PHE,F,TM1,96.56,very_high_>=90
+P2RX7,Q99572,33,PHE,F,TM1,96.38,very_high_>=90
+P2RX7,Q99572,34,HIS,H,TM1,96.75,very_high_>=90
+P2RX7,Q99572,35,VAL,V,TM1,97.06,very_high_>=90
+P2RX7,Q99572,36,ILE,I,TM1,97.06,very_high_>=90
+P2RX7,Q99572,37,ILE,I,TM1,97.06,very_high_>=90
+P2RX7,Q99572,38,PHE,F,TM1,97.38,very_high_>=90
+P2RX7,Q99572,39,SER,S,TM1,97.31,very_high_>=90
+P2RX7,Q99572,40,TYR,Y,TM1,97.12,very_high_>=90
+P2RX7,Q99572,41,VAL,V,TM1,97.0,very_high_>=90
+P2RX7,Q99572,42,CYS,C,TM1,97.12,very_high_>=90
+P2RX7,Q99572,43,PHE,F,TM1,97.75,very_high_>=90
+P2RX7,Q99572,44,ALA,A,TM1,96.56,very_high_>=90
+P2RX7,Q99572,45,LEU,L,TM1,96.69,very_high_>=90
+P2RX7,Q99572,46,VAL,V,TM1,94.81,very_high_>=90
+P2RX7,Q99572,47,SER,S,Extracellular domain,94.69,very_high_>=90
+P2RX7,Q99572,48,ASP,D,Extracellular domain,95.06,very_high_>=90
+P2RX7,Q99572,49,LYS,K,Extracellular domain,95.62,very_high_>=90
+P2RX7,Q99572,50,LEU,L,Extracellular domain,96.56,very_high_>=90
+P2RX7,Q99572,51,TYR,Y,Extracellular domain,96.38,very_high_>=90
+P2RX7,Q99572,52,GLN,Q,Extracellular domain,97.0,very_high_>=90
+P2RX7,Q99572,53,ARG,R,Extracellular domain,97.25,very_high_>=90
+P2RX7,Q99572,54,LYS,K,Extracellular domain,96.56,very_high_>=90
+P2RX7,Q99572,55,GLU,E,Extracellular domain,96.94,very_high_>=90
+P2RX7,Q99572,56,PRO,P,Extracellular domain,97.75,very_high_>=90
+P2RX7,Q99572,57,VAL,V,Extracellular domain,96.38,very_high_>=90
+P2RX7,Q99572,58,ILE,I,Extracellular domain,96.81,very_high_>=90
+P2RX7,Q99572,59,SER,S,Extracellular domain,95.94,very_high_>=90
+P2RX7,Q99572,60,SER,S,Extracellular domain,94.81,very_high_>=90
+P2RX7,Q99572,61,VAL,V,Extracellular domain,95.19,very_high_>=90
+P2RX7,Q99572,62,HIS,H,Extracellular domain,93.62,very_high_>=90
+P2RX7,Q99572,63,THR,T,Extracellular domain,93.88,very_high_>=90
+P2RX7,Q99572,64,LYS,K,Extracellular domain,93.31,very_high_>=90
+P2RX7,Q99572,65,VAL,V,Extracellular domain,94.56,very_high_>=90
+P2RX7,Q99572,66,LYS,K,Extracellular domain,94.94,very_high_>=90
+P2RX7,Q99572,67,GLY,G,Extracellular domain,94.88,very_high_>=90
+P2RX7,Q99572,68,ILE,I,Extracellular domain,95.88,very_high_>=90
+P2RX7,Q99572,69,ALA,A,Extracellular domain,94.94,very_high_>=90
+P2RX7,Q99572,70,GLU,E,Extracellular domain,93.19,very_high_>=90
+P2RX7,Q99572,71,VAL,V,Extracellular domain,91.94,very_high_>=90
+P2RX7,Q99572,72,LYS,K,Extracellular domain,87.56,confident_70_90
+P2RX7,Q99572,73,GLU,E,Extracellular domain,80.69,confident_70_90
+P2RX7,Q99572,74,GLU,E,Extracellular domain,77.06,confident_70_90
+P2RX7,Q99572,75,ILE,I,Extracellular domain,75.19,confident_70_90
+P2RX7,Q99572,76,VAL,V,Extracellular domain,69.0,low_50_70
+P2RX7,Q99572,77,GLU,E,Extracellular domain,64.94,low_50_70
+P2RX7,Q99572,78,ASN,N,Extracellular domain,61.12,low_50_70
+P2RX7,Q99572,79,GLY,G,Extracellular domain,66.25,low_50_70
+P2RX7,Q99572,80,VAL,V,Extracellular domain,70.75,confident_70_90
+P2RX7,Q99572,81,LYS,K,Extracellular domain,74.88,confident_70_90
+P2RX7,Q99572,82,LYS,K,Extracellular domain,79.12,confident_70_90
+P2RX7,Q99572,83,LEU,L,Extracellular domain,82.94,confident_70_90
+P2RX7,Q99572,84,VAL,V,Extracellular domain,84.19,confident_70_90
+P2RX7,Q99572,85,HIS,H,Extracellular domain,87.81,confident_70_90
+P2RX7,Q99572,86,SER,S,Extracellular domain,90.75,very_high_>=90
+P2RX7,Q99572,87,VAL,V,Extracellular domain,94.44,very_high_>=90
+P2RX7,Q99572,88,PHE,F,Extracellular domain,95.19,very_high_>=90
+P2RX7,Q99572,89,ASP,D,Extracellular domain,95.31,very_high_>=90
+P2RX7,Q99572,90,THR,T,Extracellular domain,93.62,very_high_>=90
+P2RX7,Q99572,91,ALA,A,Extracellular domain,92.62,very_high_>=90
+P2RX7,Q99572,92,ASP,D,Extracellular domain,93.81,very_high_>=90
+P2RX7,Q99572,93,TYR,Y,Extracellular domain,93.06,very_high_>=90
+P2RX7,Q99572,94,THR,T,Extracellular domain,91.75,very_high_>=90
+P2RX7,Q99572,95,PHE,F,Extracellular domain,87.88,confident_70_90
+P2RX7,Q99572,96,PRO,P,Extracellular domain,75.94,confident_70_90
+P2RX7,Q99572,97,LEU,L,Extracellular domain,72.75,confident_70_90
+P2RX7,Q99572,98,GLN,Q,Extracellular domain,62.41,low_50_70
+P2RX7,Q99572,99,GLY,G,Extracellular domain,71.19,confident_70_90
+P2RX7,Q99572,100,ASN,N,Extracellular domain,88.56,confident_70_90
+P2RX7,Q99572,101,SER,S,Extracellular domain,93.38,very_high_>=90
+P2RX7,Q99572,102,PHE,F,Extracellular domain,93.94,very_high_>=90
+P2RX7,Q99572,103,PHE,F,Extracellular domain,95.0,very_high_>=90
+P2RX7,Q99572,104,VAL,V,Extracellular domain,95.62,very_high_>=90
+P2RX7,Q99572,105,MET,M,Extracellular domain,95.94,very_high_>=90
+P2RX7,Q99572,106,THR,T,Extracellular domain,96.0,very_high_>=90
+P2RX7,Q99572,107,ASN,N,Extracellular domain,95.12,very_high_>=90
+P2RX7,Q99572,108,PHE,F,Extracellular domain,93.81,very_high_>=90
+P2RX7,Q99572,109,LEU,L,Extracellular domain,92.5,very_high_>=90
+P2RX7,Q99572,110,LYS,K,Extracellular domain,91.06,very_high_>=90
+P2RX7,Q99572,111,THR,T,Extracellular domain,92.06,very_high_>=90
+P2RX7,Q99572,112,GLU,E,Extracellular domain,91.31,very_high_>=90
+P2RX7,Q99572,113,GLY,G,Extracellular domain,91.06,very_high_>=90
+P2RX7,Q99572,114,GLN,Q,Extracellular domain,94.62,very_high_>=90
+P2RX7,Q99572,115,GLU,E,Extracellular domain,94.75,very_high_>=90
+P2RX7,Q99572,116,GLN,Q,Extracellular domain,94.25,very_high_>=90
+P2RX7,Q99572,117,ARG,R,Extracellular domain,94.0,very_high_>=90
+P2RX7,Q99572,118,LEU,L,Extracellular domain,95.5,very_high_>=90
+P2RX7,Q99572,119,CYS,C,Extracellular domain,94.44,very_high_>=90
+P2RX7,Q99572,120,PRO,P,Extracellular domain,93.88,very_high_>=90
+P2RX7,Q99572,121,GLU,E,Extracellular domain,92.12,very_high_>=90
+P2RX7,Q99572,122,TYR,Y,Extracellular domain,91.12,very_high_>=90
+P2RX7,Q99572,123,PRO,P,Extracellular domain,90.25,very_high_>=90
+P2RX7,Q99572,124,THR,T,Extracellular domain,86.56,confident_70_90
+P2RX7,Q99572,125,ARG,R,Extracellular domain,84.44,confident_70_90
+P2RX7,Q99572,126,ARG,R,Extracellular domain,83.5,confident_70_90
+P2RX7,Q99572,127,THR,T,Extracellular domain,87.81,confident_70_90
+P2RX7,Q99572,128,LEU,L,Extracellular domain,91.62,very_high_>=90
+P2RX7,Q99572,129,CYS,C,Extracellular domain,92.19,very_high_>=90
+P2RX7,Q99572,130,SER,S,Extracellular domain,91.75,very_high_>=90
+P2RX7,Q99572,131,SER,S,Extracellular domain,92.69,very_high_>=90
+P2RX7,Q99572,132,ASP,D,Extracellular domain,92.88,very_high_>=90
+P2RX7,Q99572,133,ARG,R,Extracellular domain,89.5,confident_70_90
+P2RX7,Q99572,134,GLY,G,Extracellular domain,89.88,confident_70_90
+P2RX7,Q99572,135,CYS,C,Extracellular domain,91.62,very_high_>=90
+P2RX7,Q99572,136,LYS,K,Extracellular domain,91.94,very_high_>=90
+P2RX7,Q99572,137,LYS,K,Extracellular domain,93.0,very_high_>=90
+P2RX7,Q99572,138,GLY,G,Extracellular domain,90.5,very_high_>=90
+P2RX7,Q99572,139,TRP,W,Extracellular domain,91.31,very_high_>=90
+P2RX7,Q99572,140,MET,M,Extracellular domain,90.12,very_high_>=90
+P2RX7,Q99572,141,ASP,D,Extracellular domain,85.75,confident_70_90
+P2RX7,Q99572,142,PRO,P,Extracellular domain,85.0,confident_70_90
+P2RX7,Q99572,143,GLN,Q,Extracellular domain,81.94,confident_70_90
+P2RX7,Q99572,144,SER,S,Extracellular domain,85.38,confident_70_90
+P2RX7,Q99572,145,LYS,K,Extracellular domain,88.88,confident_70_90
+P2RX7,Q99572,146,GLY,G,Extracellular domain,90.75,very_high_>=90
+P2RX7,Q99572,147,ILE,I,Extracellular domain,94.25,very_high_>=90
+P2RX7,Q99572,148,GLN,Q,Extracellular domain,94.0,very_high_>=90
+P2RX7,Q99572,149,THR,T,Extracellular domain,93.69,very_high_>=90
+P2RX7,Q99572,150,GLY,G,Extracellular domain,92.88,very_high_>=90
+P2RX7,Q99572,151,ARG,R,Extracellular domain,94.94,very_high_>=90
+P2RX7,Q99572,152,CYS,C,Extracellular domain,95.0,very_high_>=90
+P2RX7,Q99572,153,VAL,V,Extracellular domain,95.06,very_high_>=90
+P2RX7,Q99572,154,VAL,V,Extracellular domain,94.62,very_high_>=90
+P2RX7,Q99572,155,TYR,Y,Extracellular domain,91.06,very_high_>=90
+P2RX7,Q99572,156,GLU,E,Extracellular domain,89.06,confident_70_90
+P2RX7,Q99572,157,GLY,G,Extracellular domain,88.12,confident_70_90
+P2RX7,Q99572,158,ASN,N,Extracellular domain,89.12,confident_70_90
+P2RX7,Q99572,159,GLN,Q,Extracellular domain,91.56,very_high_>=90
+P2RX7,Q99572,160,LYS,K,Extracellular domain,94.38,very_high_>=90
+P2RX7,Q99572,161,THR,T,Extracellular domain,94.0,very_high_>=90
+P2RX7,Q99572,162,CYS,C,Extracellular domain,93.12,very_high_>=90
+P2RX7,Q99572,163,GLU,E,Extracellular domain,95.06,very_high_>=90
+P2RX7,Q99572,164,VAL,V,Extracellular domain,94.88,very_high_>=90
+P2RX7,Q99572,165,SER,S,Extracellular domain,95.44,very_high_>=90
+P2RX7,Q99572,166,ALA,A,Extracellular domain,94.56,very_high_>=90
+P2RX7,Q99572,167,TRP,W,Extracellular domain,95.19,very_high_>=90
+P2RX7,Q99572,168,CYS,C,Extracellular domain,93.94,very_high_>=90
+P2RX7,Q99572,169,PRO,P,Extracellular domain,92.81,very_high_>=90
+P2RX7,Q99572,170,ILE,I,Extracellular domain,92.25,very_high_>=90
+P2RX7,Q99572,171,GLU,E,Extracellular domain,90.06,very_high_>=90
+P2RX7,Q99572,172,ALA,A,Extracellular domain,84.06,confident_70_90
+P2RX7,Q99572,173,VAL,V,Extracellular domain,78.31,confident_70_90
+P2RX7,Q99572,174,GLU,E,Extracellular domain,77.19,confident_70_90
+P2RX7,Q99572,175,GLU,E,Extracellular domain,84.69,confident_70_90
+P2RX7,Q99572,176,ALA,A,Extracellular domain,88.75,confident_70_90
+P2RX7,Q99572,177,PRO,P,Extracellular domain,90.19,very_high_>=90
+P2RX7,Q99572,178,ARG,R,Extracellular domain,90.94,very_high_>=90
+P2RX7,Q99572,179,PRO,P,Extracellular domain,92.0,very_high_>=90
+P2RX7,Q99572,180,ALA,A,Extracellular domain,93.31,very_high_>=90
+P2RX7,Q99572,181,LEU,L,Extracellular domain,93.31,very_high_>=90
+P2RX7,Q99572,182,LEU,L,Extracellular domain,94.12,very_high_>=90
+P2RX7,Q99572,183,ASN,N,Extracellular domain,91.88,very_high_>=90
+P2RX7,Q99572,184,SER,S,Extracellular domain,93.94,very_high_>=90
+P2RX7,Q99572,185,ALA,A,Extracellular domain,95.38,very_high_>=90
+P2RX7,Q99572,186,GLU,E,Extracellular domain,96.25,very_high_>=90
+P2RX7,Q99572,187,ASN,N,Extracellular domain,96.56,very_high_>=90
+P2RX7,Q99572,188,PHE,F,Extracellular domain,97.31,very_high_>=90
+P2RX7,Q99572,189,THR,T,Extracellular domain,96.75,very_high_>=90
+P2RX7,Q99572,190,VAL,V,Extracellular domain,95.62,very_high_>=90
+P2RX7,Q99572,191,LEU,L,Extracellular domain,95.31,very_high_>=90
+P2RX7,Q99572,192,ILE,I,Extracellular domain,95.69,very_high_>=90
+P2RX7,Q99572,193,LYS,K,Extracellular domain,95.06,very_high_>=90
+P2RX7,Q99572,194,ASN,N,Extracellular domain,96.38,very_high_>=90
+P2RX7,Q99572,195,ASN,N,Extracellular domain,96.19,very_high_>=90
+P2RX7,Q99572,196,ILE,I,Extracellular domain,97.19,very_high_>=90
+P2RX7,Q99572,197,ASP,D,Extracellular domain,97.69,very_high_>=90
+P2RX7,Q99572,198,PHE,F,Extracellular domain,97.56,very_high_>=90
+P2RX7,Q99572,199,PRO,P,Extracellular domain,96.56,very_high_>=90
+P2RX7,Q99572,200,GLY,G,Extracellular domain,94.69,very_high_>=90
+P2RX7,Q99572,201,HIS,H,Extracellular domain,95.62,very_high_>=90
+P2RX7,Q99572,202,ASN,N,Extracellular domain,95.88,very_high_>=90
+P2RX7,Q99572,203,TYR,Y,Extracellular domain,96.75,very_high_>=90
+P2RX7,Q99572,204,THR,T,Extracellular domain,96.5,very_high_>=90
+P2RX7,Q99572,205,THR,T,Extracellular domain,96.0,very_high_>=90
+P2RX7,Q99572,206,ARG,R,Extracellular domain,95.25,very_high_>=90
+P2RX7,Q99572,207,ASN,N,Extracellular domain,95.69,very_high_>=90
+P2RX7,Q99572,208,ILE,I,Extracellular domain,94.81,very_high_>=90
+P2RX7,Q99572,209,LEU,L,Extracellular domain,90.06,very_high_>=90
+P2RX7,Q99572,210,PRO,P,Extracellular domain,88.75,confident_70_90
+P2RX7,Q99572,211,GLY,G,Extracellular domain,88.0,confident_70_90
+P2RX7,Q99572,212,LEU,L,Extracellular domain,88.0,confident_70_90
+P2RX7,Q99572,213,ASN,N,Extracellular domain,90.69,very_high_>=90
+P2RX7,Q99572,214,ILE,I,Extracellular domain,90.31,very_high_>=90
+P2RX7,Q99572,215,THR,T,Extracellular domain,91.25,very_high_>=90
+P2RX7,Q99572,216,CYS,C,Extracellular domain,94.62,very_high_>=90
+P2RX7,Q99572,217,THR,T,Extracellular domain,95.56,very_high_>=90
+P2RX7,Q99572,218,PHE,F,Extracellular domain,96.75,very_high_>=90
+P2RX7,Q99572,219,HIS,H,Extracellular domain,95.56,very_high_>=90
+P2RX7,Q99572,220,LYS,K,Extracellular domain,92.88,very_high_>=90
+P2RX7,Q99572,221,THR,T,Extracellular domain,94.19,very_high_>=90
+P2RX7,Q99572,222,GLN,Q,Extracellular domain,93.94,very_high_>=90
+P2RX7,Q99572,223,ASN,N,Extracellular domain,93.75,very_high_>=90
+P2RX7,Q99572,224,PRO,P,Extracellular domain,94.94,very_high_>=90
+P2RX7,Q99572,225,GLN,Q,Extracellular domain,94.31,very_high_>=90
+P2RX7,Q99572,226,CYS,C,Extracellular domain,96.56,very_high_>=90
+P2RX7,Q99572,227,PRO,P,Extracellular domain,96.31,very_high_>=90
+P2RX7,Q99572,228,ILE,I,Extracellular domain,97.12,very_high_>=90
+P2RX7,Q99572,229,PHE,F,Extracellular domain,97.62,very_high_>=90
+P2RX7,Q99572,230,ARG,R,Extracellular domain,97.25,very_high_>=90
+P2RX7,Q99572,231,LEU,L,Extracellular domain,96.81,very_high_>=90
+P2RX7,Q99572,232,GLY,G,Extracellular domain,96.12,very_high_>=90
+P2RX7,Q99572,233,ASP,D,Extracellular domain,96.38,very_high_>=90
+P2RX7,Q99572,234,ILE,I,Extracellular domain,96.81,very_high_>=90
+P2RX7,Q99572,235,PHE,F,Extracellular domain,95.56,very_high_>=90
+P2RX7,Q99572,236,ARG,R,Extracellular domain,94.75,very_high_>=90
+P2RX7,Q99572,237,GLU,E,Extracellular domain,93.75,very_high_>=90
+P2RX7,Q99572,238,THR,T,Extracellular domain,92.81,very_high_>=90
+P2RX7,Q99572,239,GLY,G,Extracellular domain,93.19,very_high_>=90
+P2RX7,Q99572,240,ASP,D,Extracellular domain,91.75,very_high_>=90
+P2RX7,Q99572,241,ASN,N,Extracellular domain,93.0,very_high_>=90
+P2RX7,Q99572,242,PHE,F,Extracellular domain,94.81,very_high_>=90
+P2RX7,Q99572,243,SER,S,Extracellular domain,93.88,very_high_>=90
+P2RX7,Q99572,244,ASP,D,Extracellular domain,91.5,very_high_>=90
+P2RX7,Q99572,245,VAL,V,Extracellular domain,93.0,very_high_>=90
+P2RX7,Q99572,246,ALA,A,Extracellular domain,94.44,very_high_>=90
+P2RX7,Q99572,247,ILE,I,Extracellular domain,93.38,very_high_>=90
+P2RX7,Q99572,248,GLN,Q,Extracellular domain,91.19,very_high_>=90
+P2RX7,Q99572,249,GLY,G,Extracellular domain,92.94,very_high_>=90
+P2RX7,Q99572,250,GLY,G,Extracellular domain,92.5,very_high_>=90
+P2RX7,Q99572,251,ILE,I,Extracellular domain,94.12,very_high_>=90
+P2RX7,Q99572,252,MET,M,Extracellular domain,95.25,very_high_>=90
+P2RX7,Q99572,253,GLY,G,Extracellular domain,95.88,very_high_>=90
+P2RX7,Q99572,254,ILE,I,Extracellular domain,97.56,very_high_>=90
+P2RX7,Q99572,255,GLU,E,Extracellular domain,97.62,very_high_>=90
+P2RX7,Q99572,256,ILE,I,Extracellular domain,97.81,very_high_>=90
+P2RX7,Q99572,257,TYR,Y,Extracellular domain,98.06,very_high_>=90
+P2RX7,Q99572,258,TRP,W,Extracellular domain,97.69,very_high_>=90
+P2RX7,Q99572,259,ASP,D,Extracellular domain,96.5,very_high_>=90
+P2RX7,Q99572,260,CYS,C,Extracellular domain,96.88,very_high_>=90
+P2RX7,Q99572,261,ASN,N,Extracellular domain,96.69,very_high_>=90
+P2RX7,Q99572,262,LEU,L,Extracellular domain,96.44,very_high_>=90
+P2RX7,Q99572,263,ASP,D,Extracellular domain,95.12,very_high_>=90
+P2RX7,Q99572,264,ARG,R,Extracellular domain,92.25,very_high_>=90
+P2RX7,Q99572,265,TRP,W,Extracellular domain,93.56,very_high_>=90
+P2RX7,Q99572,266,PHE,F,Extracellular domain,90.5,very_high_>=90
+P2RX7,Q99572,267,HIS,H,Extracellular domain,94.56,very_high_>=90
+P2RX7,Q99572,268,HIS,H,Extracellular domain,94.62,very_high_>=90
+P2RX7,Q99572,269,CYS,C,Extracellular domain,96.0,very_high_>=90
+P2RX7,Q99572,270,ARG,R,Extracellular domain,94.94,very_high_>=90
+P2RX7,Q99572,271,PRO,P,Extracellular domain,96.94,very_high_>=90
+P2RX7,Q99572,272,LYS,K,Extracellular domain,96.94,very_high_>=90
+P2RX7,Q99572,273,TYR,Y,Extracellular domain,97.56,very_high_>=90
+P2RX7,Q99572,274,SER,S,Extracellular domain,97.06,very_high_>=90
+P2RX7,Q99572,275,PHE,F,Extracellular domain,97.19,very_high_>=90
+P2RX7,Q99572,276,ARG,R,Extracellular domain,95.25,very_high_>=90
+P2RX7,Q99572,277,ARG,R,Extracellular domain,93.62,very_high_>=90
+P2RX7,Q99572,278,LEU,L,Extracellular domain,92.31,very_high_>=90
+P2RX7,Q99572,279,ASP,D,Extracellular domain,88.56,confident_70_90
+P2RX7,Q99572,280,ASP,D,Extracellular domain,80.44,confident_70_90
+P2RX7,Q99572,281,LYS,K,Extracellular domain,76.19,confident_70_90
+P2RX7,Q99572,282,THR,T,Extracellular domain,65.0,low_50_70
+P2RX7,Q99572,283,THR,T,Extracellular domain,57.84,low_50_70
+P2RX7,Q99572,284,ASN,N,Extracellular domain,55.03,low_50_70
+P2RX7,Q99572,285,VAL,V,Extracellular domain,53.19,low_50_70
+P2RX7,Q99572,286,SER,S,Extracellular domain,55.59,low_50_70
+P2RX7,Q99572,287,LEU,L,Extracellular domain,64.94,low_50_70
+P2RX7,Q99572,288,TYR,Y,Extracellular domain,70.31,confident_70_90
+P2RX7,Q99572,289,PRO,P,Extracellular domain,78.69,confident_70_90
+P2RX7,Q99572,290,GLY,G,Extracellular domain,82.69,confident_70_90
+P2RX7,Q99572,291,TYR,Y,Extracellular domain,90.88,very_high_>=90
+P2RX7,Q99572,292,ASN,N,Extracellular domain,91.75,very_high_>=90
+P2RX7,Q99572,293,PHE,F,Extracellular domain,93.5,very_high_>=90
+P2RX7,Q99572,294,ARG,R,Extracellular domain,93.44,very_high_>=90
+P2RX7,Q99572,295,TYR,Y,Extracellular domain,95.0,very_high_>=90
+P2RX7,Q99572,296,ALA,A,Extracellular domain,95.62,very_high_>=90
+P2RX7,Q99572,297,LYS,K,Extracellular domain,95.62,very_high_>=90
+P2RX7,Q99572,298,TYR,Y,Extracellular domain,96.56,very_high_>=90
+P2RX7,Q99572,299,TYR,Y,Extracellular domain,96.31,very_high_>=90
+P2RX7,Q99572,300,LYS,K,Extracellular domain,94.88,very_high_>=90
+P2RX7,Q99572,301,GLU,E,Extracellular domain,92.88,very_high_>=90
+P2RX7,Q99572,302,ASN,N,Extracellular domain,92.56,very_high_>=90
+P2RX7,Q99572,303,ASN,N,Extracellular domain,90.25,very_high_>=90
+P2RX7,Q99572,304,VAL,V,Extracellular domain,93.62,very_high_>=90
+P2RX7,Q99572,305,GLU,E,Extracellular domain,95.69,very_high_>=90
+P2RX7,Q99572,306,LYS,K,Extracellular domain,96.69,very_high_>=90
+P2RX7,Q99572,307,ARG,R,Extracellular domain,96.38,very_high_>=90
+P2RX7,Q99572,308,THR,T,Extracellular domain,95.19,very_high_>=90
+P2RX7,Q99572,309,LEU,L,Extracellular domain,95.69,very_high_>=90
+P2RX7,Q99572,310,ILE,I,Extracellular domain,94.31,very_high_>=90
+P2RX7,Q99572,311,LYS,K,Extracellular domain,94.56,very_high_>=90
+P2RX7,Q99572,312,VAL,V,Extracellular domain,94.88,very_high_>=90
+P2RX7,Q99572,313,PHE,F,Extracellular domain,94.94,very_high_>=90
+P2RX7,Q99572,314,GLY,G,Extracellular domain,94.75,very_high_>=90
+P2RX7,Q99572,315,ILE,I,Extracellular domain,95.25,very_high_>=90
+P2RX7,Q99572,316,ARG,R,Extracellular domain,94.88,very_high_>=90
+P2RX7,Q99572,317,PHE,F,Extracellular domain,95.75,very_high_>=90
+P2RX7,Q99572,318,ASP,D,Extracellular domain,95.56,very_high_>=90
+P2RX7,Q99572,319,ILE,I,Extracellular domain,96.56,very_high_>=90
+P2RX7,Q99572,320,LEU,L,Extracellular domain,96.56,very_high_>=90
+P2RX7,Q99572,321,VAL,V,Extracellular domain,97.25,very_high_>=90
+P2RX7,Q99572,322,PHE,F,Extracellular domain,97.5,very_high_>=90
+P2RX7,Q99572,323,GLY,G,Extracellular domain,96.44,very_high_>=90
+P2RX7,Q99572,324,THR,T,Extracellular domain,97.38,very_high_>=90
+P2RX7,Q99572,325,GLY,G,Extracellular domain,96.81,very_high_>=90
+P2RX7,Q99572,326,GLY,G,Extracellular domain,97.06,very_high_>=90
+P2RX7,Q99572,327,LYS,K,Extracellular domain,97.06,very_high_>=90
+P2RX7,Q99572,328,PHE,F,Extracellular domain,97.0,very_high_>=90
+P2RX7,Q99572,329,ASP,D,TM2,96.75,very_high_>=90
+P2RX7,Q99572,330,ILE,I,TM2,96.5,very_high_>=90
+P2RX7,Q99572,331,ILE,I,TM2,97.12,very_high_>=90
+P2RX7,Q99572,332,GLN,Q,TM2,97.06,very_high_>=90
+P2RX7,Q99572,333,LEU,L,TM2,96.88,very_high_>=90
+P2RX7,Q99572,334,VAL,V,TM2,97.75,very_high_>=90
+P2RX7,Q99572,335,VAL,V,TM2,97.56,very_high_>=90
+P2RX7,Q99572,336,TYR,Y,TM2,97.62,very_high_>=90
+P2RX7,Q99572,337,ILE,I,TM2,96.75,very_high_>=90
+P2RX7,Q99572,338,GLY,G,TM2,96.94,very_high_>=90
+P2RX7,Q99572,339,SER,S,TM2,96.25,very_high_>=90
+P2RX7,Q99572,340,THR,T,TM2,96.56,very_high_>=90
+P2RX7,Q99572,341,LEU,L,TM2,95.75,very_high_>=90
+P2RX7,Q99572,342,SER,S,TM2,95.81,very_high_>=90
+P2RX7,Q99572,343,TYR,Y,TM2,96.81,very_high_>=90
+P2RX7,Q99572,344,PHE,F,TM2,96.0,very_high_>=90
+P2RX7,Q99572,345,GLY,G,TM2,94.94,very_high_>=90
+P2RX7,Q99572,346,LEU,L,TM2,94.88,very_high_>=90
+P2RX7,Q99572,347,ALA,A,TM2,95.0,very_high_>=90
+P2RX7,Q99572,348,ALA,A,TM2,95.12,very_high_>=90
+P2RX7,Q99572,349,VAL,V,TM2,96.06,very_high_>=90
+P2RX7,Q99572,350,PHE,F,TM2,96.12,very_high_>=90
+P2RX7,Q99572,351,ILE,I,TM2,96.06,very_high_>=90
+P2RX7,Q99572,352,ASP,D,TM2,95.75,very_high_>=90
+P2RX7,Q99572,353,PHE,F,TM2,95.44,very_high_>=90
+P2RX7,Q99572,354,LEU,L,C-terminal,94.44,very_high_>=90
+P2RX7,Q99572,355,ILE,I,C-terminal,94.94,very_high_>=90
+P2RX7,Q99572,356,ASP,D,C-terminal,93.0,very_high_>=90
+P2RX7,Q99572,357,THR,T,C-terminal,92.75,very_high_>=90
+P2RX7,Q99572,358,TYR,Y,C-terminal,92.12,very_high_>=90
+P2RX7,Q99572,359,SER,S,C-terminal,90.12,very_high_>=90
+P2RX7,Q99572,360,SER,S,C-terminal,89.25,confident_70_90
+P2RX7,Q99572,361,ASN,N,C-terminal,83.81,confident_70_90
+P2RX7,Q99572,362,CYS,C,C-terminal,87.56,confident_70_90
+P2RX7,Q99572,363,CYS,C,C-terminal,87.06,confident_70_90
+P2RX7,Q99572,364,ARG,R,C-terminal,83.81,confident_70_90
+P2RX7,Q99572,365,SER,S,C-terminal,86.19,confident_70_90
+P2RX7,Q99572,366,HIS,H,C-terminal,87.69,confident_70_90
+P2RX7,Q99572,367,ILE,I,C-terminal,86.62,confident_70_90
+P2RX7,Q99572,368,TYR,Y,C-terminal,87.62,confident_70_90
+P2RX7,Q99572,369,PRO,P,C-terminal,87.88,confident_70_90
+P2RX7,Q99572,370,TRP,W,C-terminal,88.12,confident_70_90
+P2RX7,Q99572,371,CYS,C,C-terminal,87.81,confident_70_90
+P2RX7,Q99572,372,LYS,K,C-terminal,85.12,confident_70_90
+P2RX7,Q99572,373,CYS,C,C-terminal,90.19,very_high_>=90
+P2RX7,Q99572,374,CYS,C,C-terminal,89.06,confident_70_90
+P2RX7,Q99572,375,GLN,Q,C-terminal,87.94,confident_70_90
+P2RX7,Q99572,376,PRO,P,C-terminal,90.19,very_high_>=90
+P2RX7,Q99572,377,CYS,C,C-terminal,91.62,very_high_>=90
+P2RX7,Q99572,378,VAL,V,C-terminal,91.5,very_high_>=90
+P2RX7,Q99572,379,VAL,V,C-terminal,92.94,very_high_>=90
+P2RX7,Q99572,380,ASN,N,C-terminal,93.38,very_high_>=90
+P2RX7,Q99572,381,GLU,E,C-terminal,91.25,very_high_>=90
+P2RX7,Q99572,382,TYR,Y,C-terminal,91.88,very_high_>=90
+P2RX7,Q99572,383,TYR,Y,C-terminal,93.88,very_high_>=90
+P2RX7,Q99572,384,TYR,Y,C-terminal,92.81,very_high_>=90
+P2RX7,Q99572,385,ARG,R,C-terminal,89.62,confident_70_90
+P2RX7,Q99572,386,LYS,K,C-terminal,91.69,very_high_>=90
+P2RX7,Q99572,387,LYS,K,C-terminal,92.44,very_high_>=90
+P2RX7,Q99572,388,CYS,C,C-terminal,90.88,very_high_>=90
+P2RX7,Q99572,389,GLU,E,C-terminal,87.62,confident_70_90
+P2RX7,Q99572,390,SER,S,C-terminal,83.19,confident_70_90
+P2RX7,Q99572,391,ILE,I,C-terminal,84.75,confident_70_90
+P2RX7,Q99572,392,VAL,V,C-terminal,87.12,confident_70_90
+P2RX7,Q99572,393,GLU,E,C-terminal,87.94,confident_70_90
+P2RX7,Q99572,394,PRO,P,C-terminal,88.81,confident_70_90
+P2RX7,Q99572,395,LYS,K,C-terminal,88.38,confident_70_90
+P2RX7,Q99572,396,PRO,P,C-terminal,86.81,confident_70_90
+P2RX7,Q99572,397,THR,T,C-terminal,89.62,confident_70_90
+P2RX7,Q99572,398,LEU,L,C-terminal,92.88,very_high_>=90
+P2RX7,Q99572,399,LYS,K,C-terminal,92.81,very_high_>=90
+P2RX7,Q99572,400,TYR,Y,C-terminal,94.19,very_high_>=90
+P2RX7,Q99572,401,VAL,V,C-terminal,94.31,very_high_>=90
+P2RX7,Q99572,402,SER,S,C-terminal,94.38,very_high_>=90
+P2RX7,Q99572,403,PHE,F,C-terminal,94.0,very_high_>=90
+P2RX7,Q99572,404,VAL,V,C-terminal,92.12,very_high_>=90
+P2RX7,Q99572,405,ASP,D,C-terminal,91.25,very_high_>=90
+P2RX7,Q99572,406,GLU,E,C-terminal,91.44,very_high_>=90
+P2RX7,Q99572,407,SER,S,C-terminal,88.62,confident_70_90
+P2RX7,Q99572,408,HIS,H,C-terminal,90.69,very_high_>=90
+P2RX7,Q99572,409,ILE,I,C-terminal,92.75,very_high_>=90
+P2RX7,Q99572,410,ARG,R,C-terminal,93.31,very_high_>=90
+P2RX7,Q99572,411,MET,M,C-terminal,92.81,very_high_>=90
+P2RX7,Q99572,412,VAL,V,C-terminal,92.25,very_high_>=90
+P2RX7,Q99572,413,ASN,N,C-terminal,89.19,confident_70_90
+P2RX7,Q99572,414,GLN,Q,C-terminal,88.06,confident_70_90
+P2RX7,Q99572,415,GLN,Q,C-terminal,86.31,confident_70_90
+P2RX7,Q99572,416,LEU,L,C-terminal,83.81,confident_70_90
+P2RX7,Q99572,417,LEU,L,C-terminal,84.75,confident_70_90
+P2RX7,Q99572,418,GLY,G,C-terminal,83.0,confident_70_90
+P2RX7,Q99572,419,ARG,R,C-terminal,86.38,confident_70_90
+P2RX7,Q99572,420,SER,S,C-terminal,89.12,confident_70_90
+P2RX7,Q99572,421,LEU,L,C-terminal,90.75,very_high_>=90
+P2RX7,Q99572,422,GLN,Q,C-terminal,91.06,very_high_>=90
+P2RX7,Q99572,423,ASP,D,C-terminal,88.31,confident_70_90
+P2RX7,Q99572,424,VAL,V,C-terminal,89.31,confident_70_90
+P2RX7,Q99572,425,LYS,K,C-terminal,88.25,confident_70_90
+P2RX7,Q99572,426,GLY,G,C-terminal,88.0,confident_70_90
+P2RX7,Q99572,427,GLN,Q,C-terminal,91.19,very_high_>=90
+P2RX7,Q99572,428,GLU,E,C-terminal,91.62,very_high_>=90
+P2RX7,Q99572,429,VAL,V,C-terminal,89.25,confident_70_90
+P2RX7,Q99572,430,PRO,P,C-terminal,87.25,confident_70_90
+P2RX7,Q99572,431,ARG,R,C-terminal,85.88,confident_70_90
+P2RX7,Q99572,432,PRO,P,C-terminal,79.38,confident_70_90
+P2RX7,Q99572,433,ALA,A,C-terminal,70.38,confident_70_90
+P2RX7,Q99572,434,MET,M,C-terminal,67.69,low_50_70
+P2RX7,Q99572,435,ASP,D,C-terminal,63.88,low_50_70
+P2RX7,Q99572,436,PHE,F,C-terminal,63.53,low_50_70
+P2RX7,Q99572,437,THR,T,C-terminal,63.91,low_50_70
+P2RX7,Q99572,438,ASP,D,C-terminal,66.62,low_50_70
+P2RX7,Q99572,439,LEU,L,C-terminal,64.38,low_50_70
+P2RX7,Q99572,440,SER,S,C-terminal,56.91,low_50_70
+P2RX7,Q99572,441,ARG,R,C-terminal,62.91,low_50_70
+P2RX7,Q99572,442,LEU,L,C-terminal,61.97,low_50_70
+P2RX7,Q99572,443,PRO,P,C-terminal,55.66,low_50_70
+P2RX7,Q99572,444,LEU,L,C-terminal,54.47,low_50_70
+P2RX7,Q99572,445,ALA,A,C-terminal,48.28,very_low_<50
+P2RX7,Q99572,446,LEU,L,C-terminal,47.34,very_low_<50
+P2RX7,Q99572,447,HIS,H,C-terminal,45.16,very_low_<50
+P2RX7,Q99572,448,ASP,D,C-terminal,46.38,very_low_<50
+P2RX7,Q99572,449,THR,T,C-terminal,42.53,very_low_<50
+P2RX7,Q99572,450,PRO,P,C-terminal,45.31,very_low_<50
+P2RX7,Q99572,451,PRO,P,C-terminal,49.09,very_low_<50
+P2RX7,Q99572,452,ILE,I,C-terminal,46.31,very_low_<50
+P2RX7,Q99572,453,PRO,P,C-terminal,42.28,very_low_<50
+P2RX7,Q99572,454,GLY,G,C-terminal,51.22,low_50_70
+P2RX7,Q99572,455,GLN,Q,C-terminal,38.62,very_low_<50
+P2RX7,Q99572,456,PRO,P,C-terminal,38.72,very_low_<50
+P2RX7,Q99572,457,GLU,E,C-terminal,40.97,very_low_<50
+P2RX7,Q99572,458,GLU,E,C-terminal,35.16,very_low_<50
+P2RX7,Q99572,459,ILE,I,C-terminal,37.25,very_low_<50
+P2RX7,Q99572,460,GLN,Q,C-terminal,33.97,very_low_<50
+P2RX7,Q99572,461,LEU,L,C-terminal,44.5,very_low_<50
+P2RX7,Q99572,462,LEU,L,C-terminal,47.34,very_low_<50
+P2RX7,Q99572,463,ARG,R,C-terminal,40.06,very_low_<50
+P2RX7,Q99572,464,LYS,K,C-terminal,45.06,very_low_<50
+P2RX7,Q99572,465,GLU,E,C-terminal,47.59,very_low_<50
+P2RX7,Q99572,466,ALA,A,C-terminal,50.53,low_50_70
+P2RX7,Q99572,467,THR,T,C-terminal,52.47,low_50_70
+P2RX7,Q99572,468,PRO,P,C-terminal,54.38,low_50_70
+P2RX7,Q99572,469,ARG,R,C-terminal,56.72,low_50_70
+P2RX7,Q99572,470,SER,S,C-terminal,61.06,low_50_70
+P2RX7,Q99572,471,ARG,R,C-terminal,62.5,low_50_70
+P2RX7,Q99572,472,ASP,D,C-terminal,75.25,confident_70_90
+P2RX7,Q99572,473,SER,S,C-terminal,80.69,confident_70_90
+P2RX7,Q99572,474,PRO,P,C-terminal,88.31,confident_70_90
+P2RX7,Q99572,475,VAL,V,C-terminal,88.25,confident_70_90
+P2RX7,Q99572,476,TRP,W,C-terminal,90.62,very_high_>=90
+P2RX7,Q99572,477,CYS,C,C-terminal,92.75,very_high_>=90
+P2RX7,Q99572,478,GLN,Q,C-terminal,92.0,very_high_>=90
+P2RX7,Q99572,479,CYS,C,C-terminal,91.19,very_high_>=90
+P2RX7,Q99572,480,GLY,G,C-terminal,89.12,confident_70_90
+P2RX7,Q99572,481,SER,S,C-terminal,91.31,very_high_>=90
+P2RX7,Q99572,482,CYS,C,C-terminal,93.5,very_high_>=90
+P2RX7,Q99572,483,LEU,L,C-terminal,92.12,very_high_>=90
+P2RX7,Q99572,484,PRO,P,C-terminal,90.19,very_high_>=90
+P2RX7,Q99572,485,SER,S,C-terminal,89.31,confident_70_90
+P2RX7,Q99572,486,GLN,Q,C-terminal,88.75,confident_70_90
+P2RX7,Q99572,487,LEU,L,C-terminal,88.44,confident_70_90
+P2RX7,Q99572,488,PRO,P,C-terminal,86.81,confident_70_90
+P2RX7,Q99572,489,GLU,E,C-terminal,81.38,confident_70_90
+P2RX7,Q99572,490,SER,S,C-terminal,80.06,confident_70_90
+P2RX7,Q99572,491,HIS,H,C-terminal,83.06,confident_70_90
+P2RX7,Q99572,492,ARG,R,C-terminal,88.38,confident_70_90
+P2RX7,Q99572,493,CYS,C,C-terminal,89.62,confident_70_90
+P2RX7,Q99572,494,LEU,L,C-terminal,90.44,very_high_>=90
+P2RX7,Q99572,495,GLU,E,C-terminal,91.19,very_high_>=90
+P2RX7,Q99572,496,GLU,E,C-terminal,93.31,very_high_>=90
+P2RX7,Q99572,497,LEU,L,C-terminal,94.38,very_high_>=90
+P2RX7,Q99572,498,CYS,C,C-terminal,95.62,very_high_>=90
+P2RX7,Q99572,499,CYS,C,C-terminal,94.38,very_high_>=90
+P2RX7,Q99572,500,ARG,R,C-terminal,93.0,very_high_>=90
+P2RX7,Q99572,501,LYS,K,C-terminal,90.75,very_high_>=90
+P2RX7,Q99572,502,LYS,K,C-terminal,90.75,very_high_>=90
+P2RX7,Q99572,503,PRO,P,C-terminal,89.94,confident_70_90
+P2RX7,Q99572,504,GLY,G,C-terminal,88.44,confident_70_90
+P2RX7,Q99572,505,ALA,A,C-terminal,90.5,very_high_>=90
+P2RX7,Q99572,506,CYS,C,C-terminal,92.88,very_high_>=90
+P2RX7,Q99572,507,ILE,I,C-terminal,92.56,very_high_>=90
+P2RX7,Q99572,508,THR,T,C-terminal,92.0,very_high_>=90
+P2RX7,Q99572,509,THR,T,C-terminal,90.44,very_high_>=90
+P2RX7,Q99572,510,SER,S,C-terminal,89.38,confident_70_90
+P2RX7,Q99572,511,GLU,E,C-terminal,89.31,confident_70_90
+P2RX7,Q99572,512,LEU,L,C-terminal,87.75,confident_70_90
+P2RX7,Q99572,513,PHE,F,C-terminal,91.25,very_high_>=90
+P2RX7,Q99572,514,ARG,R,C-terminal,90.56,very_high_>=90
+P2RX7,Q99572,515,LYS,K,C-terminal,88.31,confident_70_90
+P2RX7,Q99572,516,LEU,L,C-terminal,86.38,confident_70_90
+P2RX7,Q99572,517,VAL,V,C-terminal,92.06,very_high_>=90
+P2RX7,Q99572,518,LEU,L,C-terminal,92.12,very_high_>=90
+P2RX7,Q99572,519,SER,S,C-terminal,91.25,very_high_>=90
+P2RX7,Q99572,520,ARG,R,C-terminal,89.44,confident_70_90
+P2RX7,Q99572,521,HIS,H,C-terminal,87.06,confident_70_90
+P2RX7,Q99572,522,VAL,V,C-terminal,87.19,confident_70_90
+P2RX7,Q99572,523,LEU,L,C-terminal,88.88,confident_70_90
+P2RX7,Q99572,524,GLN,Q,C-terminal,86.62,confident_70_90
+P2RX7,Q99572,525,PHE,F,C-terminal,86.69,confident_70_90
+P2RX7,Q99572,526,LEU,L,C-terminal,87.75,confident_70_90
+P2RX7,Q99572,527,LEU,L,C-terminal,86.69,confident_70_90
+P2RX7,Q99572,528,LEU,L,C-terminal,86.19,confident_70_90
+P2RX7,Q99572,529,TYR,Y,C-terminal,86.31,confident_70_90
+P2RX7,Q99572,530,GLN,Q,C-terminal,85.19,confident_70_90
+P2RX7,Q99572,531,GLU,E,C-terminal,87.06,confident_70_90
+P2RX7,Q99572,532,PRO,P,C-terminal,86.06,confident_70_90
+P2RX7,Q99572,533,LEU,L,C-terminal,84.12,confident_70_90
+P2RX7,Q99572,534,LEU,L,C-terminal,80.31,confident_70_90
+P2RX7,Q99572,535,ALA,A,C-terminal,74.75,confident_70_90
+P2RX7,Q99572,536,LEU,L,C-terminal,67.31,low_50_70
+P2RX7,Q99572,537,ASP,D,C-terminal,69.56,low_50_70
+P2RX7,Q99572,538,VAL,V,C-terminal,65.69,low_50_70
+P2RX7,Q99572,539,ASP,D,C-terminal,65.69,low_50_70
+P2RX7,Q99572,540,SER,S,C-terminal,75.69,confident_70_90
+P2RX7,Q99572,541,THR,T,C-terminal,81.88,confident_70_90
+P2RX7,Q99572,542,ASN,N,C-terminal,88.06,confident_70_90
+P2RX7,Q99572,543,SER,S,C-terminal,89.06,confident_70_90
+P2RX7,Q99572,544,ARG,R,C-terminal,88.44,confident_70_90
+P2RX7,Q99572,545,LEU,L,C-terminal,91.19,very_high_>=90
+P2RX7,Q99572,546,ARG,R,C-terminal,93.12,very_high_>=90
+P2RX7,Q99572,547,HIS,H,C-terminal,92.0,very_high_>=90
+P2RX7,Q99572,548,CYS,C,C-terminal,91.56,very_high_>=90
+P2RX7,Q99572,549,ALA,A,C-terminal,93.81,very_high_>=90
+P2RX7,Q99572,550,TYR,Y,C-terminal,94.31,very_high_>=90
+P2RX7,Q99572,551,ARG,R,C-terminal,91.62,very_high_>=90
+P2RX7,Q99572,552,CYS,C,C-terminal,91.19,very_high_>=90
+P2RX7,Q99572,553,TYR,Y,C-terminal,93.25,very_high_>=90
+P2RX7,Q99572,554,ALA,A,C-terminal,92.62,very_high_>=90
+P2RX7,Q99572,555,THR,T,C-terminal,88.88,confident_70_90
+P2RX7,Q99572,556,TRP,W,C-terminal,88.81,confident_70_90
+P2RX7,Q99572,557,ARG,R,C-terminal,90.88,very_high_>=90
+P2RX7,Q99572,558,PHE,F,C-terminal,90.19,very_high_>=90
+P2RX7,Q99572,559,GLY,G,C-terminal,83.94,confident_70_90
+P2RX7,Q99572,560,SER,S,C-terminal,83.31,confident_70_90
+P2RX7,Q99572,561,GLN,Q,C-terminal,86.19,confident_70_90
+P2RX7,Q99572,562,ASP,D,C-terminal,86.12,confident_70_90
+P2RX7,Q99572,563,MET,M,C-terminal,89.56,confident_70_90
+P2RX7,Q99572,564,ALA,A,C-terminal,90.12,very_high_>=90
+P2RX7,Q99572,565,ASP,D,C-terminal,91.69,very_high_>=90
+P2RX7,Q99572,566,PHE,F,C-terminal,93.19,very_high_>=90
+P2RX7,Q99572,567,ALA,A,C-terminal,94.19,very_high_>=90
+P2RX7,Q99572,568,ILE,I,C-terminal,94.75,very_high_>=90
+P2RX7,Q99572,569,LEU,L,C-terminal,95.38,very_high_>=90
+P2RX7,Q99572,570,PRO,P,C-terminal,95.75,very_high_>=90
+P2RX7,Q99572,571,SER,S,C-terminal,95.0,very_high_>=90
+P2RX7,Q99572,572,CYS,C,C-terminal,94.44,very_high_>=90
+P2RX7,Q99572,573,CYS,C,C-terminal,95.19,very_high_>=90
+P2RX7,Q99572,574,ARG,R,C-terminal,95.31,very_high_>=90
+P2RX7,Q99572,575,TRP,W,C-terminal,93.75,very_high_>=90
+P2RX7,Q99572,576,ARG,R,C-terminal,94.0,very_high_>=90
+P2RX7,Q99572,577,ILE,I,C-terminal,94.44,very_high_>=90
+P2RX7,Q99572,578,ARG,R,C-terminal,93.75,very_high_>=90
+P2RX7,Q99572,579,LYS,K,C-terminal,92.44,very_high_>=90
+P2RX7,Q99572,580,GLU,E,C-terminal,91.88,very_high_>=90
+P2RX7,Q99572,581,PHE,F,C-terminal,91.44,very_high_>=90
+P2RX7,Q99572,582,PRO,P,C-terminal,90.56,very_high_>=90
+P2RX7,Q99572,583,LYS,K,C-terminal,87.56,confident_70_90
+P2RX7,Q99572,584,SER,S,C-terminal,78.81,confident_70_90
+P2RX7,Q99572,585,GLU,E,C-terminal,79.62,confident_70_90
+P2RX7,Q99572,586,GLY,G,C-terminal,79.38,confident_70_90
+P2RX7,Q99572,587,GLN,Q,C-terminal,85.31,confident_70_90
+P2RX7,Q99572,588,TYR,Y,C-terminal,88.25,confident_70_90
+P2RX7,Q99572,589,SER,S,C-terminal,87.56,confident_70_90
+P2RX7,Q99572,590,GLY,G,C-terminal,89.0,confident_70_90
+P2RX7,Q99572,591,PHE,F,C-terminal,89.88,confident_70_90
+P2RX7,Q99572,592,LYS,K,C-terminal,88.81,confident_70_90
+P2RX7,Q99572,593,SER,S,C-terminal,83.31,confident_70_90
+P2RX7,Q99572,594,PRO,P,C-terminal,83.81,confident_70_90
+P2RX7,Q99572,595,TYR,Y,C-terminal,82.69,confident_70_90
